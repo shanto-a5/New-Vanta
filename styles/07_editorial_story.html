@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANTA — 07 Editorial Story</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B83A2D',
+        'on-accent': '#FFFFFF',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#141414',
+        'light-on-primary': '#F6F4EF',
+        'light-primary-container': '#262523',
+        'light-on-primary-container': '#F6F4EF',
+        'light-secondary': '#5C5A55',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7E3DA',
+        'light-on-secondary-container': '#141414',
+        'light-tertiary': '#8C8A84',
+        'light-on-tertiary': '#141414',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F6F4EF',
+        'light-on-background': '#141414',
+        'light-surface': '#F6F4EF',
+        'light-surface-dim': '#E7E3DA',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFECE5',
+        'light-surface-container': '#E7E3DA',
+        'light-surface-container-high': '#DDD8CE',
+        'light-surface-container-highest': '#D2CCC0',
+        'light-on-surface': '#141414',
+        'light-on-surface-variant': '#5C5A55',
+        'light-outline': '#8C8A84',
+        'light-outline-variant': '#D2CCC0',
+        'light-inverse-surface': '#141414',
+        'light-inverse-on-surface': '#F6F4EF',
+        'dark-primary': '#F6F4EF',
+        'dark-on-primary': '#141414',
+        'dark-primary-container': '#2B2A28',
+        'dark-on-primary-container': '#F6F4EF',
+        'dark-secondary': '#B8B5AE',
+        'dark-on-secondary': '#141414',
+        'dark-secondary-container': '#2B2A28',
+        'dark-on-secondary-container': '#E7E3DA',
+        'dark-tertiary': '#8C8A84',
+        'dark-on-tertiary': '#141414',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#141414',
+        'dark-on-background': '#F6F4EF',
+        'dark-surface': '#141414',
+        'dark-surface-dim': '#0E0E0E',
+        'dark-surface-bright': '#262523',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#22211F',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#363431',
+        'dark-on-surface': '#F6F4EF',
+        'dark-on-surface-variant': '#B8B5AE',
+        'dark-outline': '#78756E',
+        'dark-outline-variant': '#363431',
+        'dark-inverse-surface': '#F6F4EF',
+        'dark-inverse-on-surface': '#141414',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'editorial': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'editorial-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'editorial-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'garment-lift': '420ms',
+        'runway-shift': '750ms',
+        'fabric-flip': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'garment-lift': '0ms',
+        'runway-shift': '0ms',
+        'fabric-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'garment-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'runway-shift': 'cubic-bezier(0.25, 1, 0.5, 1)',
+        'fabric-flip': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Minimal Desktop Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin-mobile md:px-page-margin h-16 flex items-center justify-between gap-gutter-sm">
+    <a href="../desktop-homepage/DesktopHomepage.html" class="font-display text-headline-md text-light-on-surface tracking-tight uppercase" data-design-text-token="headline-md">VANTA</a>
+
+    <nav aria-label="Primary" class="flex items-center gap-gutter-md md:gap-gutter-xl">
+      <a href="../the-rail/TheRail.html" class="font-label text-label-md text-light-on-surface-variant uppercase tracking-widest hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-md">SHOP</a>
+      <a href="../editorial-story/EditorialStory.html" class="font-label text-label-md text-light-on-surface uppercase tracking-widest border-b border-light-primary pb-gutter-xs" data-design-text-token="label-md">ABOUT</a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-md">
+      <button type="button" aria-label="Search collection" class="inline-flex items-center justify-center w-9 h-9 text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+      </button>
+      <a href="../shopping-bag/ShoppingBag.html" class="shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs border border-light-outline-variant text-light-on-surface hover:border-light-primary transition-colors duration-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span class="font-label text-label-md uppercase tabular-nums" data-design-text-token="label-md">BAG (2)</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- SECTION 03: EDITORIAL BRAND STORY -->
+  <main class="flex-1 grid grid-cols-12 border-b border-light-outline-variant">
+    <!-- Left: Large Urban Concrete Campaign Photograph -->
+    <section aria-label="Campaign Photography" class="col-span-12 lg:col-span-6 bg-light-surface-container-low border-r border-light-outline-variant p-page-margin flex items-center justify-center">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqsoDWDaLtuTTGIjFMot6hq830E94igpmQhes331j3A23pgda3DKFd6WDGw0rQEuNON44KljQWFzdDcISEADlc7JWqV0DTav3Yfgr-RQB2GZyUCsS2GR0hrW5XoRI3Q_LbjCFxSx-_oo6oL86xNvRAbwh41K4mT--wAnNXii3hbSemjAzucAal6qrEplPzLyAIp65OCs3vA6QJ3fEmw6AOouln6sWFowpuuBFqwaZLFY2hDA0CHtr0EOG3Qw" alt="Two VANTA models in oversized streetwear against brutalist concrete architecture" class="w-full h-[700px] object-cover">
+    </section>
+
+    <!-- Right: Bold Editorial Typography & Concise Brand Statement -->
+    <section aria-label="Brand Manifesto" class="col-span-12 lg:col-span-6 bg-light-surface p-section flex flex-col justify-between">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+        <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest" data-design-text-token="label-sm">VANTA — EDITORIAL</span>
+        <span class="font-label text-label-sm uppercase text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">DHAKA / GLOBAL</span>
+      </div>
+
+      <div class="my-auto py-section flex flex-col gap-gutter-xl max-w-xl">
+        <h1 class="font-editorial text-editorial-lg text-light-on-surface text-balance leading-tight" data-design-text-token="editorial-lg">
+          CUT WITH INTENTION.<br>
+          <span class="italic">BUILT FOR THE STREETS.</span>
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+          VANTA approaches streetwear through architectural proportion and textile weight. Every silhouette is drafted for movement across concrete environments—pairing raw, unbleached neutrals with heavy cottons and structured outerwear.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-md">
+          <a href="../fabric-interaction/FabricInteraction.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="whitespace-nowrap inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors">
+            <span class="font-label text-label-md" data-design-text-token="label-md">EXPLORE MATERIALS</span>
+          </a>
+          <a href="../the-rail/TheRail.html" class="whitespace-nowrap font-label text-label-md uppercase tracking-widest text-light-on-surface hover:text-accent transition-colors" data-design-text-token="label-md">SHOP THE RAIL →</a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between text-light-on-surface-variant">
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">COLLECTION 04 — AW26</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">B2B INQUIRIES: ATELIER@VANTA.SHOPPING</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-page-margin py-gutter-md bg-light-surface flex items-center justify-between text-light-on-surface-variant">
+    <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">VANTA © 2026 — VANTA.SHOPPING</span>
+    <div class="flex items-center gap-gutter-lg">
+      <a href="../desktop-homepage/DesktopHomepage.html" class="font-label text-label-sm uppercase hover:text-light-on-surface" data-design-text-token="label-sm">RUNWAY</a>
+      <a href="../the-rail/TheRail.html" class="font-label text-label-sm uppercase hover:text-light-on-surface" data-design-text-token="label-sm">THE RAIL</a>
+      <a href="../fabric-interaction/FabricInteraction.html" class="font-label text-label-sm uppercase hover:text-light-on-surface" data-design-text-token="label-sm">FABRIC</a>
+    </div>
+  </footer>
+
+
+
+</body></html>

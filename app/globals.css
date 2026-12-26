@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-accent: #B83A2D;
+  --color-on-accent: #FFFFFF;
+  --color-success: #2E6F40;
+  --color-on-success: #FFFFFF;
+  --color-warning: #9A6700;
+  --color-on-warning: #FFFFFF;
+  --color-light-primary: #141414;
+  --color-light-on-primary: #F6F4EF;
+  --color-light-primary-container: #262523;
+  --color-light-on-primary-container: #F6F4EF;
+  --color-light-secondary: #5C5A55;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E7E3DA;
+  --color-light-on-secondary-container: #141414;
+  --color-light-tertiary: #8C8A84;
+  --color-light-on-tertiary: #141414;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #F6F4EF;
+  --color-light-on-background: #141414;
+  --color-light-surface: #F6F4EF;
+  --color-light-surface-dim: #E7E3DA;
+  --color-light-surface-bright: #FAF9F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFECE5;
+  --color-light-surface-container: #E7E3DA;
+  --color-light-surface-container-high: #DDD8CE;
+  --color-light-surface-container-highest: #D2CCC0;
+  --color-light-on-surface: #141414;
+  --color-light-on-surface-variant: #5C5A55;
+  --color-light-outline: #8C8A84;
+  --color-light-outline-variant: #D2CCC0;
+  --color-light-inverse-surface: #141414;
+  --color-light-inverse-on-surface: #F6F4EF;
+  --color-dark-primary: #F6F4EF;
+  --color-dark-on-primary: #141414;
+  --color-dark-primary-container: #2B2A28;
+  --color-dark-on-primary-container: #F6F4EF;
+  --color-dark-secondary: #B8B5AE;
+  --color-dark-on-secondary: #141414;
+  --color-dark-secondary-container: #2B2A28;
+  --color-dark-on-secondary-container: #E7E3DA;
+  --color-dark-tertiary: #8C8A84;
+  --color-dark-on-tertiary: #141414;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-background: #141414;
+  --color-dark-on-background: #F6F4EF;
+  --color-dark-surface: #141414;
+  --color-dark-surface-dim: #0E0E0E;
+  --color-dark-surface-bright: #262523;
+  --color-dark-surface-container-lowest: #0E0E0E;
+  --color-dark-surface-container-low: #1C1B1A;
+  --color-dark-surface-container: #22211F;
+  --color-dark-surface-container-high: #2B2A28;
+  --color-dark-surface-container-highest: #363431;
+  --color-dark-on-surface: #F6F4EF;
+  --color-dark-on-surface-variant: #B8B5AE;
+  --color-dark-outline: #78756E;
+  --color-dark-outline-variant: #363431;
+  --color-dark-inverse-surface: #F6F4EF;
+  --color-dark-inverse-on-surface: #141414;
+
+  --font-display: "Syne", sans-serif;
+  --font-editorial: "Bodoni Moda", sans-serif;
+  --font-headline: "Syne", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+  --spacing-page-margin-mobile: 16px;
+
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-full: 9999px;
+
+  --font-size-display-lg: 56px;
+  --line-height-display-lg: 60px;
+  --letter-spacing-display-lg: -1.2px;
+  --font-weight-display-lg: 800;
+
+  --font-size-headline-lg: 32px;
+  --line-height-headline-lg: 38px;
+  --letter-spacing-headline-lg: -0.4px;
+  --font-weight-headline-lg: 700;
+
+  --font-size-headline-md: 22px;
+  --line-height-headline-md: 28px;
+  --letter-spacing-headline-md: -0.2px;
+  --font-weight-headline-md: 700;
+
+  --font-size-title-md: 15px;
+  --line-height-title-md: 20px;
+  --font-weight-title-md: 600;
+
+  --font-size-body-md: 14px;
+  --line-height-body-md: 22px;
+
+  --font-size-body-sm: 12px;
+  --line-height-body-sm: 18px;
+
+  --font-size-label-md: 12px;
+  --line-height-label-md: 16px;
+
+  --font-size-label-sm: 12px;
+  --line-height-label-sm: 14px;
+}
+
+:root {
+  --transition-state-change: 200ms;
+  --transition-garment-lift: 420ms;
+  --transition-runway-shift: 750ms;
+  --transition-fabric-flip: 600ms;
+}
+
+body {
+  background: var(--color-light-surface);
+  color: var(--color-light-on-surface);
+  font-family: var(--font-body);
+}
+
+.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+[hidden] { display: none !important; }
+.flip-perspective { perspective: 1400px; }
+.flip-card { transform-style: preserve-3d; transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1); }
+.flip-perspective:hover .flip-card, .flip-card.is-flipped { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; }
+.flip-face-back { transform: rotateY(180deg); }
+
+.rail-scroll { scrollbar-width: none; -ms-overflow-style: none; }
+.rail-scroll::-webkit-scrollbar { display: none; }
