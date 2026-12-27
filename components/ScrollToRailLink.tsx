@@ -9,9 +9,10 @@ interface ScrollToRailLinkProps {
 }
 
 /**
- * Anchor to the homepage Rail section. Smooth-scrolls in-page without pushing
- * a hash history entry (so browser Back from /rail restores the scroll
- * position); falls back to normal `#rail` navigation if the section is absent.
+ * Link to the homepage Rail section (`/#rail`). On the homepage it
+ * smooth-scrolls in-page without pushing a hash history entry (so browser Back
+ * from another page restores the scroll position); elsewhere it performs a
+ * normal navigation to `/#rail`.
  */
 export function ScrollToRailLink({ className = "", children, testId }: ScrollToRailLinkProps) {
   const handleClick = useCallback((event: React.MouseEvent<HTMLAnchorElement>) => {
@@ -23,7 +24,7 @@ export function ScrollToRailLink({ className = "", children, testId }: ScrollToR
   }, []);
 
   return (
-    <a href="#rail" onClick={handleClick} data-testid={testId} className={className}>
+    <a href="/#rail" onClick={handleClick} data-testid={testId} className={className}>
       {children}
     </a>
   );

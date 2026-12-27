@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useCart } from "@/lib/cart";
 import { getProductById } from "@/lib/products";
 import { formatBdt } from "@/lib/format";
@@ -138,6 +139,14 @@ export function CartIndicator() {
                           +
                         </button>
                       </div>
+                      <button
+                        type="button"
+                        onClick={() => cart.removeItem(item.productId, item.size, item.color)}
+                        data-testid="bag-remove"
+                        className="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-accent underline"
+                      >
+                        REMOVE
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -159,6 +168,25 @@ export function CartIndicator() {
               payments — complete each purchase on the retailer&apos;s page
               {hasSizedItems ? ", where sizes and availability are confirmed" : ""}.
             </p>
+            {rows.length > 0 ? (
+              <Link
+                href="/checkout"
+                onClick={closeCart}
+                data-testid="checkout-button"
+                className="mt-gutter-md inline-flex w-full h-11 items-center justify-center bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change"
+              >
+                CHECKOUT
+              </Link>
+            ) : (
+              <button
+                type="button"
+                disabled
+                data-testid="checkout-button"
+                className="mt-gutter-md inline-flex w-full h-11 items-center justify-center bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md uppercase tracking-widest opacity-40 cursor-not-allowed"
+              >
+                CHECKOUT
+              </button>
+            )}
           </div>
         </div>
       )}

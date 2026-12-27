@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  async redirects() {
+    // The standalone Rail page was removed; the Rail lives on the homepage.
+    return [
+      {
+        source: "/rail",
+        destination: "/#rail",
+        permanent: false,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

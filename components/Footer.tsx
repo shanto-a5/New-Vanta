@@ -25,9 +25,9 @@ export function Footer({ showRailCue = false }: FooterProps) {
         <Link href="/" className="font-label text-label-sm uppercase hover:text-light-on-surface transition-colors">
           RUNWAY
         </Link>
-        <Link href="/rail" className="font-label text-label-sm uppercase hover:text-light-on-surface transition-colors">
+        <ScrollToRailLink className="font-label text-label-sm uppercase hover:text-light-on-surface transition-colors">
           THE RAIL
-        </Link>
+        </ScrollToRailLink>
         <Link href="/about#materials" className="font-label text-label-sm uppercase hover:text-light-on-surface transition-colors">
           FABRIC
         </Link>
