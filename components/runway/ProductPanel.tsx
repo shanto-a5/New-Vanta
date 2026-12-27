@@ -183,25 +183,14 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                         {product.colourText}
                       </p>
                     )}
-                    <div className="flex items-center gap-x-2 gap-y-1 flex-wrap">
-                      <a
-                        href={product.productUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        data-testid="retailer-link"
-                        className="font-label text-[10px] leading-[14px] uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface underline underline-offset-2 transition-colors duration-200"
+                    {product.verificationLabel && (
+                      <span
+                        className="inline-flex items-center border border-light-outline px-1 py-px font-label text-[9px] leading-[12px] uppercase tracking-widest text-light-on-surface-variant"
+                        data-testid="verification-badge"
                       >
-                        View at {product.retailerShort} ↗
-                      </a>
-                      {product.verificationLabel && (
-                        <span
-                          className="inline-flex items-center border border-light-outline px-1 py-px font-label text-[9px] leading-[12px] uppercase tracking-widest text-light-on-surface-variant"
-                          data-testid="verification-badge"
-                        >
-                          {product.verificationLabel}
-                        </span>
-                      )}
-                    </div>
+                        {product.verificationLabel}
+                      </span>
+                    )}
                   </div>
                 </div>
 

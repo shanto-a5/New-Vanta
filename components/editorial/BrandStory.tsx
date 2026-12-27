@@ -59,8 +59,8 @@ export function BrandStory({ className = "" }: BrandStoryProps) {
                   Real pieces, real links
                 </h3>
                 <p className="mt-3 font-body text-body-md leading-[24px] text-light-on-surface-variant">
-                  Each garment in a look links straight to the retailer listing it was checked
-                  against. Shared pieces — like the white Bata SURGE sneakers — appear in several
+                  Each garment in a look is checked against the retailer listing it was
+                  sourced from. Shared pieces — like the white Bata SURGE sneakers — appear in several
                   looks but are listed once on the rail.
                 </p>
               </div>

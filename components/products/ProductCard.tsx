@@ -8,8 +8,8 @@ interface ProductCardProps {
 
 /**
  * Product card backed by the canonical catalog record.
- * Uses the pure-white catalogue WebP (object-contain on white), shows the
- * retailer's listed price with its check date and links out to the retailer.
+ * Uses the pure-white catalogue WebP (object-contain on white) and shows the
+ * retailer's listed price with its check date. No external retailer links.
  */
 export function ProductCard({ product }: ProductCardProps) {
   return (
@@ -46,14 +46,6 @@ export function ProductCard({ product }: ProductCardProps) {
             checked {formatCheckedDate(product.priceCheckedOn)}
           </span>
         </div>
-        <a
-          href={product.productUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-flex items-center justify-center border border-light-primary bg-light-primary px-4 py-2 font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container"
-        >
-          View at {product.retailerShort} ↗
-        </a>
       </div>
     </article>
   );

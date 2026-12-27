@@ -138,24 +138,6 @@ export function CartIndicator() {
                           +
                         </button>
                       </div>
-                      <div className="flex items-center gap-3">
-                        <a
-                          href={product.productUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-on-surface underline"
-                        >
-                          Retailer ↗
-                        </a>
-                        <button
-                          type="button"
-                          onClick={() => cart.removeItem(item.productId, item.size, item.color)}
-                          data-testid="bag-remove"
-                          className="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-accent underline"
-                        >
-                          Remove
-                        </button>
-                      </div>
                     </div>
                   </div>
                 </div>

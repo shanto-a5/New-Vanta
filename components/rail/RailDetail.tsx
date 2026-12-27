@@ -120,14 +120,6 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
             >
               {added ? "ADDED ✓" : "ADD TO BAG"}
             </button>
-            <a
-              href={product.productUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex h-10 items-center justify-center border border-light-outline-variant px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-surface transition-colors duration-state-change hover:border-light-primary"
-            >
-              View at {product.retailerShort} ↗
-            </a>
           </div>
         </div>
       </div>
