@@ -71,6 +71,15 @@ export function Rail({ className = "" }: RailProps) {
       data-testid="rail-section"
     >
       <div className="px-page-margin-mobile md:px-page-margin">
+        {/* Selected garment presentation sits at the top of the Rail section */}
+        {selectedProduct && (
+          <RailDetail
+            key={selectedProduct.id}
+            product={selectedProduct}
+            onClose={() => setSelectedProductId(null)}
+          />
+        )}
+
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div className="flex items-center gap-gutter-sm min-w-0">
             <div className="h-4 w-px bg-light-primary" />
@@ -124,14 +133,6 @@ export function Rail({ className = "" }: RailProps) {
         <p className="mt-2 font-label text-label-sm uppercase text-light-on-surface-variant">
           SELECT A GARMENT TO LIFT IT FROM THE HANGER
         </p>
-
-        {selectedProduct && (
-          <RailDetail
-            key={selectedProduct.id}
-            product={selectedProduct}
-            onClose={() => setSelectedProductId(null)}
-          />
-        )}
       </div>
     </section>
   );

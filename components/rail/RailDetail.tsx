@@ -28,7 +28,7 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
 
   return (
     <div
-      className="mt-8 border border-light-outline-variant bg-white"
+      className="mb-8 border border-light-outline-variant bg-white"
       data-testid="rail-detail"
       data-product-id={product.id}
     >
