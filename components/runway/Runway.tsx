@@ -53,20 +53,20 @@ function slotForOffset(offset: number): RunwaySlot {
 }
 
 /**
- * Five-model continuous runway.
+ * Continuous runway.
  *
  * All eleven looks live on one horizontal track, positioned by a single
  * continuous float `position` (the active look index, fractional while the
  * catwalk is moving). Every look's offset from that float — wrapped around the
  * eleven-look loop — drives its centre x, width, opacity, blur and depth, so a
- * step forward slides the whole line: centre → near-left, near-left → far-left,
- * far-left exits, near-right → centre, far-right → near-right and the next look
- * enters from the far right. Going back plays the same movement in reverse.
+ * step forward slides the whole line. One GSAP tween drives `position`; a new
+ * navigation kills the running tween and starts from the current float, so
+ * rapid clicks never overlap or snap.
  *
- * One GSAP tween drives `position`; a new navigation kills the running tween
- * and starts from the current float, so rapid clicks never overlap or snap.
- * Geometry is written straight to the DOM per frame (no React re-render per
- * frame). Below 900px only the centre model is shown (CSS), as before.
+ * Desktop shows five models (centre, near-left/right, far-left/right). Mobile
+ * shows three models (centre, left, right) using the same interpolation so the
+ * animation speed and easing match exactly. Geometry is written straight to the
+ * DOM per frame (no React re-render per frame).
  */
 export function Runway({ className = "", activeIndex: controlledIndex, onModelIndex }: RunwayProps) {
   const [internalIndex, setInternalIndex] = useState(0);
@@ -105,54 +105,83 @@ export function Runway({ className = "", activeIndex: controlledIndex, onModelIn
     if (!stage) return;
     const items = itemRefs.current;
     const desktop = window.matchMedia(DESKTOP_QUERY).matches;
-
-    if (!desktop) {
-      // Mobile: drop inline geometry so the CSS slot classes (single centred model) apply.
-      items.forEach((el) => {
-        el.style.cssText = "";
-        delete el.dataset.offset;
-      });
-      return;
-    }
-
-    // Fractional stage width (not clientWidth, which rounds to an integer) so
-    // the centre lands on the true 50% mark at any viewport width.
     const width = stage.getBoundingClientRect().width;
-    const centerW = Math.min(width * 0.46, 430);
-    const nearW = Math.min(width * 0.27, 250);
-    const farW = Math.min(width * 0.21, 190);
 
-    // Resting centres (px from the stage's left edge) for |offset| = 0, 1, 2.
-    const centerX = width / 2;
-    const nearX = centerX - (centerW / 2 + nearW * 0.3);
-    const farX = farW / 2 - farW * 0.28; // far model peeks in from the edge
+    // Geometry keyframes: different scales for the five-model desktop track
+    // and the three-model mobile track, but the same continuous interpolation.
+    let cxKeys: readonly [number, number][];
+    let widthKeys: readonly [number, number][];
+    let opacityKeys: readonly [number, number][];
+    let blurKeys: readonly [number, number][];
+    let hiddenDistance: number;
 
-    const cxKeys = [
-      [0, centerX],
-      [1, nearX],
-      [2, farX],
-      [2.5, farX + 0.5 * (farX - nearX)],
-    ] as const;
-    const widthKeys = [
-      [0, centerW],
-      [1, nearW],
-      [2, farW],
-      [2.5, farW * 0.94],
-    ] as const;
-    const opacityKeys = [
-      [0, 1],
-      [0.4, 1],
-      [1, 0.62],
-      [2, 0.34],
-      [2.25, 0.08],
-      [2.5, 0],
-    ] as const;
-    const blurKeys = [
-      [0, 0],
-      [1, 1.4],
-      [2, 2.8],
-      [2.5, 3.5],
-    ] as const;
+    if (desktop) {
+      const centerW = Math.min(width * 0.46, 430);
+      const nearW = Math.min(width * 0.27, 250);
+      const farW = Math.min(width * 0.21, 190);
+      const centerX = width / 2;
+      const nearX = centerX - (centerW / 2 + nearW * 0.3);
+      const farX = farW / 2 - farW * 0.28; // far model peeks in from the edge
+
+      cxKeys = [
+        [0, centerX],
+        [1, nearX],
+        [2, farX],
+        [2.5, farX + 0.5 * (farX - nearX)],
+      ] as const;
+      widthKeys = [
+        [0, centerW],
+        [1, nearW],
+        [2, farW],
+        [2.5, farW * 0.94],
+      ] as const;
+      opacityKeys = [
+        [0, 1],
+        [0.4, 1],
+        [1, 0.62],
+        [2, 0.34],
+        [2.25, 0.08],
+        [2.5, 0],
+      ] as const;
+      blurKeys = [
+        [0, 0],
+        [1, 1.4],
+        [2, 2.8],
+        [2.5, 3.5],
+      ] as const;
+      hiddenDistance = 2.5;
+    } else {
+      // Three-model mobile track: keep the centre model at its existing
+      // CSS size (78% of the stage, capped at 330px). Side models sit
+      // behind the centre model, partially visible in the gutters.
+      const centerW = Math.min(width * 0.78, 330);
+      const sideW = Math.min(width * 0.36, 130);
+      const centerX = width / 2;
+      const sideX = sideW / 2;
+
+      cxKeys = [
+        [0, centerX],
+        [1, sideX],
+        [1.5, -sideW / 2],
+      ] as const;
+      widthKeys = [
+        [0, centerW],
+        [1, sideW],
+        [1.5, sideW],
+      ] as const;
+      opacityKeys = [
+        [0, 1],
+        [0.5, 1],
+        [1, 0.5],
+        [1.5, 0],
+      ] as const;
+      blurKeys = [
+        [0, 0],
+        [1, 2],
+        [1.5, 3],
+      ] as const;
+      hiddenDistance = 1.5;
+    }
 
     const interactive = stage.dataset.animating !== "true";
 
@@ -167,7 +196,7 @@ export function Runway({ className = "", activeIndex: controlledIndex, onModelIn
       const opacity = piecewise(opacityKeys, distance);
       const blur = piecewise(blurKeys, distance);
       const zIndex = Math.max(1, Math.round(30 - 10 * distance));
-      const hidden = distance >= 2.5;
+      const hidden = distance >= hiddenDistance;
 
       el.style.display = "block";
       el.style.position = "absolute";
@@ -202,11 +231,10 @@ export function Runway({ className = "", activeIndex: controlledIndex, onModelIn
     tweenRef.current?.kill();
     tweenRef.current = null;
 
-    const desktop = window.matchMedia(DESKTOP_QUERY).matches;
     const reduced = window.matchMedia(REDUCED_MOTION_QUERY).matches;
     const distance = Math.abs(target - current);
 
-    if (!desktop || reduced || distance < 0.001) {
+    if (reduced || distance < 0.001) {
       if (stage) stage.dataset.animating = "false";
       positionRef.current = target;
       applyLayout(target);

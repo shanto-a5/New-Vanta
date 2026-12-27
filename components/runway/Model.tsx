@@ -16,10 +16,13 @@ interface ModelProps {
 }
 
 /**
- * Fallback slot styling. On desktop, Runway's GSAP track takes over and sets
- * inline geometry (position, width, transform, opacity, blur, z-index) every
- * frame; these classes match the resting layout of each slot so the very first
- * paint (before hydration) and mobile (single centred model) look right.
+ * Fallback slot styling. On both desktop and mobile, Runway's GSAP track takes
+ * over after hydration and sets inline geometry every frame. These classes are
+ * the first paint / SSR fallback so the page looks right before JavaScript runs.
+ *
+ * Desktop shows five models; mobile shows three. Centre slot keeps the existing
+ * mobile size (78% / 330px max). Side slots are visible on mobile as smaller,
+ * faded, blurred models that sit behind the centre model in the gutters.
  *
  * The centre slot is centred with `left-0 right-0 mx-auto` rather than
  * `left-1/2 -translate-x-1/2`: Tailwind v4 compiles translate utilities to the
@@ -29,8 +32,8 @@ interface ModelProps {
 const SLOT_CLASS: Record<RunwaySlot, string> = {
   center:
     "left-0 right-0 mx-auto z-30 w-[78%] max-w-[330px] desk:w-[46%] desk:max-w-[430px] opacity-100",
-  left: "hidden desk:block left-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
-  right: "hidden desk:block right-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
+  left: "block left-0 z-10 w-[36%] max-w-[130px] opacity-50 blur-[2px] desk:left-[8%] desk:w-[27%] desk:max-w-[250px] desk:opacity-60 desk:blur-[1.4px]",
+  right: "block right-0 z-10 w-[36%] max-w-[130px] opacity-50 blur-[2px] desk:right-[8%] desk:w-[27%] desk:max-w-[250px] desk:opacity-60 desk:blur-[1.4px]",
   "far-left": "hidden desk:block left-[-5.5%] z-0 w-[21%] max-w-[190px] opacity-30 blur-[3px]",
   "far-right": "hidden desk:block right-[-5.5%] z-0 w-[21%] max-w-[190px] opacity-30 blur-[3px]",
   hidden: "hidden",
