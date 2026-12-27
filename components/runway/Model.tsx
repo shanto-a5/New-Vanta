@@ -20,10 +20,15 @@ interface ModelProps {
  * inline geometry (position, width, transform, opacity, blur, z-index) every
  * frame; these classes match the resting layout of each slot so the very first
  * paint (before hydration) and mobile (single centred model) look right.
+ *
+ * The centre slot is centred with `left-0 right-0 mx-auto` rather than
+ * `left-1/2 -translate-x-1/2`: Tailwind v4 compiles translate utilities to the
+ * standalone `translate` property, which composes with the track's inline
+ * `transform` and would shift the active model half its width to the left.
  */
 const SLOT_CLASS: Record<RunwaySlot, string> = {
   center:
-    "left-1/2 -translate-x-1/2 z-30 w-[78%] max-w-[330px] desk:w-[46%] desk:max-w-[430px] opacity-100",
+    "left-0 right-0 mx-auto z-30 w-[78%] max-w-[330px] desk:w-[46%] desk:max-w-[430px] opacity-100",
   left: "hidden desk:block left-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
   right: "hidden desk:block right-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
   "far-left": "hidden desk:block left-[-5.5%] z-0 w-[21%] max-w-[190px] opacity-30 blur-[3px]",

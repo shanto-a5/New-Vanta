@@ -115,7 +115,9 @@ export function Runway({ className = "", activeIndex: controlledIndex, onModelIn
       return;
     }
 
-    const width = stage.clientWidth;
+    // Fractional stage width (not clientWidth, which rounds to an integer) so
+    // the centre lands on the true 50% mark at any viewport width.
+    const width = stage.getBoundingClientRect().width;
     const centerW = Math.min(width * 0.46, 430);
     const nearW = Math.min(width * 0.27, 250);
     const farW = Math.min(width * 0.21, 190);
