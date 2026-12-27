@@ -18,6 +18,12 @@ export interface CartContextValue {
   subtotal: number;
   total: number;
   addItem: (productId: string, size: string, color: string, qty?: number) => void;
+  /**
+   * Move an existing bag line to a different size (e.g. giving a size to an
+   * item that was added without one). If a line with the target size already
+   * exists, quantities are merged so no duplicate entry is created.
+   */
+  changeSize: (productId: string, fromSize: string, color: string, toSize: string) => void;
   removeItem: (productId: string, size: string, color: string) => void;
   updateQty: (productId: string, size: string, color: string, qty: number) => void;
   clearCart: () => void;
@@ -149,6 +155,28 @@ export function CartProvider({
     []
   );
 
+  const changeSize = useCallback(
+    (productId: string, fromSize: string, color: string, toSize: string) => {
+      if (!toSize || toSize === fromSize) return;
+      update((prev) => {
+        const source = prev.find(
+          (i) => i.productId === productId && i.size === fromSize && i.color === color
+        );
+        if (!source) return prev;
+        const target = prev.find(
+          (i) => i.productId === productId && i.size === toSize && i.color === color
+        );
+        if (target) {
+          return prev
+            .filter((i) => i !== source)
+            .map((i) => (i === target ? { ...i, quantity: i.quantity + source.quantity } : i));
+        }
+        return prev.map((i) => (i === source ? { ...i, size: toSize } : i));
+      });
+    },
+    []
+  );
+
   const removeItem = useCallback(
     (productId: string, size: string, color: string) => {
       update((prev) =>
@@ -186,7 +214,7 @@ export function CartProvider({
 
   return (
     <CartContext.Provider
-      value={{ items, count, subtotal, total, addItem, removeItem, updateQty, clearCart, addingItem, setAddingItem }}
+      value={{ items, count, subtotal, total, addItem, changeSize, removeItem, updateQty, clearCart, addingItem, setAddingItem }}
     >
       {children}
     </CartContext.Provider>

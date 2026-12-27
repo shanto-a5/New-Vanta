@@ -24,7 +24,6 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
   const sizeGroupRef = useRef<HTMLDivElement>(null);
   const bubbleRef = useRef<HTMLDivElement>(null);
   const needsSize = Boolean(product.sizes && product.sizes.length > 0);
-  const canAdd = !needsSize || selectedSize !== "";
 
   // Play the size prompt (bounce + "SELECT YOUR SIZE FIRST") when ADD is clicked without a size.
   useEffect(() => {
@@ -40,15 +39,28 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
   }, [sizeWarning]);
 
   const handleAdd = useCallback(() => {
-    if (!canAdd) {
-      // Nothing is added: bounce the size options once and point at them.
+    // Size is optional at add time: chosen size is saved, otherwise the line
+    // enters the bag with an unset size. A missing size only triggers the
+    // gentle bounce + helper reminder — it never blocks the add.
+    const size = needsSize ? selectedSize : "";
+    if (needsSize && !size) {
       setSizeWarning((n) => n + 1);
-      return;
     }
-    cart.addItem(product.id, needsSize ? selectedSize : "", product.colourText, 1);
+    cart.addItem(product.id, size, product.colourText, 1);
     setAdded(true);
     window.setTimeout(() => setAdded(false), 1600);
-  }, [canAdd, cart, needsSize, product.id, product.colourText, selectedSize]);
+  }, [cart, needsSize, product.id, product.colourText, selectedSize]);
+
+  const selectSize = useCallback(
+    (size: string) => {
+      // Sticky selection: tapping the selected size keeps it selected.
+      setSelectedSize(size);
+      setSizeWarning(0);
+      // If this garment is already in the bag without a size, give that line the size.
+      cart.changeSize(product.id, "", product.colourText, size);
+    },
+    [cart, product.id, product.colourText]
+  );
 
   return (
     <div
@@ -116,11 +128,7 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
                   <button
                     key={size}
                     type="button"
-                    onClick={() => {
-                      // Sticky selection: tapping the selected size keeps it selected.
-                      setSelectedSize(size);
-                      setSizeWarning(0);
-                    }}
+                    onClick={() => selectSize(size)}
                     aria-pressed={selectedSize === size}
                     data-testid="size-option"
                     className={
@@ -145,12 +153,9 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
             <button
               type="button"
               onClick={handleAdd}
-              aria-disabled={!canAdd}
               aria-describedby={sizeWarning > 0 ? "size-warning-rail" : undefined}
               data-testid="add-to-bag"
-              className={`inline-flex h-10 items-center justify-center bg-light-primary px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container ${
-                canAdd ? "" : "opacity-40 cursor-not-allowed"
-              }`}
+              className="inline-flex h-10 items-center justify-center bg-light-primary px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container"
             >
               {added ? "ADDED ✓" : "ADD TO BAG"}
             </button>

@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/lib/cart";
@@ -10,9 +11,15 @@ import { formatBdt } from "@/lib/format";
  * Checkout entry view. Reuses the shared cart state (no duplicated cart logic)
  * and shows an honest order summary. No payment provider is connected yet, so
  * no order is placed and no payment is taken.
+ *
+ * Items that were added without a size can be given one here: any product
+ * whose listing exposes size options must have a size selected before an
+ * order can be completed. Products without listed sizes (sizes: null) are
+ * never blocked and no sizes are invented for them.
  */
 export function CheckoutView() {
   const cart = useCart();
+  const [completeAttempted, setCompleteAttempted] = useState(false);
 
   const rows = cart.items
     .map((item) => ({ item, product: getProductById(item.productId) }))
@@ -20,6 +27,11 @@ export function CheckoutView() {
       (row): row is { item: (typeof cart.items)[number]; product: NonNullable<ReturnType<typeof getProductById>> } =>
         Boolean(row.product)
     );
+
+  const missingSizeRows = rows.filter(
+    ({ item, product }) => Boolean(product.sizes && product.sizes.length > 0) && !item.size
+  );
+  const hasMissingSize = missingSizeRows.length > 0;
 
   if (rows.length === 0) {
     return (
@@ -82,40 +94,84 @@ export function CheckoutView() {
             YOUR ITEMS ({cart.count})
           </h2>
           <div className="divide-y divide-light-outline-variant border-y border-light-outline-variant">
-            {rows.map(({ item, product }) => (
-              <article
-                key={`${item.productId}-${item.size}-${item.color}`}
-                className="flex items-start gap-gutter-md py-gutter-lg"
-                data-testid="checkout-item"
-                data-product-id={item.productId}
-              >
-                <div className="relative h-24 w-20 shrink-0 overflow-hidden border border-light-outline-variant bg-white">
-                  <Image
-                    src={product.images.heroWhite}
-                    alt={product.title}
-                    fill
-                    sizes="80px"
-                    className="object-contain p-1"
-                  />
-                </div>
-                <div className="flex min-w-0 flex-1 flex-col gap-gutter-xs">
-                  <div className="flex items-baseline justify-between gap-gutter-sm">
-                    <h3 className="font-title text-title-md text-light-on-surface line-clamp-2">
-                      {product.title}
-                    </h3>
-                    <span className="shrink-0 font-title text-title-md text-light-on-surface tabular-nums">
-                      {formatBdt(product.price * item.quantity)}
+            {rows.map(({ item, product }) => {
+              const needsSize = Boolean(product.sizes && product.sizes.length > 0);
+              const sizeMissing = needsSize && !item.size;
+              return (
+                <article
+                  key={`${item.productId}-${item.size}-${item.color}`}
+                  className="flex items-start gap-gutter-md py-gutter-lg"
+                  data-testid="checkout-item"
+                  data-product-id={item.productId}
+                  data-size-missing={sizeMissing ? "true" : undefined}
+                >
+                  <div className="relative h-24 w-20 shrink-0 overflow-hidden border border-light-outline-variant bg-white">
+                    <Image
+                      src={product.images.heroWhite}
+                      alt={product.title}
+                      fill
+                      sizes="80px"
+                      className="object-contain p-1"
+                    />
+                  </div>
+                  <div className="flex min-w-0 flex-1 flex-col gap-gutter-xs">
+                    <div className="flex items-baseline justify-between gap-gutter-sm">
+                      <h3 className="font-title text-title-md text-light-on-surface line-clamp-2">
+                        {product.title}
+                      </h3>
+                      <span className="shrink-0 font-title text-title-md text-light-on-surface tabular-nums">
+                        {formatBdt(product.price * item.quantity)}
+                      </span>
+                    </div>
+                    {needsSize ? (
+                      <div className="flex flex-col gap-1.5">
+                        {sizeMissing && (
+                          <span
+                            className="font-label text-label-sm uppercase tracking-wide text-accent"
+                            data-testid="checkout-item-size-status"
+                          >
+                            Select a size to continue
+                          </span>
+                        )}
+                        <div
+                          className="flex items-center gap-1.5 flex-wrap"
+                          role="group"
+                          aria-label={`Select size for ${product.title}`}
+                        >
+                          {(product.sizes ?? []).map((size) => (
+                            <button
+                              key={size}
+                              type="button"
+                              onClick={() => cart.changeSize(item.productId, item.size, item.color, size)}
+                              aria-pressed={item.size === size}
+                              aria-label={`Size ${size} for ${product.title}`}
+                              data-testid="checkout-size-option"
+                              className={
+                                item.size === size
+                                  ? "min-w-[32px] h-8 px-2 font-label text-label-sm bg-light-primary text-light-on-primary border border-light-primary"
+                                  : "min-w-[32px] h-8 px-2 font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change"
+                              }
+                            >
+                              {size}
+                            </button>
+                          ))}
+                        </div>
+                        <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
+                          {item.size ? `Size ${item.size} · Qty ${item.quantity}` : `Qty ${item.quantity}`}
+                        </span>
+                      </div>
+                    ) : (
+                      <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
+                        Size selected at retailer · Qty {item.quantity}
+                      </span>
+                    )}
+                    <span className="font-body text-[11px] text-light-on-surface-variant">
+                      {product.priceText} each
                     </span>
                   </div>
-                  <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
-                    {item.size ? `Size ${item.size}` : "Size selected at retailer"} · Qty {item.quantity}
-                  </span>
-                  <span className="font-body text-[11px] text-light-on-surface-variant">
-                    {product.priceText} each
-                  </span>
-                </div>
-              </article>
-            ))}
+                </article>
+              );
+            })}
           </div>
         </div>
 
@@ -140,6 +196,59 @@ export function CheckoutView() {
                 {formatBdt(cart.subtotal)}
               </span>
             </div>
+
+            {hasMissingSize && (
+              <div
+                className="border-t border-light-outline-variant pt-gutter-md"
+                data-testid="checkout-size-missing"
+                role="status"
+              >
+                <p className="font-label text-label-sm uppercase tracking-widest text-accent">
+                  Size required before checkout
+                </p>
+                <p className="mt-2 font-body text-body-sm leading-[18px] text-light-on-surface-variant">
+                  Select a size for{" "}
+                  {missingSizeRows.map(({ item, product }) => product.title).join(", ")} above, then
+                  continue.
+                </p>
+              </div>
+            )}
+
+            <button
+              type="button"
+              onClick={() => setCompleteAttempted(true)}
+              disabled={hasMissingSize}
+              aria-disabled={hasMissingSize}
+              aria-describedby={hasMissingSize ? "checkout-size-missing" : undefined}
+              data-testid="checkout-complete"
+              className={
+                hasMissingSize
+                  ? "inline-flex h-11 w-full items-center justify-center bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md uppercase tracking-widest opacity-40 cursor-not-allowed"
+                  : "inline-flex h-11 w-full items-center justify-center bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md uppercase tracking-widest transition-colors duration-state-change hover:bg-light-primary-container"
+              }
+            >
+              COMPLETE ORDER
+            </button>
+
+            {hasMissingSize ? (
+              <p
+                className="font-body text-[11px] leading-[16px] text-light-on-surface-variant"
+                data-testid="checkout-complete-hint"
+              >
+                Choose a size for each item that has size options to enable checkout.
+              </p>
+            ) : (
+              completeAttempted && (
+                <p
+                  className="font-body text-[11px] leading-[16px] text-light-on-surface-variant"
+                  data-testid="checkout-complete-status"
+                  role="status"
+                >
+                  Online payment is not connected yet. No order has been placed and no payment has
+                  been taken.
+                </p>
+              )
+            )}
 
             <div
               className="border-t border-light-outline-variant pt-gutter-md"

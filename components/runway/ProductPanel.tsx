@@ -83,8 +83,9 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
   const handleAddToBag = useCallback(
     (product: Product) => {
       const needsSize = Boolean(product.sizes && product.sizes.length > 0);
+      // Size is optional at add time: a chosen size is saved, otherwise the
+      // item enters the bag with an unset size ("").
       const size = needsSize ? selectedSizes[product.id] ?? "" : "";
-      if (needsSize && !size) return;
 
       cart.addItem(product.id, size, product.colourText, 1);
 
@@ -140,9 +141,10 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
   );
 
   /**
-   * ADD click entry point. When the garment has listed sizes but none is
-   * selected nothing is added; the size options bounce once and a helper
-   * bubble points at them for ~3 s.
+   * ADD click entry point. The item is always added — with the selected size,
+   * or with an unset size when none is chosen. When a garment has listed sizes
+   * and none is selected yet, the size options bounce once and the helper
+   * bubble points at them for ~3 s as a gentle reminder (never a restriction).
    */
   const handleAddClick = useCallback(
     (product: Product) => {
@@ -153,18 +155,22 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
           productId: product.id,
           nonce: prev && prev.productId === product.id ? prev.nonce + 1 : 1,
         }));
-        return;
       }
       handleAddToBag(product);
     },
     [selectedSizes, handleAddToBag]
   );
 
-  const selectSize = useCallback((productId: string, size: string) => {
-    // Sticky selection: tapping the already-selected size keeps it selected.
-    setSelectedSizes((prev) => ({ ...prev, [productId]: size }));
-    setSizeWarning(null);
-  }, []);
+  const selectSize = useCallback(
+    (product: Product, size: string) => {
+      // Sticky selection: tapping the already-selected size keeps it selected.
+      setSelectedSizes((prev) => ({ ...prev, [product.id]: size }));
+      setSizeWarning(null);
+      // If this garment is already in the bag without a size, give that line the size.
+      cart.changeSize(product.id, "", product.colourText, size);
+    },
+    [cart]
+  );
 
   return (
     <aside
@@ -191,7 +197,6 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
             const state = buttonStates[product.id] || "idle";
             const needsSize = Boolean(product.sizes && product.sizes.length > 0);
             const selectedSize = selectedSizes[product.id] ?? "";
-            const addDisabled = needsSize && !selectedSize;
             const warningVisible = sizeWarning?.productId === product.id;
 
             return (
@@ -258,7 +263,7 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                             size={size}
                             productTitle={product.title}
                             selected={selectedSize === size}
-                            onSelect={() => selectSize(product.id, size)}
+                            onSelect={() => selectSize(product, size)}
                           />
                         ))}
                       </div>
@@ -279,12 +284,9 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                     type="button"
                     onClick={() => handleAddClick(product)}
                     disabled={state === "adding"}
-                    aria-disabled={addDisabled || state === "adding"}
                     aria-describedby={warningVisible ? `size-warning-${product.id}` : undefined}
                     data-testid="add-to-bag"
-                    className={`shrink-0 inline-flex items-center justify-center h-7 px-3 bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-200 font-label text-[11px] leading-none ${
-                      addDisabled || state === "adding" ? "opacity-40 cursor-not-allowed" : ""
-                    }`}
+                    className="shrink-0 inline-flex items-center justify-center h-7 px-3 bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-200 font-label text-[11px] leading-none"
                   >
                     {state === "adding" ? "ADDING…" : state === "added" ? "ADDED ✓" : "ADD"}
                   </button>

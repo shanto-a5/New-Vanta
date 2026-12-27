@@ -115,7 +115,12 @@ export function CartIndicator() {
                       {product.retailer} · {product.priceText} each
                     </span>
                     <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
-                      {item.size ? `Size ${item.size}` : "Size selected at retailer"} × {item.quantity}
+                      {item.size
+                        ? `Size ${item.size}`
+                        : product.sizes && product.sizes.length > 0
+                          ? "Size not selected"
+                          : "Size selected at retailer"}{" "}
+                      × {item.quantity}
                     </span>
                     <div className="flex items-center justify-between gap-2 pt-gutter-sm">
                       <div className="inline-flex items-center border border-light-outline-variant">
