@@ -53,7 +53,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${syne.variable} ${bodoniModa.variable} ${plusJakartaSans.variable} antialiased`}>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${syne.variable} ${bodoniModa.variable} ${plusJakartaSans.variable} antialiased`}
+    >
       <head />
       <body className="min-h-screen bg-light-surface text-light-on-surface">
         <CartProvider products={products}>{children}</CartProvider>

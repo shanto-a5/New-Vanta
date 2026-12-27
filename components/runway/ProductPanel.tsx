@@ -3,6 +3,7 @@
 import { useRef, useState, useCallback, useMemo } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { ScrollToRailLink } from "@/components/ScrollToRailLink";
 import gsap from "gsap";
 import { Product } from "@/models";
 import { RunwayLook } from "@/data/runway";
@@ -252,13 +253,13 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
       </div>
 
       <div className="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2 shrink-0">
-        <Link
-          href="/rail"
+        <ScrollToRailLink
+          testId="explore-the-rail"
           className="font-label text-[11px] leading-[16px] xl:text-label-md uppercase tracking-wider xl:tracking-widest text-light-on-surface hover:text-accent transition-colors duration-200 inline-flex items-center gap-1 whitespace-nowrap"
         >
           <span>EXPLORE THE RAIL</span>
-          <span aria-hidden="true">↘</span>
-        </Link>
+          <span aria-hidden="true">↓</span>
+        </ScrollToRailLink>
         <Link
           href="/about#materials"
           className="font-label text-[11px] leading-[16px] xl:text-label-sm uppercase tracking-wider xl:tracking-widest text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-200 whitespace-nowrap"
