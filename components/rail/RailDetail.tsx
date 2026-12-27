@@ -2,9 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import gsap from "gsap";
 import { Product } from "@/models";
 import { useCart } from "@/lib/cart";
 import { formatCheckedDate } from "@/lib/format";
+import { playSizePrompt, SizePromptBubble } from "@/components/SizePrompt";
 
 interface RailDetailProps {
   product: Product;
@@ -16,26 +18,33 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
   const cart = useCart();
   const [selectedSize, setSelectedSize] = useState("");
   const [added, setAdded] = useState(false);
-  const [sizePrompted, setSizePrompted] = useState(false);
-  const promptTimer = useRef<number | null>(null);
+  // 0 = hidden; any higher number is the current prompt run (re-clicks bump it).
+  const [sizeWarning, setSizeWarning] = useState(0);
+  const warningTl = useRef<gsap.core.Timeline | null>(null);
+  const sizeGroupRef = useRef<HTMLDivElement>(null);
+  const bubbleRef = useRef<HTMLDivElement>(null);
   const needsSize = Boolean(product.sizes && product.sizes.length > 0);
   const canAdd = !needsSize || selectedSize !== "";
 
+  // Play the size prompt (bounce + "SELECT YOUR SIZE FIRST") when ADD is clicked without a size.
   useEffect(() => {
-    return () => {
-      if (promptTimer.current !== null) window.clearTimeout(promptTimer.current);
-    };
-  }, []);
+    if (sizeWarning === 0) return;
+    const group = sizeGroupRef.current;
+    const chips = group ? Array.from(group.querySelectorAll<HTMLElement>('[data-testid="size-option"]')) : [];
+    return playSizePrompt({
+      tlRef: warningTl,
+      chips,
+      bubble: bubbleRef.current,
+      onDone: () => setSizeWarning(0),
+    });
+  }, [sizeWarning]);
 
   const handleAdd = useCallback(() => {
     if (!canAdd) {
-      // Explain the disabled-looking button instead of failing silently.
-      setSizePrompted(true);
-      if (promptTimer.current !== null) window.clearTimeout(promptTimer.current);
-      promptTimer.current = window.setTimeout(() => setSizePrompted(false), 2600);
+      // Nothing is added: bounce the size options once and point at them.
+      setSizeWarning((n) => n + 1);
       return;
     }
-    setSizePrompted(false);
     cart.addItem(product.id, needsSize ? selectedSize : "", product.colourText, 1);
     setAdded(true);
     window.setTimeout(() => setAdded(false), 1600);
@@ -97,9 +106,9 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
           )}
 
           {needsSize ? (
-            <div className="mt-1 flex flex-col gap-1.5">
+            <div ref={sizeGroupRef} className="relative mt-1 flex flex-col gap-1.5">
               <div
-                className={`flex items-center gap-1.5 flex-wrap ${sizePrompted ? "animate-pulse" : ""}`}
+                className="flex items-center gap-1.5 flex-wrap"
                 role="group"
                 aria-label={`Select size for ${product.title}`}
               >
@@ -110,31 +119,21 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
                     onClick={() => {
                       // Sticky selection: tapping the selected size keeps it selected.
                       setSelectedSize(size);
-                      setSizePrompted(false);
+                      setSizeWarning(0);
                     }}
                     aria-pressed={selectedSize === size}
                     data-testid="size-option"
                     className={
                       selectedSize === size
                         ? "min-w-[32px] h-8 px-2 font-label text-label-sm bg-light-primary text-light-on-primary border border-light-primary"
-                        : `min-w-[32px] h-8 px-2 font-label text-label-sm text-light-on-surface-variant border hover:border-light-primary transition-colors duration-state-change ${
-                            sizePrompted ? "border-light-primary" : "border-light-outline-variant"
-                          }`
+                        : "min-w-[32px] h-8 px-2 font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change"
                     }
                   >
                     {size}
                   </button>
                 ))}
               </div>
-              {sizePrompted && !canAdd && (
-                <span
-                  role="alert"
-                  data-testid="size-required-hint"
-                  className="font-label text-[11px] uppercase tracking-wider text-light-primary"
-                >
-                  Select a size to add to your bag
-                </span>
-              )}
+              {sizeWarning > 0 && <SizePromptBubble id="size-warning-rail" bubbleRef={bubbleRef} />}
             </div>
           ) : (
             <p className="font-body text-body-sm italic text-light-on-surface-variant">
@@ -147,6 +146,7 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
               type="button"
               onClick={handleAdd}
               aria-disabled={!canAdd}
+              aria-describedby={sizeWarning > 0 ? "size-warning-rail" : undefined}
               data-testid="add-to-bag"
               className={`inline-flex h-10 items-center justify-center bg-light-primary px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container ${
                 canAdd ? "" : "opacity-40 cursor-not-allowed"

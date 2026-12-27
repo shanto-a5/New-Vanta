@@ -4,6 +4,7 @@ import { useRef, useState, useCallback, useMemo, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ScrollToRailLink } from "@/components/ScrollToRailLink";
+import { playSizePrompt, SizePromptBubble } from "@/components/SizePrompt";
 import gsap from "gsap";
 import { Product } from "@/models";
 import { RunwayLook } from "@/data/runway";
@@ -19,13 +20,11 @@ interface ProductPanelProps {
 function SizeOption({
   size,
   selected,
-  highlight,
   onSelect,
   productTitle,
 }: {
   size: string;
   selected: boolean;
-  highlight?: boolean;
   onSelect: () => void;
   productTitle: string;
 }) {
@@ -39,9 +38,7 @@ function SizeOption({
       className={
         selected
           ? "min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none bg-light-primary text-light-on-primary border border-light-primary"
-          : `min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none text-light-on-surface-variant border hover:border-light-outline-variant transition-colors duration-200 ${
-              highlight ? "border-light-primary" : "border-transparent"
-            }`
+          : "min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none text-light-on-surface-variant border border-transparent hover:border-light-outline-variant transition-colors duration-200"
       }
     >
       {size}
@@ -52,17 +49,29 @@ function SizeOption({
 export function ProductPanel({ look, products, className = "" }: ProductPanelProps) {
   const [selectedSizes, setSelectedSizes] = useState<Record<string, string>>({});
   const [buttonStates, setButtonStates] = useState<Record<string, "idle" | "adding" | "added">>({});
-  const [sizePromptId, setSizePromptId] = useState<string | null>(null);
-  const sizePromptTimer = useRef<number | null>(null);
+  const [sizeWarning, setSizeWarning] = useState<{ productId: string; nonce: number } | null>(null);
+  const warningTl = useRef<gsap.core.Timeline | null>(null);
+  const sizeWarningBubbleRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
   const buttonRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const cart = useCart();
   const reducedMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
 
+  // Play the size prompt (bounce + "SELECT YOUR SIZE FIRST") for the flagged row.
   useEffect(() => {
-    return () => {
-      if (sizePromptTimer.current !== null) window.clearTimeout(sizePromptTimer.current);
-    };
-  }, []);
+    if (!sizeWarning) return;
+    const row = panelRef.current?.querySelector(
+      `[data-testid="look-product"][data-product-id="${sizeWarning.productId}"]`
+    );
+    const chips = row ? Array.from(row.querySelectorAll<HTMLElement>('[data-testid="size-option"]')) : [];
+    const bubble = row?.querySelector<HTMLElement>('[data-testid="size-required-hint"]') ?? null;
+    return playSizePrompt({
+      tlRef: warningTl,
+      chips,
+      bubble,
+      onDone: () => setSizeWarning(null),
+    });
+  }, [sizeWarning]);
 
   const lookProducts = useMemo(() => {
     const byId = new Map(products.map((p) => [p.id, p]));
@@ -132,20 +141,20 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
 
   /**
    * ADD click entry point. When the garment has listed sizes but none is
-   * selected the button is not silently dead: it flags the size row with a
-   * short prompt so the customer knows why nothing was added.
+   * selected nothing is added; the size options bounce once and a helper
+   * bubble points at them for ~3 s.
    */
   const handleAddClick = useCallback(
     (product: Product) => {
       const needsSize = Boolean(product.sizes && product.sizes.length > 0);
       const size = needsSize ? selectedSizes[product.id] ?? "" : "";
       if (needsSize && !size) {
-        setSizePromptId(product.id);
-        if (sizePromptTimer.current !== null) window.clearTimeout(sizePromptTimer.current);
-        sizePromptTimer.current = window.setTimeout(() => setSizePromptId(null), 2600);
+        setSizeWarning((prev) => ({
+          productId: product.id,
+          nonce: prev && prev.productId === product.id ? prev.nonce + 1 : 1,
+        }));
         return;
       }
-      setSizePromptId(null);
       handleAddToBag(product);
     },
     [selectedSizes, handleAddToBag]
@@ -154,11 +163,12 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
   const selectSize = useCallback((productId: string, size: string) => {
     // Sticky selection: tapping the already-selected size keeps it selected.
     setSelectedSizes((prev) => ({ ...prev, [productId]: size }));
-    setSizePromptId(null);
+    setSizeWarning(null);
   }, []);
 
   return (
     <aside
+      ref={panelRef}
       aria-label="In This Look"
       className={`desk:col-span-3 min-w-0 min-h-0 bg-light-surface flex flex-col justify-between border-t desk:border-t-0 border-light-outline-variant p-4 xl:p-8 ${className}`.trim()}
       data-testid="product-panel"
@@ -182,7 +192,7 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
             const needsSize = Boolean(product.sizes && product.sizes.length > 0);
             const selectedSize = selectedSizes[product.id] ?? "";
             const addDisabled = needsSize && !selectedSize;
-            const sizePrompted = sizePromptId === product.id && addDisabled;
+            const warningVisible = sizeWarning?.productId === product.id;
 
             return (
               <article
@@ -235,10 +245,10 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                 </div>
 
                 <div className="flex items-start justify-between gap-2">
-                  <div className="flex flex-col gap-1 min-w-0">
+                  <div className="relative flex flex-col gap-1 min-w-0">
                     {needsSize ? (
                       <div
-                        className={`flex items-center gap-1 flex-wrap ${sizePrompted ? "animate-pulse" : ""}`}
+                        className="flex items-center gap-1 flex-wrap"
                         role="group"
                         aria-label={`Select size for ${product.title}`}
                       >
@@ -247,7 +257,6 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                             key={size}
                             size={size}
                             productTitle={product.title}
-                            highlight={sizePrompted}
                             selected={selectedSize === size}
                             onSelect={() => selectSize(product.id, size)}
                           />
@@ -258,15 +267,8 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                         Size on retailer&apos;s page
                       </p>
                     )}
-                    {sizePrompted && (
-                      <span
-                        role="alert"
-                        id={`size-hint-${product.id}`}
-                        data-testid="size-required-hint"
-                        className="font-label text-[10px] leading-[14px] uppercase tracking-wider text-light-primary"
-                      >
-                        Select a size to add
-                      </span>
+                    {warningVisible && (
+                      <SizePromptBubble id={`size-warning-${product.id}`} bubbleRef={sizeWarningBubbleRef} />
                     )}
                   </div>
 
@@ -278,7 +280,7 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                     onClick={() => handleAddClick(product)}
                     disabled={state === "adding"}
                     aria-disabled={addDisabled || state === "adding"}
-                    aria-describedby={sizePrompted ? `size-hint-${product.id}` : undefined}
+                    aria-describedby={warningVisible ? `size-warning-${product.id}` : undefined}
                     data-testid="add-to-bag"
                     className={`shrink-0 inline-flex items-center justify-center h-7 px-3 bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-200 font-label text-[11px] leading-none ${
                       addDisabled || state === "adding" ? "opacity-40 cursor-not-allowed" : ""
