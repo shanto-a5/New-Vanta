@@ -4,19 +4,37 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import type { RunwayLook } from "@/data/runway";
 
+export type RunwaySlot = "far-left" | "left" | "center" | "right" | "far-right" | "hidden";
+
 interface ModelProps {
   look: RunwayLook;
-  position?: "left" | "center" | "right";
-  isActive?: boolean;
+  slot: RunwaySlot;
+  isActive: boolean;
   priority?: boolean;
   onSelect?: () => void;
+  registerEl?: (id: string, el: HTMLElement | null) => void;
 }
+
+/**
+ * Fallback slot styling. On desktop, Runway's GSAP track takes over and sets
+ * inline geometry (position, width, transform, opacity, blur, z-index) every
+ * frame; these classes match the resting layout of each slot so the very first
+ * paint (before hydration) and mobile (single centred model) look right.
+ */
+const SLOT_CLASS: Record<RunwaySlot, string> = {
+  center:
+    "left-1/2 -translate-x-1/2 z-30 w-[78%] max-w-[330px] desk:w-[46%] desk:max-w-[430px] opacity-100",
+  left: "hidden desk:block left-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
+  right: "hidden desk:block right-[8%] z-10 w-[27%] max-w-[250px] opacity-60 blur-[1.4px]",
+  "far-left": "hidden desk:block left-[-5.5%] z-0 w-[21%] max-w-[190px] opacity-30 blur-[3px]",
+  "far-right": "hidden desk:block right-[-5.5%] z-0 w-[21%] max-w-[190px] opacity-30 blur-[3px]",
+  hidden: "hidden",
+};
 
 /**
  * Runway model image.
  *
- * The production model images are 2:3 portraits on a pure #FFFFFF background
- * (not transparent cutouts):
+ * The production model images are 2:3 portraits on a pure #FFFFFF background:
  * - The desktop and mobile WebP variants are served via <picture> so phones
  *   never download the larger file.
  * - `mix-blend-multiply` lets the pure-white studio background disappear into
@@ -24,13 +42,13 @@ interface ModelProps {
  *   in a visible white rectangle.
  * - `object-contain object-bottom` keeps the whole body — shoes included — in
  *   frame and anchored to the runway floor at every viewport height.
- * - Side models are smaller, dimmed and softly blurred; the centre model is
- *   dominant and sharp. Position classes live on the wrapper so GSAP's
- *   entrance transform never fights the static scale/blur styling.
+ * - The outer element is positioned by the Runway track (imperative GSAP
+ *   layout); the inner element only plays a one-off entrance tween on mount so
+ *   the two never fight over transforms.
  */
-export function Model({ look, position = "center", isActive = true, priority = false, onSelect }: ModelProps) {
+export function Model({ look, slot, isActive, priority = false, onSelect, registerEl }: ModelProps) {
   const innerRef = useRef<HTMLDivElement>(null);
-  const isCenter = position === "center";
+  const isCenter = slot === "center";
 
   useEffect(() => {
     const element = innerRef.current;
@@ -41,27 +59,14 @@ export function Model({ look, position = "center", isActive = true, priority = f
 
     const tween = gsap.fromTo(
       element,
-      {
-        opacity: 0,
-        x: isCenter ? 0 : position === "left" ? -28 : 28,
-        y: isCenter ? 12 : 0,
-        scale: isCenter ? 0.97 : 0.96,
-      },
-      {
-        opacity: 1,
-        x: 0,
-        y: 0,
-        scale: 1,
-        duration: 0.55,
-        ease: "power2.out",
-        clearProps: "all",
-      }
+      { opacity: 0, y: 12, scale: 0.97 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "power2.out", clearProps: "all" }
     );
 
     return () => {
       tween.kill();
     };
-  }, [position, look.id, isCenter]);
+  }, []);
 
   const image = (
     <div ref={innerRef} className="h-full w-full">
@@ -84,31 +89,34 @@ export function Model({ look, position = "center", isActive = true, priority = f
     </div>
   );
 
-  if (isCenter) {
-    return (
-      <div
-        data-testid="runway-model"
-        data-look-id={look.id}
-        data-position="center"
-        className="relative z-20 h-full w-[78%] max-w-[330px] desk:w-[46%] desk:max-w-[430px] origin-bottom select-none mix-blend-multiply"
-      >
-        {image}
-      </div>
-    );
-  }
+  const baseClass = `absolute inset-y-0 h-full origin-bottom select-none mix-blend-multiply ${SLOT_CLASS[slot]}`;
 
-  const isLeft = position === "left";
+  const isLeftSide = slot === "left" || slot === "far-left";
+  const label = isCenter
+    ? undefined
+    : slot === "left"
+      ? `Previous look: ${look.name}`
+      : slot === "right"
+        ? `Next look: ${look.name}`
+        : `${isLeftSide ? "Earlier" : "Later"} look: ${look.name}`;
 
+  // Always the same element type so the DOM node survives slot changes — the
+  // track's inline geometry stays intact while a model slides between slots.
   return (
     <button
       type="button"
-      onClick={onSelect}
-      aria-label={isLeft ? `Previous look: ${look.name}` : `Next look: ${look.name}`}
+      ref={(el) => registerEl?.(look.id, el)}
+      onClick={isCenter ? undefined : onSelect}
+      tabIndex={isCenter ? -1 : 0}
+      aria-label={label}
       data-testid="runway-model"
       data-look-id={look.id}
-      data-position={position}
-      className={`group absolute bottom-0 z-10 hidden desk:block h-[78%] w-[28%] max-w-[270px] origin-bottom scale-90 opacity-55 blur-[2.5px] mix-blend-multiply cursor-pointer select-none transition-[opacity,filter,transform] duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] hover:opacity-80 hover:blur-[1px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary ${
-        isLeft ? "left-[3%]" : "right-[3%]"
+      data-position={slot}
+      data-active={isCenter ? "true" : "false"}
+      className={`${baseClass} ${
+        isCenter
+          ? "cursor-grab"
+          : "cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
       }`}
     >
       {image}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Product } from "@/models";
 import { useCart } from "@/lib/cart";
@@ -16,11 +16,26 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
   const cart = useCart();
   const [selectedSize, setSelectedSize] = useState("");
   const [added, setAdded] = useState(false);
+  const [sizePrompted, setSizePrompted] = useState(false);
+  const promptTimer = useRef<number | null>(null);
   const needsSize = Boolean(product.sizes && product.sizes.length > 0);
   const canAdd = !needsSize || selectedSize !== "";
 
+  useEffect(() => {
+    return () => {
+      if (promptTimer.current !== null) window.clearTimeout(promptTimer.current);
+    };
+  }, []);
+
   const handleAdd = useCallback(() => {
-    if (!canAdd) return;
+    if (!canAdd) {
+      // Explain the disabled-looking button instead of failing silently.
+      setSizePrompted(true);
+      if (promptTimer.current !== null) window.clearTimeout(promptTimer.current);
+      promptTimer.current = window.setTimeout(() => setSizePrompted(false), 2600);
+      return;
+    }
+    setSizePrompted(false);
     cart.addItem(product.id, needsSize ? selectedSize : "", product.colourText, 1);
     setAdded(true);
     window.setTimeout(() => setAdded(false), 1600);
@@ -82,27 +97,44 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
           )}
 
           {needsSize ? (
-            <div
-              className="mt-1 flex items-center gap-1.5 flex-wrap"
-              role="group"
-              aria-label={`Select size for ${product.title}`}
-            >
-              {(product.sizes ?? []).map((size) => (
-                <button
-                  key={size}
-                  type="button"
-                  onClick={() => setSelectedSize((prev) => (prev === size ? "" : size))}
-                  aria-pressed={selectedSize === size}
-                  data-testid="size-option"
-                  className={
-                    selectedSize === size
-                      ? "min-w-[32px] h-8 px-2 font-label text-label-sm bg-light-primary text-light-on-primary border border-light-primary"
-                      : "min-w-[32px] h-8 px-2 font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change"
-                  }
+            <div className="mt-1 flex flex-col gap-1.5">
+              <div
+                className={`flex items-center gap-1.5 flex-wrap ${sizePrompted ? "animate-pulse" : ""}`}
+                role="group"
+                aria-label={`Select size for ${product.title}`}
+              >
+                {(product.sizes ?? []).map((size) => (
+                  <button
+                    key={size}
+                    type="button"
+                    onClick={() => {
+                      // Sticky selection: tapping the selected size keeps it selected.
+                      setSelectedSize(size);
+                      setSizePrompted(false);
+                    }}
+                    aria-pressed={selectedSize === size}
+                    data-testid="size-option"
+                    className={
+                      selectedSize === size
+                        ? "min-w-[32px] h-8 px-2 font-label text-label-sm bg-light-primary text-light-on-primary border border-light-primary"
+                        : `min-w-[32px] h-8 px-2 font-label text-label-sm text-light-on-surface-variant border hover:border-light-primary transition-colors duration-state-change ${
+                            sizePrompted ? "border-light-primary" : "border-light-outline-variant"
+                          }`
+                    }
+                  >
+                    {size}
+                  </button>
+                ))}
+              </div>
+              {sizePrompted && !canAdd && (
+                <span
+                  role="alert"
+                  data-testid="size-required-hint"
+                  className="font-label text-[11px] uppercase tracking-wider text-light-primary"
                 >
-                  {size}
-                </button>
-              ))}
+                  Select a size to add to your bag
+                </span>
+              )}
             </div>
           ) : (
             <p className="font-body text-body-sm italic text-light-on-surface-variant">
@@ -114,9 +146,11 @@ export function RailDetail({ product, onClose }: RailDetailProps) {
             <button
               type="button"
               onClick={handleAdd}
-              disabled={!canAdd}
+              aria-disabled={!canAdd}
               data-testid="add-to-bag"
-              className="inline-flex h-10 items-center justify-center bg-light-primary px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container disabled:cursor-not-allowed disabled:opacity-40"
+              className={`inline-flex h-10 items-center justify-center bg-light-primary px-gutter-lg font-label text-label-md uppercase tracking-widest text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container ${
+                canAdd ? "" : "opacity-40 cursor-not-allowed"
+              }`}
             >
               {added ? "ADDED ✓" : "ADD TO BAG"}
             </button>

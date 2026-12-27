@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, useCallback, useMemo } from "react";
+import { useRef, useState, useCallback, useMemo, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ScrollToRailLink } from "@/components/ScrollToRailLink";
@@ -19,11 +19,13 @@ interface ProductPanelProps {
 function SizeOption({
   size,
   selected,
+  highlight,
   onSelect,
   productTitle,
 }: {
   size: string;
   selected: boolean;
+  highlight?: boolean;
   onSelect: () => void;
   productTitle: string;
 }) {
@@ -37,7 +39,9 @@ function SizeOption({
       className={
         selected
           ? "min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none bg-light-primary text-light-on-primary border border-light-primary"
-          : "min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none text-light-on-surface-variant border border-transparent hover:border-light-outline-variant transition-colors duration-200"
+          : `min-w-[28px] h-7 px-1.5 font-label text-[11px] leading-none text-light-on-surface-variant border hover:border-light-outline-variant transition-colors duration-200 ${
+              highlight ? "border-light-primary" : "border-transparent"
+            }`
       }
     >
       {size}
@@ -48,9 +52,17 @@ function SizeOption({
 export function ProductPanel({ look, products, className = "" }: ProductPanelProps) {
   const [selectedSizes, setSelectedSizes] = useState<Record<string, string>>({});
   const [buttonStates, setButtonStates] = useState<Record<string, "idle" | "adding" | "added">>({});
+  const [sizePromptId, setSizePromptId] = useState<string | null>(null);
+  const sizePromptTimer = useRef<number | null>(null);
   const buttonRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const cart = useCart();
   const reducedMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+
+  useEffect(() => {
+    return () => {
+      if (sizePromptTimer.current !== null) window.clearTimeout(sizePromptTimer.current);
+    };
+  }, []);
 
   const lookProducts = useMemo(() => {
     const byId = new Map(products.map((p) => [p.id, p]));
@@ -118,6 +130,33 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
     [selectedSizes, cart, reducedMotion]
   );
 
+  /**
+   * ADD click entry point. When the garment has listed sizes but none is
+   * selected the button is not silently dead: it flags the size row with a
+   * short prompt so the customer knows why nothing was added.
+   */
+  const handleAddClick = useCallback(
+    (product: Product) => {
+      const needsSize = Boolean(product.sizes && product.sizes.length > 0);
+      const size = needsSize ? selectedSizes[product.id] ?? "" : "";
+      if (needsSize && !size) {
+        setSizePromptId(product.id);
+        if (sizePromptTimer.current !== null) window.clearTimeout(sizePromptTimer.current);
+        sizePromptTimer.current = window.setTimeout(() => setSizePromptId(null), 2600);
+        return;
+      }
+      setSizePromptId(null);
+      handleAddToBag(product);
+    },
+    [selectedSizes, handleAddToBag]
+  );
+
+  const selectSize = useCallback((productId: string, size: string) => {
+    // Sticky selection: tapping the already-selected size keeps it selected.
+    setSelectedSizes((prev) => ({ ...prev, [productId]: size }));
+    setSizePromptId(null);
+  }, []);
+
   return (
     <aside
       aria-label="In This Look"
@@ -143,6 +182,7 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
             const needsSize = Boolean(product.sizes && product.sizes.length > 0);
             const selectedSize = selectedSizes[product.id] ?? "";
             const addDisabled = needsSize && !selectedSize;
+            const sizePrompted = sizePromptId === product.id && addDisabled;
 
             return (
               <article
@@ -194,43 +234,55 @@ export function ProductPanel({ look, products, className = "" }: ProductPanelPro
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between gap-2">
-                  {needsSize ? (
-                    <div
-                      className="flex items-center gap-1 flex-wrap"
-                      role="group"
-                      aria-label={`Select size for ${product.title}`}
-                    >
-                      {(product.sizes ?? []).map((size) => (
-                        <SizeOption
-                          key={size}
-                          size={size}
-                          productTitle={product.title}
-                          selected={selectedSize === size}
-                          onSelect={() =>
-                            setSelectedSizes((prev) => ({
-                              ...prev,
-                              [product.id]: prev[product.id] === size ? "" : size,
-                            }))
-                          }
-                        />
-                      ))}
-                    </div>
-                  ) : (
-                    <p className="font-body text-[10px] leading-[14px] italic text-light-on-surface-variant">
-                      Size on retailer&apos;s page
-                    </p>
-                  )}
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex flex-col gap-1 min-w-0">
+                    {needsSize ? (
+                      <div
+                        className={`flex items-center gap-1 flex-wrap ${sizePrompted ? "animate-pulse" : ""}`}
+                        role="group"
+                        aria-label={`Select size for ${product.title}`}
+                      >
+                        {(product.sizes ?? []).map((size) => (
+                          <SizeOption
+                            key={size}
+                            size={size}
+                            productTitle={product.title}
+                            highlight={sizePrompted}
+                            selected={selectedSize === size}
+                            onSelect={() => selectSize(product.id, size)}
+                          />
+                        ))}
+                      </div>
+                    ) : (
+                      <p className="font-body text-[10px] leading-[14px] italic text-light-on-surface-variant">
+                        Size on retailer&apos;s page
+                      </p>
+                    )}
+                    {sizePrompted && (
+                      <span
+                        role="alert"
+                        id={`size-hint-${product.id}`}
+                        data-testid="size-required-hint"
+                        className="font-label text-[10px] leading-[14px] uppercase tracking-wider text-light-primary"
+                      >
+                        Select a size to add
+                      </span>
+                    )}
+                  </div>
 
                   <button
                     ref={(el) => {
                       buttonRefs.current[product.id] = el;
                     }}
                     type="button"
-                    onClick={() => handleAddToBag(product)}
-                    disabled={addDisabled || state === "adding"}
+                    onClick={() => handleAddClick(product)}
+                    disabled={state === "adding"}
+                    aria-disabled={addDisabled || state === "adding"}
+                    aria-describedby={sizePrompted ? `size-hint-${product.id}` : undefined}
                     data-testid="add-to-bag"
-                    className="shrink-0 inline-flex items-center justify-center h-7 px-3 bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-200 font-label text-[11px] leading-none disabled:opacity-40 disabled:cursor-not-allowed"
+                    className={`shrink-0 inline-flex items-center justify-center h-7 px-3 bg-light-primary text-light-on-primary border border-light-primary uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-200 font-label text-[11px] leading-none ${
+                      addDisabled || state === "adding" ? "opacity-40 cursor-not-allowed" : ""
+                    }`}
                   >
                     {state === "adding" ? "ADDING…" : state === "added" ? "ADDED ✓" : "ADD"}
                   </button>
