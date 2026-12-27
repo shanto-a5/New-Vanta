@@ -27,12 +27,16 @@ export function RunwaySection() {
 
   return (
     <section
-      className="flex-1 grid grid-cols-12 border-b border-light-outline-variant lg:min-h-[780px]"
+      className="flex-1 min-h-0 grid grid-cols-1 desk:grid-cols-12 border-b border-light-outline-variant"
       data-testid="runway-section"
     >
-      <div className="col-span-12 lg:col-span-8 xl:col-span-9 bg-white relative flex flex-col overflow-hidden lg:border-r border-light-outline-variant">
-        <div className="flex items-center justify-between gap-3 px-page-margin-mobile md:px-page-margin pt-5 pb-3 z-10">
-          <div className="flex items-center gap-gutter-md min-w-0">
+      {/* Runway stage — 9/12 (75%) of desktop width */}
+      <section
+        aria-label="Interactive Runway Stage"
+        className="desk:col-span-9 min-w-0 min-h-0 bg-light-surface-container-low relative flex flex-col justify-between overflow-hidden desk:border-r border-light-outline-variant p-4 desk:p-6 xl:p-8"
+      >
+        <div className="flex items-center justify-between gap-3 z-10 shrink-0">
+          <div className="flex items-center gap-4 min-w-0">
             <span className="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest whitespace-nowrap">
               AW26 RUNWAY
             </span>
@@ -43,35 +47,20 @@ export function RunwaySection() {
               LOOK {String(activeIndex + 1).padStart(2, "0")} / {String(totalLooks).padStart(2, "0")}
             </span>
           </div>
-          <div className="flex items-center gap-gutter-sm">
+          <div className="flex items-center gap-1.5">
             <button
               type="button"
               onClick={() => goTo(activeIndex - 1)}
-              className="w-9 h-9 border border-light-outline-variant bg-white flex items-center justify-center hover:border-light-primary transition-colors duration-state-change"
+              className="w-9 h-9 border border-light-outline-variant bg-light-surface flex items-center justify-center hover:border-light-primary transition-colors duration-200"
               aria-label="Previous look"
               data-testid="prev-look"
             >
               <ChevronIcon direction="left" />
             </button>
-            <div className="hidden sm:flex items-center gap-gutter-sm" role="tablist" aria-label="Looks">
-              {runwayLooks.map((look, i) => (
-                <button
-                  key={look.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={i === activeIndex}
-                  aria-label={`Go to ${look.name}`}
-                  onClick={() => goTo(i)}
-                  className={`h-1.5 w-3 transition-colors duration-state-change ${
-                    i === activeIndex ? "bg-light-primary" : "bg-light-outline-variant hover:bg-light-primary"
-                  }`}
-                />
-              ))}
-            </div>
             <button
               type="button"
               onClick={() => goTo(activeIndex + 1)}
-              className="w-9 h-9 border border-light-outline-variant bg-white flex items-center justify-center hover:border-light-primary transition-colors duration-state-change"
+              className="w-9 h-9 border border-light-outline-variant bg-light-surface flex items-center justify-center hover:border-light-primary transition-colors duration-200"
               aria-label="Next look"
               data-testid="next-look"
             >
@@ -80,22 +69,34 @@ export function RunwaySection() {
           </div>
         </div>
 
-        <Runway
-          className="px-page-margin-mobile md:px-page-margin"
-          activeIndex={activeIndex}
-          onModelIndex={setActiveIndex}
-        />
+        <Runway activeIndex={activeIndex} onModelIndex={setActiveIndex} />
 
-        <div className="flex items-center justify-between gap-3 z-10 px-page-margin-mobile md:px-page-margin pt-3 pb-4 border-t border-light-outline-variant">
+        <div className="flex items-center justify-between gap-3 z-10 shrink-0 pt-2 desk:pt-3 border-t border-light-outline-variant">
           <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
-            DRAG HORIZONTALLY OR USE THE ARROWS
+            <span className="desk:hidden">SWIPE LOOK</span>
+            <span className="hidden desk:inline">DRAG HORIZONTALLY OR SELECT MODEL</span>
           </span>
-          <span className="font-label text-label-sm uppercase text-light-on-surface-variant tabular-nums">
-            {activeLook.name} · {activeLook.products.length} PIECES
-          </span>
+          <div className="flex items-center gap-2" role="tablist" aria-label="Looks">
+            {runwayLooks.map((look, i) => (
+              <button
+                key={look.id}
+                type="button"
+                role="tab"
+                aria-selected={i === activeIndex}
+                aria-label={`Go to ${look.name}`}
+                onClick={() => goTo(i)}
+                className={`h-1 transition-all duration-200 ${
+                  i === activeIndex
+                    ? "w-5 bg-light-primary"
+                    : "w-2 bg-light-outline-variant hover:bg-light-primary"
+                }`}
+              />
+            ))}
+          </div>
         </div>
-      </div>
+      </section>
 
+      {/* IN THIS LOOK — 3/12 (25%) of desktop width */}
       <ProductPanel look={activeLook} products={products} />
     </section>
   );

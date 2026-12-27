@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme inline {
+  /* Desktop composition breakpoint (930px tablet-landscape test viewport included) */
+  --breakpoint-desk: 900px;
+
   --color-accent: #B83A2D;
   --color-on-accent: #FFFFFF;
   --color-success: #2E6F40;

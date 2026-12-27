@@ -7,6 +7,7 @@ interface RailItemProps {
   product: Product;
   isSelected: boolean;
   onSelect: (product: Product) => void;
+  priority?: boolean;
   className?: string;
 }
 
@@ -15,7 +16,7 @@ interface RailItemProps {
  * (leaving the empty hanger visible) and opens its detail panel below the rail.
  * Garment-only cutouts are preferred; otherwise the pure-white catalogue image is used.
  */
-export function RailItem({ product, isSelected, onSelect, className = "" }: RailItemProps) {
+export function RailItem({ product, isSelected, onSelect, priority = false, className = "" }: RailItemProps) {
   return (
     <button
       type="button"
@@ -51,6 +52,7 @@ export function RailItem({ product, isSelected, onSelect, className = "" }: Rail
           alt={product.title}
           fill
           sizes="132px"
+          loading={priority ? "eager" : "lazy"}
           draggable={false}
           className={`object-contain p-2 transition-all duration-500 ease-out ${
             isSelected ? "-translate-y-4 scale-90 opacity-0" : "opacity-100 group-hover:scale-[1.03]"

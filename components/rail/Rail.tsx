@@ -71,15 +71,15 @@ export function Rail({ className = "" }: RailProps) {
       data-testid="rail-section"
     >
       <div className="px-page-margin-mobile md:px-page-margin">
-        <div className="mb-6 flex items-end justify-between gap-4">
-          <div className="flex items-center gap-gutter-sm">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div className="flex items-center gap-gutter-sm min-w-0">
             <div className="h-4 w-px bg-light-primary" />
-            <h2 className="font-headline text-headline-md uppercase tracking-tight">THE RAIL</h2>
-            <span className="font-label text-label-sm uppercase text-light-on-surface-variant tabular-nums">
+            <h2 className="font-headline text-headline-md uppercase tracking-tight whitespace-nowrap">THE RAIL</h2>
+            <span className="font-label text-label-sm uppercase text-light-on-surface-variant tabular-nums whitespace-nowrap">
               {products.length} PIECES
             </span>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="hidden sm:flex items-center gap-2">
             <button
               type="button"
               onClick={() => scrollByAmount(-360)}
@@ -110,12 +110,13 @@ export function Rail({ className = "" }: RailProps) {
           onMouseUp={handleDragEnd}
           onMouseLeave={handleDragEnd}
         >
-          {products.map((product) => (
+          {products.map((product, index) => (
             <RailItem
               key={product.id}
               product={product}
               isSelected={selectedProductId === product.id}
               onSelect={handleSelect}
+              priority={index < 4}
             />
           ))}
         </div>

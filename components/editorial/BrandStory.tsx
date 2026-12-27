@@ -76,7 +76,7 @@ export function BrandStory({ className = "" }: BrandStoryProps) {
               </div>
             </div>
 
-            <div>
+            <div id="materials" className="scroll-mt-24">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-headline text-headline-md uppercase tracking-tight text-light-on-surface">
                   Tactile materials
