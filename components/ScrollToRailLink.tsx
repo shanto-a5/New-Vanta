@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback } from "react";
 
 interface ScrollToRailLinkProps {
@@ -24,8 +25,8 @@ export function ScrollToRailLink({ className = "", children, testId }: ScrollToR
   }, []);
 
   return (
-    <a href="/#rail" onClick={handleClick} data-testid={testId} className={className}>
+    <Link href="/#rail" onClick={handleClick} data-testid={testId} className={className}>
       {children}
-    </a>
+    </Link>
   );
 }
