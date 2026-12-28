@@ -1,0 +1,94 @@
+{
+  "asset_id": "IMAGE-003-P01",
+  "asset_dir": "IMAGE-003/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-003-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i100003447.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Royal Blue Cotton Long Sleeves Casual Shirt For Men | Daraz.com.bd",
+  "page_price": "৳ 1,690",
+  "report_candidate": "Royal Blue Cotton Long Sleeves Casual Shirt For Men",
+  "report_colour": "Royal blue",
+  "report_price": "৳950",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1013832145",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 2
+    }
+  },
+  "image_count": 2,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 800,
+      "original_height": 800,
+      "original_bytes": 70901,
+      "source_url": "https://static-01.daraz.com.bd/p/c2aca148211b7bd4198a9e98302abf37.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 800,
+      "gallery_height": 800,
+      "gallery_bytes": 20094,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 16724,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        808,
+        1246
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 643,
+      "original_height": 800,
+      "original_bytes": 32336,
+      "source_url": "https://static-01.daraz.com.bd/original/9b98c3d859a345a2395bef0b55865ee0.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 643,
+      "gallery_height": 800,
+      "gallery_bytes": 19060,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 643,
+      "thumb_height": 800,
+      "thumb_bytes": 16182,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        805,
+        1246
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

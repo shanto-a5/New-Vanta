@@ -1,0 +1,158 @@
+{
+  "asset_id": "IMAGE-005-P01",
+  "asset_dir": "IMAGE-005/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-005-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i564696977.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Ralph Lauren Cable-Knit Cotton Round Neck Sweater – Maroon | Daraz.com.bd",
+  "page_price": "৳ 1,390",
+  "report_candidate": "Ralph Lauren Cable-Knit Cotton Round Neck Sweater – Maroon",
+  "report_colour": "Maroon / burgundy",
+  "report_price": "৳1,190",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "2606228669",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 4,
+  "hero_original": "original/02.jpg",
+  "hero_white": "white/02.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1219,
+      "original_height": 1304,
+      "original_bytes": 389487,
+      "source_url": "https://static-01.daraz.com.bd/p/6246eb99a7e325048c8552338123f9ad.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1219,
+      "gallery_height": 1304,
+      "gallery_bytes": 232628,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 748,
+      "thumb_height": 800,
+      "thumb_bytes": 67548,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1429,
+        1700
+      ],
+      "white_scale": 1.304,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1280,
+      "original_bytes": 179779,
+      "source_url": "https://static-01.daraz.com.bd/p/e57f56ec5496f31d67b999e997295fc5.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1280,
+      "gallery_bytes": 160958,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 701,
+      "thumb_height": 800,
+      "thumb_bytes": 66140,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1397,
+        1672
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1280,
+      "original_height": 1115,
+      "original_bytes": 155416,
+      "source_url": "https://static-01.daraz.com.bd/p/3b59e256a28240de4bb81801d7bc74cd.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1115,
+      "gallery_bytes": 130682,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 697,
+      "thumb_bytes": 53496,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1619
+      ],
+      "white_scale": 1.527,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1145,
+      "original_height": 1489,
+      "original_bytes": 472132,
+      "source_url": "https://static-01.daraz.com.bd/p/fa98c9a24a3418b602ca4296db5f4ccf.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1145,
+      "gallery_height": 1489,
+      "gallery_bytes": 304138,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 615,
+      "thumb_height": 800,
+      "thumb_bytes": 68942,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1307,
+        1700
+      ],
+      "white_scale": 1.142,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

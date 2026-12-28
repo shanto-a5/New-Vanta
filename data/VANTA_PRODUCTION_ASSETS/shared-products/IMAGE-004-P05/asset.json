@@ -1,0 +1,156 @@
+{
+  "asset_id": "IMAGE-004-P05",
+  "asset_dir": "shared-products/IMAGE-004-P05",
+  "shared": true,
+  "used_by": [
+    "IMAGE-004-P05",
+    "IMAGE-010-P06"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1573850566.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;s Rectangular Double Dog Tag Necklace Stainless Steel Military ID Tag Pendant Titanium Steel Army Male Jewelry | Daraz.com.bd",
+  "page_price": "৳ 942",
+  "report_candidate": "Men's Rectangular Double Dog Tag Necklace Stainless Steel Military ID Tag Pendant",
+  "report_colour": "Silver (listing also shows black/gold)",
+  "report_price": "৳391",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12637174277",
+    "attributes": {
+      "Metal Color": "Silver"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.016,
+      "sku": "12637174277",
+      "attrs": {
+        "Metal Color": "Silver"
+      },
+      "sim": 0.016,
+      "runner_up": [
+        {
+          "sku": "12637174279",
+          "sim": 0.081,
+          "attrs": {
+            "Metal Color": "Gold"
+          }
+        },
+        {
+          "sku": "12637174277",
+          "sim": 0.016,
+          "attrs": {
+            "Metal Color": "Silver"
+          }
+        }
+      ],
+      "distinct": 2,
+      "og_image": "https://img.drz.lazcdn.com/g/kf/Sa78fb039a01d4f54b3585762d4d1318bL.jpg_720x720q80.jpg"
+    }
+  },
+  "image_count": 2,
+  "hero_original": "original/07.png",
+  "hero_white": "white/07.png",
+  "files": [
+    {
+      "index": 6,
+      "original": "original/06.png",
+      "format": "PNG",
+      "original_width": 1200,
+      "original_height": 1200,
+      "original_bytes": 1333878,
+      "source_url": "https://bd-live-21.slatic.net/kf/S8a690fa0b9ce4932869029c567cef07bZ.png",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 1200,
+      "gallery_height": 1200,
+      "gallery_bytes": 90118,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 45886,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1405,
+        1700
+      ],
+      "white_scale": 1.57,
+      "white_upscaled": true,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.png",
+      "format": "PNG",
+      "original_width": 1200,
+      "original_height": 1200,
+      "original_bytes": 186994,
+      "source_url": "https://bd-live-21.slatic.net/kf/S25069adc5d454ff0ad59f28455ee90b9o.png",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1200,
+      "gallery_height": 1200,
+      "gallery_bytes": 20598,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 10808,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1437,
+        930
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "garment/product cutout"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 1,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sa78fb039a01d4f54b3585762d4d1318bL.jpg",
+      "width": 1200,
+      "height": 1200,
+      "reason": "multi-colour collage"
+    },
+    {
+      "index": 2,
+      "source_url": "https://bd-live-21.slatic.net/kf/S24634b893711422d84584018e8f5e542F.jpg",
+      "width": 1200,
+      "height": 1200,
+      "reason": "other colour variant (black on model)"
+    },
+    {
+      "index": 3,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sccc19aa53b4142699f447c96e4bca513l.jpg",
+      "width": 1200,
+      "height": 1200,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 4,
+      "source_url": "https://bd-live-21.slatic.net/kf/S88df8c252a3c46d982991ecdf414b5350.jpg",
+      "width": 1200,
+      "height": 1200,
+      "reason": "other colour variant (gold)"
+    },
+    {
+      "index": 5,
+      "source_url": "https://bd-live-21.slatic.net/kf/S30ce5d35c9ab48f693e6cebcb9337797x.jpg",
+      "width": 1200,
+      "height": 1200,
+      "reason": "other colour variant (black)"
+    }
+  ]
+}

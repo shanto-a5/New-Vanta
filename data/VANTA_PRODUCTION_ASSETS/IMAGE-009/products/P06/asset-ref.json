@@ -1,0 +1,9 @@
+{
+  "product_id": "IMAGE-009-P06",
+  "shared_asset": true,
+  "asset_id": "IMAGE-003-P05",
+  "asset_dir": "shared-products/IMAGE-003-P05",
+  "relative_path": "../../../shared-products/IMAGE-003-P05",
+  "asset_manifest": "../../../shared-products/IMAGE-003-P05/asset.json",
+  "note": "Images live once in the shared asset folder; do not duplicate."
+}

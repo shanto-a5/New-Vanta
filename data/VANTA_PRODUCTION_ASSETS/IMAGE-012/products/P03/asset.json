@@ -1,0 +1,212 @@
+{
+  "asset_id": "IMAGE-012-P03",
+  "asset_dir": "IMAGE-012/products/P03",
+  "shared": false,
+  "used_by": [
+    "IMAGE-012-P03"
+  ],
+  "url": "https://www.daraz.com.bd/products/sneakers-for-men-white-plain-lace-up-trendy-model-classic-shoes-shoes-for-men-i336015325-s1635397933.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Sneakers for men white plain lace up trendy model classic shoes. - Shoes For Men | Daraz.com.bd",
+  "page_price": "৳ 699",
+  "report_candidate": "Sneakers for men white plain lace up trendy model classic shoes (SS-SENJI)",
+  "report_colour": "White upper with black side stripes and black heel tab",
+  "report_price": "৳699",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1635397933",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 3
+    }
+  },
+  "image_count": 5,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1402,
+      "original_bytes": 196593,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sce8a4513c2084d7e8e045ef09d85e6eaJ.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1402,
+      "gallery_bytes": 163944,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 64266,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1554
+      ],
+      "white_scale": 1.519,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.png",
+      "format": "PNG",
+      "original_width": 833,
+      "original_height": 720,
+      "original_bytes": 909663,
+      "source_url": "https://bd-live-21.slatic.net/kf/S98282e9510ad4556b1513c3da6430371l.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 833,
+      "gallery_height": 720,
+      "gallery_bytes": 38752,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 691,
+      "thumb_bytes": 29008,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1094,
+        1133
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 1080,
+      "original_height": 887,
+      "original_bytes": 308170,
+      "source_url": "https://static-01.daraz.com.bd/p/83ae88860c2cc03dab114ef0c401af22.jpg",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 1080,
+      "gallery_height": 887,
+      "gallery_bytes": 120014,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 800,
+      "thumb_height": 657,
+      "thumb_bytes": 73330,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1270,
+        1200
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.jpg",
+      "format": "JPEG",
+      "original_width": 1080,
+      "original_height": 1000,
+      "original_bytes": 368713,
+      "source_url": "https://static-01.daraz.com.bd/p/889bc8e04e89d6aa5b4841442c360d00.jpg",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1080,
+      "gallery_height": 1000,
+      "gallery_bytes": 137726,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 741,
+      "thumb_bytes": 85712,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1266,
+        1307
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 8,
+      "original": "original/08.jpg",
+      "format": "JPEG",
+      "original_width": 1080,
+      "original_height": 1114,
+      "original_bytes": 171848,
+      "source_url": "https://static-01.daraz.com.bd/p/8c74efc7834fd3a0f919ea2217b615c2.jpg",
+      "gallery_webp": "optimized/gallery/08.webp",
+      "gallery_width": 1080,
+      "gallery_height": 1114,
+      "gallery_bytes": 35352,
+      "thumb_webp": "optimized/thumbs/08.webp",
+      "thumb_width": 776,
+      "thumb_height": 800,
+      "thumb_bytes": 20480,
+      "white_png": "white/08.png",
+      "white_webp": "white/08.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1658
+      ],
+      "white_scale": 1.574,
+      "white_upscaled": true,
+      "cutout_png": "cutout/08.png",
+      "cutout_webp": "cutout/08.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 3,
+      "source_url": "https://bd-live-21.slatic.net/kf/S5cbf09591d384aae9b99103e62a97d53M.jpg",
+      "width": 1122,
+      "height": 1402,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 4,
+      "source_url": "https://bd-live-21.slatic.net/kf/S05dda3c71de746d39294a26359e9737a3.jpg",
+      "width": 1122,
+      "height": 1402,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 5,
+      "source_url": "https://bd-live-21.slatic.net/kf/S4fd3e8b1c60a4f67b014856bf0cef7acq.jpg",
+      "width": 2000,
+      "height": 2000,
+      "reason": "other colour variant (black)"
+    }
+  ]
+}

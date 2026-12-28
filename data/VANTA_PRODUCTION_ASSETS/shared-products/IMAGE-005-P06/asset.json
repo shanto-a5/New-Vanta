@@ -1,0 +1,188 @@
+{
+  "asset_id": "IMAGE-005-P06",
+  "asset_dir": "shared-products/IMAGE-005-P06",
+  "shared": true,
+  "used_by": [
+    "IMAGE-005-P06",
+    "IMAGE-006-P05"
+  ],
+  "url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "YAZOLE 512 Top Luxury Brand Watch For Man Fashion Sports Men Quartz Watches Trend Wristwatch Gift For Male jam tangan lelaki | Daraz.com.bd",
+  "page_price": "৳ 1,505",
+  "report_candidate": "YAZOLE 512 Top Luxury Brand Watch For Man Fashion Sports Men Quartz Watches",
+  "report_colour": "Black dial, silver-tone case, brown leather strap",
+  "report_price": "৳1,505",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1907965018",
+    "attributes": {
+      "Watch Strap Color": "Black Dial Brown Strap"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 1.0,
+      "sku": "1907965018",
+      "attrs": {
+        "Watch Strap Color": "Black Dial Brown Strap"
+      },
+      "sim": 1.0,
+      "runner_up": [
+        {
+          "sku": "1907965022",
+          "sim": 0.981,
+          "attrs": {
+            "Watch Strap Color": "Black Dial Black Strap"
+          }
+        },
+        {
+          "sku": "1907965020",
+          "sim": 0.957,
+          "attrs": {
+            "Watch Strap Color": "Black Dial Brown Strap Black Case"
+          }
+        }
+      ],
+      "distinct": 5,
+      "og_image": "https://img.drz.lazcdn.com/static/bd/p/05127eec5bbdb59341feb91a29e797bd.jpg_720x720q80.jpg_.webp"
+    }
+  },
+  "image_count": 3,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 800,
+      "original_height": 800,
+      "original_bytes": 80232,
+      "source_url": "https://static-01.daraz.com.bd/p/05127eec5bbdb59341feb91a29e797bd.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 800,
+      "gallery_height": 800,
+      "gallery_bytes": 61150,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 53320,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        830,
+        1280
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 893,
+      "original_height": 893,
+      "original_bytes": 192638,
+      "source_url": "https://static-01.daraz.com.bd/p/20907090c313d815af520de1d3efa86e.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 893,
+      "gallery_height": 893,
+      "gallery_bytes": 101172,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 67202,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1080,
+        1418
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 8,
+      "original": "original/08.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 216015,
+      "source_url": "https://static-01.daraz.com.bd/p/c443578db84d51deb6ffa0884a92c01f.jpg",
+      "gallery_webp": "optimized/gallery/08.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 111712,
+      "thumb_webp": "optimized/thumbs/08.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 60984,
+      "white_png": "white/08.png",
+      "white_webp": "white/08.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1080,
+        1600
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/08.png",
+      "cutout_webp": "cutout/08.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 2,
+      "source_url": "https://static-01.daraz.com.bd/p/aad7597125ab0302977b9e1a09bec005.jpg",
+      "width": 800,
+      "height": 800,
+      "reason": "other colour variant (black strap)"
+    },
+    {
+      "index": 3,
+      "source_url": "https://static-01.daraz.com.bd/p/cbf9727ffc9f524b6212ac09dc1b47f1.jpg",
+      "width": 1000,
+      "height": 1000,
+      "reason": "other colour variant (black strap/black case)"
+    },
+    {
+      "index": 5,
+      "source_url": "https://static-01.daraz.com.bd/p/38eb93b1f5aac718f9af955fd9ee07f9.jpg",
+      "width": 857,
+      "height": 857,
+      "reason": "other colour variant (white dial)"
+    },
+    {
+      "index": 6,
+      "source_url": "https://static-01.daraz.com.bd/p/5a48c9e8ebe30f1fbaf65a7b6747d9a9.jpg",
+      "width": 897,
+      "height": 897,
+      "reason": "other colour variant (white dial)"
+    },
+    {
+      "index": 7,
+      "source_url": "https://static-01.daraz.com.bd/p/a964d85bc05dedc2245a34132a5de773.jpg",
+      "width": 1000,
+      "height": 1000,
+      "reason": "other colour variant (black strap)"
+    }
+  ]
+}

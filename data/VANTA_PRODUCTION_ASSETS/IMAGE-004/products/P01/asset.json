@@ -1,0 +1,94 @@
+{
+  "asset_id": "IMAGE-004-P01",
+  "asset_dir": "IMAGE-004/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-004-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1614854545.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;s Premium  Polo Sweatshirt with Black Collar &amp; Cuff | Full Sleeve Winter Sweatshirt | Daraz.com.bd",
+  "page_price": "৳ 570",
+  "report_candidate": "Men's Premium Polo Sweatshirt with Black Collar & Cuff | Full Sleeve Winter Sweatshirt",
+  "report_colour": "Maroon with black collar, black cuffs, chest 'S' logo",
+  "report_price": "৳350",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12732636166",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 2,
+  "hero_original": "original/01.png",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.png",
+      "format": "PNG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 1988147,
+      "source_url": "https://bd-live-21.slatic.net/kf/S785f9cf1caba48a58e1cfb262d16a99f0.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 60992,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 23036,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1250,
+        1700
+      ],
+      "white_scale": 1.174,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 135123,
+      "source_url": "https://bd-live-21.slatic.net/kf/S58d84fe1f7d64b2b94813e72971ef88dE.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 64010,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 22788,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1250,
+        1700
+      ],
+      "white_scale": 1.174,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

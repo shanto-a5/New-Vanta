@@ -1,0 +1,136 @@
+{
+  "asset_id": "IMAGE-003-P02",
+  "asset_dir": "shared-products/IMAGE-003-P02",
+  "shared": true,
+  "used_by": [
+    "IMAGE-003-P02",
+    "IMAGE-006-P02",
+    "IMAGE-009-P02"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i343963978.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Round Neck Plain White T-shirts For men, solid color t-shirt | Daraz.com.bd",
+  "page_price": "৳ 120",
+  "report_candidate": "White Basic Crew Neck Short Sleeve T-Shirt",
+  "report_colour": "White",
+  "report_price": "৳109",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1677689996",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 3,
+  "hero_original": "original/01.png",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.png",
+      "format": "PNG",
+      "original_width": 1024,
+      "original_height": 1024,
+      "original_bytes": 1245409,
+      "source_url": "https://laz-img-sg.alicdn.com/p/fdf6e90a90b09655200b4b87189cb4e4.png",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1024,
+      "gallery_height": 1024,
+      "gallery_bytes": 28778,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 15606,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        918,
+        1638
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1080,
+      "original_height": 1086,
+      "original_bytes": 53115,
+      "source_url": "https://bd-live-21.slatic.net/kf/S49b26c52744f4acaa1f2d583cfbb43755.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1080,
+      "gallery_height": 1086,
+      "gallery_bytes": 23282,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 796,
+      "thumb_height": 800,
+      "thumb_bytes": 13464,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1691,
+        1700
+      ],
+      "white_scale": 1.565,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 992,
+      "original_height": 992,
+      "original_bytes": 40927,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sf27e414e757a47de9c9763158e41db65g.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 992,
+      "gallery_height": 992,
+      "gallery_bytes": 18348,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 12164,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1029,
+        1587
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 4,
+      "source_url": "https://bd-live-21.slatic.net/kf/S24d881cfdbfc44a481d585283d49a2d4x.jpg",
+      "width": 1254,
+      "height": 1254,
+      "reason": "size chart (not a product photograph)"
+    }
+  ]
+}

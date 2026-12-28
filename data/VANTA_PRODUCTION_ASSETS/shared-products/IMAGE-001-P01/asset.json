@@ -1,0 +1,174 @@
+{
+  "asset_id": "IMAGE-001-P01",
+  "asset_dir": "shared-products/IMAGE-001-P01",
+  "shared": true,
+  "used_by": [
+    "IMAGE-001-P01",
+    "IMAGE-002-P01"
+  ],
+  "url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+  "retailer": "Zair BD (zairbd.com)",
+  "page_title": "ZAIR'S Korean Oversized Sweatshirt - Off-White",
+  "page_price": 115000,
+  "report_candidate": "ZAIR'S Korean Oversized Sweatshirt - Off-White (Zair BD)",
+  "report_colour": "Off-white body; blue & white striped shirt collar, cuffs and shirt-tail hem; blue 'SacredArt' chest print",
+  "report_price": "৳1,150",
+  "source_type": "shopify",
+  "selected_variant": {
+    "options": [
+      [
+        "Size",
+        [
+          "M",
+          "L",
+          "XL"
+        ]
+      ]
+    ],
+    "variants": 3,
+    "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+  },
+  "image_count": 4,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1402,
+      "original_bytes": 110383,
+      "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496398.png?v=1793636084",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1402,
+      "gallery_bytes": 52394,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 19370,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1131,
+        1700
+      ],
+      "white_scale": 1.213,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1402,
+      "original_bytes": 102077,
+      "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496392.png?v=1793636084",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1402,
+      "gallery_bytes": 47004,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 17184,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1063,
+        1700
+      ],
+      "white_scale": 1.213,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1402,
+      "original_bytes": 161802,
+      "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496394.png?v=1793636084",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1402,
+      "gallery_bytes": 84490,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 27416,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1280,
+        1700
+      ],
+      "white_scale": 1.213,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1122,
+      "original_height": 1402,
+      "original_bytes": 91213,
+      "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496399.png?v=1793636084",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1122,
+      "gallery_height": 1402,
+      "gallery_bytes": 40584,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 13290,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1022,
+        1700
+      ],
+      "white_scale": 1.213,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 5,
+      "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/8CB79692-EF3D-45D7-B96D-8C890FFC96B1.png?v=1797344309",
+      "width": 1268,
+      "height": 1241,
+      "reason": "size chart (not a product photograph)",
+      "excluded_after_download": true
+    }
+  ]
+}

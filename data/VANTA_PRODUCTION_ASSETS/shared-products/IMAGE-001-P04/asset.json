@@ -1,0 +1,218 @@
+{
+  "asset_id": "IMAGE-001-P04",
+  "asset_dir": "shared-products/IMAGE-001-P04",
+  "shared": true,
+  "used_by": [
+    "IMAGE-001-P04",
+    "IMAGE-003-P04",
+    "IMAGE-004-P04",
+    "IMAGE-005-P04",
+    "IMAGE-006-P04",
+    "IMAGE-007-P03",
+    "IMAGE-008-P03",
+    "IMAGE-009-P04"
+  ],
+  "url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+  "retailer": "Bata Bangladesh (batabd.com)",
+  "page_title": "BATA (MEN) SURGE MENS CASUAL",
+  "page_price": 224900,
+  "report_candidate": "Bata (Men) SURGE Mens Casual",
+  "report_colour": "White with black heel tab",
+  "report_price": "৳2,999",
+  "source_type": "shopify",
+  "selected_variant": {
+    "options": [
+      [
+        "Size",
+        [
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      ],
+      [
+        "Color",
+        [
+          "White"
+        ]
+      ],
+      [
+        "Promocode",
+        [
+          "#MPC#731"
+        ]
+      ]
+    ],
+    "variants": 6,
+    "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+  },
+  "image_count": 5,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 32806,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_1.jpg?v=1771590796",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 15822,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 9308,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1498,
+        702
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 56573,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_2.jpg?v=1771590795",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 28424,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 16042,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1488,
+        1227
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 29057,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_3.jpg?v=1771590795",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 13024,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 7800,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1498,
+        674
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 46732,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_4.jpg?v=1771590795",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 22632,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 13366,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        598,
+        1498
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 5,
+      "original": "original/05.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 54768,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_5.jpg?v=1771590795",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 30638,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 19830,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        619,
+        1498
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "garment/product cutout"
+    }
+  ],
+  "excluded_images": []
+}

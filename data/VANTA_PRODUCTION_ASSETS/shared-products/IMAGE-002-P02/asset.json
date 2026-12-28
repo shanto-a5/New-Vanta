@@ -1,0 +1,169 @@
+{
+  "asset_id": "IMAGE-002-P02",
+  "asset_dir": "shared-products/IMAGE-002-P02",
+  "shared": true,
+  "used_by": [
+    "IMAGE-002-P02",
+    "IMAGE-005-P03",
+    "IMAGE-006-P03",
+    "IMAGE-008-P02"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1585391694.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Light Blue Unisex Wide Leg Baggy Jeans | Premium Denim | Loose Fit | Daraz.com.bd",
+  "page_price": "৳ 1,580",
+  "report_candidate": "Light Blue Unisex Wide Leg Baggy Jeans | Premium Denim | Loose Fit",
+  "report_colour": "Light blue wash",
+  "report_price": "৳979",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12688040834",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 4,
+  "hero_original": "original/03.jpg",
+  "hero_white": "white/03.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 3276,
+      "original_height": 4096,
+      "original_bytes": 242679,
+      "source_url": "https://static-01.daraz.com.bd/p/8700bb2bd07d5f339c3bd7c28fdda34a.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 60918,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 17572,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        702,
+        1700
+      ],
+      "white_scale": 0.875,
+      "white_upscaled": false,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 3276,
+      "original_height": 4096,
+      "original_bytes": 243547,
+      "source_url": "https://static-01.daraz.com.bd/p/297753aa430a491f0befc3fc11973a56.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 59212,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 17046,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        737,
+        1700
+      ],
+      "white_scale": 0.875,
+      "white_upscaled": false,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 3276,
+      "original_height": 4096,
+      "original_bytes": 232144,
+      "source_url": "https://static-01.daraz.com.bd/p/55d9d0859b86182d74850f45c30a2332.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 45400,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 13986,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        700,
+        1700
+      ],
+      "white_scale": 0.875,
+      "white_upscaled": false,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 3276,
+      "original_height": 4096,
+      "original_bytes": 373172,
+      "source_url": "https://static-01.daraz.com.bd/p/ae09a970a7f7ea61a056fe8927444c80.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 193526,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 41418,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1360,
+        1700
+      ],
+      "white_scale": 0.85,
+      "white_upscaled": false,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 5,
+      "source_url": "https://static-01.daraz.com.bd/p/689a5633b2e6453b805049b1d35ec7a1.jpg",
+      "width": 3726,
+      "height": 1790,
+      "reason": "size chart (not a product photograph)"
+    }
+  ]
+}

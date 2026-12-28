@@ -1,0 +1,266 @@
+{
+  "asset_id": "IMAGE-012-P01",
+  "asset_dir": "IMAGE-012/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-012-P01"
+  ],
+  "url": "https://oneummahbd.shop/products/mens-raglan-full-sleeve-t-shirt-unique-by-nature-whisper-white",
+  "retailer": "OneUmmah BD (oneummahbd.shop)",
+  "page_title": "MENS RAGLAN FULL SLEEVE T-SHIRT - UNIQUE BY NATURE",
+  "page_price": 95000,
+  "report_candidate": "MENS RAGLAN FULL SLEEVE T-SHIRT - UNIQUE BY NATURE (OneUmmah BD)",
+  "report_colour": "Whisper white body with light coffee (dark brown) sleeves",
+  "report_price": "৳950",
+  "source_type": "shopify",
+  "selected_variant": {
+    "options": [
+      [
+        "Size",
+        [
+          "L",
+          "XL",
+          "XXL"
+        ]
+      ],
+      [
+        "Color",
+        [
+          "Light Coffee & Whisper White"
+        ]
+      ]
+    ],
+    "variants": 3,
+    "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+  },
+  "image_count": 7,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1604,
+      "original_height": 2004,
+      "original_bytes": 95046,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/raglanfull3.webp?v=1795928373",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1281,
+      "gallery_height": 1600,
+      "gallery_bytes": 32168,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 11082,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1642,
+        1700
+      ],
+      "white_scale": 1.055,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1604,
+      "original_height": 2004,
+      "original_bytes": 146185,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/raglanfull11.webp?v=1795928385",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1281,
+      "gallery_height": 1600,
+      "gallery_bytes": 55830,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 18866,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1213,
+        1700
+      ],
+      "white_scale": 0.85,
+      "white_upscaled": false,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 2000,
+      "original_height": 2500,
+      "original_bytes": 255298,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/DSC02136.webp?v=1795928306",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 62012,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 9462,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1517,
+        1700
+      ],
+      "white_scale": 0.948,
+      "white_upscaled": false,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 2000,
+      "original_height": 2500,
+      "original_bytes": 345107,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/DSC02132.webp?v=1795928306",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 96064,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 8436,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        612
+      ],
+      "white_scale": 1.457,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 5,
+      "original": "original/05.jpg",
+      "format": "JPEG",
+      "original_width": 2000,
+      "original_height": 2500,
+      "original_bytes": 167813,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/DSC02133.webp?v=1795928306",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 41258,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 9840,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1613,
+        1700
+      ],
+      "white_scale": 1.008,
+      "white_upscaled": true,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 2000,
+      "original_height": 2500,
+      "original_bytes": 513969,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/DSC02138.webp?v=1795928306",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 170958,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 13932,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        881,
+        1700
+      ],
+      "white_scale": 0.85,
+      "white_upscaled": false,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.jpg",
+      "format": "JPEG",
+      "original_width": 2000,
+      "original_height": 2500,
+      "original_bytes": 353681,
+      "source_url": "https://cdn.shopify.com/s/files/1/0708/1289/3263/files/DSC02141.webp?v=1795928306",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1280,
+      "gallery_height": 1600,
+      "gallery_bytes": 57018,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 640,
+      "thumb_height": 800,
+      "thumb_bytes": 11576,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        463,
+        1700
+      ],
+      "white_scale": 0.85,
+      "white_upscaled": false,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

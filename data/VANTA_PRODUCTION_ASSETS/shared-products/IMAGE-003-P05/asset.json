@@ -1,0 +1,268 @@
+{
+  "asset_id": "IMAGE-003-P05",
+  "asset_dir": "shared-products/IMAGE-003-P05",
+  "shared": true,
+  "used_by": [
+    "IMAGE-003-P05",
+    "IMAGE-008-P05",
+    "IMAGE-009-P06"
+  ],
+  "url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "New Black Best Quality Highly Durable Sunglass For Men 0044 | Daraz.com.bd",
+  "page_price": "৳ 750",
+  "report_candidate": "New Black Best Quality Highly Durable Sunglass For Men 0044",
+  "report_colour": "Black frame, dark lenses",
+  "report_price": "৳750",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1479989142",
+    "attributes": {
+      "Color Family": "Black",
+      "Sunglasses Frame Color": "Black"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.267,
+      "sku": "1479989142",
+      "attrs": {
+        "Color Family": "Black",
+        "Sunglasses Frame Color": "Black"
+      },
+      "sim": 0.267,
+      "runner_up": [],
+      "distinct": 1,
+      "og_image": "https://img.drz.lazcdn.com/static/bd/p/724c65ecdbcde77c5dbd146afb16f87b.jpg_720x720q80.jpg"
+    }
+  },
+  "image_count": 7,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1388,
+      "original_height": 1388,
+      "original_bytes": 124299,
+      "source_url": "https://static-01.daraz.com.bd/p/724c65ecdbcde77c5dbd146afb16f87b.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1388,
+      "gallery_height": 1388,
+      "gallery_bytes": 66510,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 15194,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        663
+      ],
+      "white_scale": 1.239,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 2416,
+      "original_height": 2044,
+      "original_bytes": 277058,
+      "source_url": "https://static-01.daraz.com.bd/p/bfb575627ff23ea260f534505cd07dc4.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1354,
+      "gallery_bytes": 27910,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 677,
+      "thumb_bytes": 9284,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1364
+      ],
+      "white_scale": 1.094,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 2072,
+      "original_height": 2044,
+      "original_bytes": 587346,
+      "source_url": "https://static-01.daraz.com.bd/p/79291a5d1100ca1272489e1882ba11e1.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1578,
+      "gallery_bytes": 62746,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 789,
+      "thumb_bytes": 11260,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1542
+      ],
+      "white_scale": 1.013,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 2092,
+      "original_height": 2012,
+      "original_bytes": 1069795,
+      "source_url": "https://static-01.daraz.com.bd/p/91103207f022d49e7cfa50931b5d2bfc.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1539,
+      "gallery_bytes": 106084,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 800,
+      "thumb_height": 769,
+      "thumb_bytes": 12934,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        742
+      ],
+      "white_scale": 0.994,
+      "white_upscaled": false,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 5,
+      "original": "original/05.jpg",
+      "format": "JPEG",
+      "original_width": 2072,
+      "original_height": 2044,
+      "original_bytes": 542721,
+      "source_url": "https://static-01.daraz.com.bd/p/e3e57563b0ac779d169236004029b1b7.jpg",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1578,
+      "gallery_bytes": 54460,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 800,
+      "thumb_height": 789,
+      "thumb_bytes": 11180,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        691
+      ],
+      "white_scale": 0.927,
+      "white_upscaled": false,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 1926,
+      "original_height": 1926,
+      "original_bytes": 201754,
+      "source_url": "https://static-01.daraz.com.bd/p/489658f12d60cf30a543b4b4f2261f4d.jpg",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1600,
+      "gallery_bytes": 68282,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 12648,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        1539
+      ],
+      "white_scale": 0.986,
+      "white_upscaled": false,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 7,
+      "original": "original/07.jpg",
+      "format": "JPEG",
+      "original_width": 1500,
+      "original_height": 1388,
+      "original_bytes": 924398,
+      "source_url": "https://static-01.daraz.com.bd/p/22863b0a52fd35dbe2c67b21c9b4014e.jpg",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1500,
+      "gallery_height": 1388,
+      "gallery_bytes": 62936,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 740,
+      "thumb_bytes": 13120,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1700,
+        668
+      ],
+      "white_scale": 1.231,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "garment/product cutout"
+    }
+  ],
+  "excluded_images": []
+}

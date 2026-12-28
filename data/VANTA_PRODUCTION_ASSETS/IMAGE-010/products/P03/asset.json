@@ -1,0 +1,184 @@
+{
+  "asset_id": "IMAGE-010-P03",
+  "asset_dir": "IMAGE-010/products/P03",
+  "shared": false,
+  "used_by": [
+    "IMAGE-010-P03"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1609694996.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;s Summer Sweatpants 6 Colors Wide Leg Sports Pants Comfortable Drawstring Elastic Waist Casual Gym Joggers Daily Streetwear | Daraz.com.bd",
+  "page_price": "৳ 3,988",
+  "report_candidate": "Men's Summer Sweatpants 6 Colors Wide Leg Sports Pants Comfortable Drawstring Elastic Waist",
+  "report_colour": "Grey shown; black selectable",
+  "report_price": "৳1,629",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12713618502",
+    "attributes": {
+      "Color": "light gray",
+      "Size": "L"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.516,
+      "sku": "12713618502",
+      "attrs": {
+        "Color": "light gray",
+        "Size": "L"
+      },
+      "sim": 0.516,
+      "runner_up": [
+        {
+          "sku": "12713618520",
+          "sim": 0.692,
+          "attrs": {
+            "Color": "dark blue",
+            "Size": "XL"
+          }
+        },
+        {
+          "sku": "12713618519",
+          "sim": 0.692,
+          "attrs": {
+            "Color": "dark blue",
+            "Size": "S"
+          }
+        }
+      ],
+      "distinct": 6,
+      "og_image": "https://img.drz.lazcdn.com/g/kf/S88a6a1d1b7394a388b5e53395f75a138H.png_720x720q80.png"
+    }
+  },
+  "image_count": 3,
+  "hero_original": "original/01.png",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.png",
+      "format": "PNG",
+      "original_width": 1254,
+      "original_height": 1254,
+      "original_bytes": 1946395,
+      "source_url": "https://bd-live-21.slatic.net/kf/S88a6a1d1b7394a388b5e53395f75a138H.png",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1254,
+      "gallery_height": 1254,
+      "gallery_bytes": 79032,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 28774,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1032,
+        1700
+      ],
+      "white_scale": 1.356,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.png",
+      "format": "PNG",
+      "original_width": 1254,
+      "original_height": 1254,
+      "original_bytes": 1977758,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sfdfe6504a40347e6b64a07eb5b1760acQ.png",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1254,
+      "gallery_height": 1254,
+      "gallery_bytes": 66022,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 23060,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        995,
+        1700
+      ],
+      "white_scale": 1.356,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.png",
+      "format": "PNG",
+      "original_width": 1254,
+      "original_height": 1254,
+      "original_bytes": 1931090,
+      "source_url": "https://bd-live-21.slatic.net/kf/S62547502cc114e9cb9f0f389bb8e944cL.png",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1254,
+      "gallery_height": 1254,
+      "gallery_bytes": 71932,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 24908,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        925,
+        1700
+      ],
+      "white_scale": 1.356,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 2,
+      "source_url": "https://bd-live-21.slatic.net/kf/S54e51adfc4d74854b1398b572acbe6afR.png",
+      "width": 1254,
+      "height": 1254,
+      "reason": "other colour variant (brown)"
+    },
+    {
+      "index": 4,
+      "source_url": "https://bd-live-21.slatic.net/kf/S4c35f171cd494824828011996d159252F.jpg",
+      "width": 936,
+      "height": 1248,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 5,
+      "source_url": "https://bd-live-21.slatic.net/kf/S7673fa6a2f264d1b86c8ce6b8f0d08f6l.jpg",
+      "width": 1023,
+      "height": 1365,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 6,
+      "source_url": "https://bd-live-21.slatic.net/kf/S9ed0f8f95918409ea12d68f6a57a9abeA.jpg",
+      "width": 1340,
+      "height": 1785,
+      "reason": "other colour variant (black fabric close-up)"
+    }
+  ]
+}

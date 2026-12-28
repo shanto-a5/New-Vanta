@@ -1,0 +1,158 @@
+{
+  "asset_id": "IMAGE-007-P01",
+  "asset_dir": "IMAGE-007/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-007-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1613619245.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;s Teal Blue &amp; White Checkered Printed Full Sleeve Casual Shirt | Daraz.com.bd",
+  "page_price": "৳ 899",
+  "report_candidate": "Men's Teal Blue & White Checkered Printed Full Sleeve Casual Shirt",
+  "report_colour": "Teal/green & white plaid",
+  "report_price": "৳746",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12731453976",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 4,
+  "hero_original": "original/01.png",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.png",
+      "format": "PNG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 3042719,
+      "source_url": "https://bd-live-21.slatic.net/kf/Se4eec294f76a4a65bda05fec07b7e3dck.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 265270,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 66796,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1256,
+        1700
+      ],
+      "white_scale": 1.295,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 395877,
+      "source_url": "https://bd-live-21.slatic.net/kf/Scdfc80a9fa624c14914929730b7d547dt.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 353756,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 134058,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1275,
+        1700
+      ],
+      "white_scale": 1.174,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 432487,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sb6b8753b547449b1a596b6ef49079426r.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 407084,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 132734,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1275,
+        1700
+      ],
+      "white_scale": 1.174,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1086,
+      "original_height": 1448,
+      "original_bytes": 297837,
+      "source_url": "https://bd-live-21.slatic.net/kf/Se39ad51108d44d82b6c6986b3d214d4er.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1086,
+      "gallery_height": 1448,
+      "gallery_bytes": 269452,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 600,
+      "thumb_height": 800,
+      "thumb_bytes": 66840,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1256,
+        1700
+      ],
+      "white_scale": 1.295,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    }
+  ],
+  "excluded_images": []
+}

@@ -1,0 +1,610 @@
+{
+  "vanta_asset_manifest_version": "1.0",
+  "generated": "2026-12-27",
+  "reference_image_id": "IMAGE-002",
+  "reference_photo": "two.jpg",
+  "reference_photo_note": "Original Pinterest-style reference used ONLY for styling/layering guidance; never used as a website asset.",
+  "source_report": "VANTA_PRODUCT_RESEARCH_VERIFIED_V3_HUMAN_UPDATED.html",
+  "model_image": {
+    "filename": "outfit-model/vanta-look-02.png",
+    "width": 1664,
+    "height": 2496,
+    "format": "PNG (RGB)",
+    "background": "#FFFFFF",
+    "aspect_ratio": "2:3",
+    "desktop_webp": "outfit-model/vanta-look-02-desktop.webp",
+    "mobile_webp": "outfit-model/vanta-look-02-mobile.webp",
+    "desktop_bytes": 61726,
+    "mobile_bytes": 25196,
+    "png_bytes": 1568178,
+    "generation_model": "hy-image-3.5-official (base-locked image edit, 2K, 2:3)",
+    "generation_reference_images": "image 1 = locked base (original person); images 2-5 = actual retailer product photos from this library (white catalogue hero images)",
+    "background_processing": "no matting / no cut-out: the generator near-white studio background was normalised to exact #FFFFFF with a smooth per-pixel gain field (<= 1.10, faded to 1.0 inside the subject), pixels within 3 levels of white were snapped to 255, and faint generator corner smudges / edge lines in the outer 6 px frame and 80 px corner boxes were cleared to 255; subject pixels untouched",
+    "qc_status": "PASSED",
+    "qc_notes": "PASSED — original person, pose and framing retained; the heather-grey reference sweatshirt is replaced by the actual product colour (off-white Zair pullover, same striped collar/cuffs/shirt-tail hem and 'SacredArt' print), light blue wide-leg baggy jeans, North Star beige gum-sole sneakers. The chest print is partly covered by the phone arm exactly as in the original pose.",
+    "raw_generated_file": "D:/Temp/edit_v2/raw/look02_v2.png (working file, not part of deliverable)",
+    "edit_mode": "photo edit with the original person as locked base image — not a new model generation",
+    "base_image": "left-person crop of the original reference photo (full height, right-hand product panel excluded), padded to 2:3 on white",
+    "identity_preserved": true,
+    "pose_preserved": true,
+    "framing_preserved": true,
+    "qc_checks": {
+      "same original person": true,
+      "original hairstyle and facial appearance preserved": true,
+      "original pose identical": true,
+      "arms, hands, legs and body positions unchanged": true,
+      "only clothing / accessories replaced": true,
+      "replacement products match retailer sources": true,
+      "garment texture and product details sharp": true,
+      "edges clean and natural, no halo": true,
+      "background uniform #FFFFFF": true,
+      "no artificial shadow / smoothing / pasted-on look": true
+    },
+    "previous_version": "the earlier new-model generation was rejected by the client (did not preserve the original person) and archived outside the deliverable (D:/Temp/old_model_v1)"
+  },
+  "product_count": 3,
+  "non_purchasable_records": [],
+  "products": [
+    {
+      "product_id": "IMAGE-002-P01",
+      "product_name": "Grey 'SacredArt' polo-collar sweatshirt with striped collar, cuffs & hem",
+      "category": "Sweatshirt",
+      "reference_colour": "Heather light grey (secondary: blue stripes, blue print)",
+      "record_status": "VERIFIED",
+      "retailer": "Zair BD (zairbd.com)",
+      "product_url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+      "report_candidate": "ZAIR'S Korean Oversized Sweatshirt - Off-White (Zair BD)",
+      "report_candidate_colour": "Off-white / light heather body; blue & white striped collar, cuffs & hem; blue 'SacredArt' chest print",
+      "report_price": "৳1,150",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-001-P01",
+        "asset_dir": "shared-products/IMAGE-001-P01",
+        "asset_manifest": "shared-products/IMAGE-001-P01/asset.json",
+        "shared_with": [
+          "IMAGE-001-P01"
+        ]
+      },
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "M",
+              "L",
+              "XL"
+            ]
+          ]
+        ],
+        "variants": 3,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1122,
+            "original_height": 1402,
+            "original_bytes": 110383,
+            "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496398.png?v=1793636084",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1122,
+            "gallery_height": 1402,
+            "gallery_bytes": 52394,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 19370,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1131,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1122,
+            "original_height": 1402,
+            "original_bytes": 102077,
+            "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496392.png?v=1793636084",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1122,
+            "gallery_height": 1402,
+            "gallery_bytes": 47004,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 17184,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1063,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1122,
+            "original_height": 1402,
+            "original_bytes": 161802,
+            "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496394.png?v=1793636084",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1122,
+            "gallery_height": 1402,
+            "gallery_bytes": 84490,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 27416,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1280,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1122,
+            "original_height": 1402,
+            "original_bytes": 91213,
+            "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/1000496399.png?v=1793636084",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1122,
+            "gallery_height": 1402,
+            "gallery_bytes": 40584,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 13290,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1022,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 5,
+          "source_url": "https://cdn.shopify.com/s/files/1/0696/1558/3321/files/8CB79692-EF3D-45D7-B96D-8C890FFC96B1.png?v=1797344309",
+          "width": 1268,
+          "height": 1241,
+          "reason": "size chart (not a product photograph)",
+          "excluded_after_download": true
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts",
+        "Zair BD product photos show the off-white SacredArt pullover on a model; the listing also contains one size-chart image which was excluded. 01.jpg is used as the catalogue hero."
+      ]
+    },
+    {
+      "product_id": "IMAGE-002-P02",
+      "product_name": "Light blue baggy wide-leg jeans",
+      "category": "Jeans",
+      "reference_colour": "Light blue (light wash)",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "report_candidate": "Light Blue Unisex Wide Leg Baggy Jeans | Premium Denim | Loose Fit",
+      "report_candidate_colour": "Light blue wash",
+      "report_price": "৳979",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-002-P02",
+        "asset_dir": "shared-products/IMAGE-002-P02",
+        "asset_manifest": "shared-products/IMAGE-002-P02/asset.json",
+        "shared_with": [
+          "IMAGE-005-P03",
+          "IMAGE-006-P03",
+          "IMAGE-008-P02"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "12688040834",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "hero_original": "original/03.jpg",
+      "hero_white": "white/03.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 242679,
+            "source_url": "https://static-01.daraz.com.bd/p/8700bb2bd07d5f339c3bd7c28fdda34a.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 60918,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 17572,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              702,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 243547,
+            "source_url": "https://static-01.daraz.com.bd/p/297753aa430a491f0befc3fc11973a56.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 59212,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 17046,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              737,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 232144,
+            "source_url": "https://static-01.daraz.com.bd/p/55d9d0859b86182d74850f45c30a2332.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 45400,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 13986,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              700,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 373172,
+            "source_url": "https://static-01.daraz.com.bd/p/ae09a970a7f7ea61a056fe8927444c80.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 193526,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 41418,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1360,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 5,
+          "source_url": "https://static-01.daraz.com.bd/p/689a5633b2e6453b805049b1d35ec7a1.jpg",
+          "width": 3726,
+          "height": 1790,
+          "reason": "size chart (not a product photograph)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-002-P03",
+      "product_name": "Cream/off-white low-top sneakers with side stripes & beige sole",
+      "category": "Sneakers",
+      "reference_colour": "Cream / off-white (secondary: light grey stripes, gum-beige sole)",
+      "record_status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "report_candidate": "NORTH STAR RUN 76 MENS CANVAS F.TIME (Beige)",
+      "report_candidate_colour": "Beige/cream suede-look with cream stripes, gum sole",
+      "report_price": "৳5,999",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-002-P03",
+        "asset_dir": "shared-products/IMAGE-002-P03",
+        "asset_manifest": "shared-products/IMAGE-002-P03/asset.json",
+        "shared_with": [
+          "IMAGE-010-P04"
+        ]
+      },
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "Beige"
+            ]
+          ],
+          [
+            "Promocode",
+            [
+              "#MPC#731"
+            ]
+          ]
+        ],
+        "variants": 5,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 5,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 63565,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/1_248ef81f-bec9-42c4-8dd7-9328b9422b31.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 37418,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 19590,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              678
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 90627,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/2_b0751c3c-8bf8-43f9-896d-10ff7f1683ff.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 53796,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 28188,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              1216
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 63123,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/3_2332b061-98d7-4f0c-8c49-2ed18b10a050.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 37558,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 19342,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              667
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 64484,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/4_5d030490-7090-4f79-b859-93e68ead8c93.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 39524,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 20156,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              597,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/05.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 42202,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/5_92b6d7ec-01bd-49f1-a2c6-86294b63aae6.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/05.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 17814,
+            "thumb_webp": "optimized/thumbs/05.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 10914,
+            "white_png": "white/05.png",
+            "white_webp": "white/05.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              659,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/05.png",
+            "cutout_webp": "cutout/05.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete",
+      "limitations": []
+    }
+  ],
+  "outfit_asset_status": "complete"
+}

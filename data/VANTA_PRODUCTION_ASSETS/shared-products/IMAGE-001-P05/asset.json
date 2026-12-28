@@ -1,0 +1,282 @@
+{
+  "asset_id": "IMAGE-001-P05",
+  "asset_dir": "shared-products/IMAGE-001-P05",
+  "shared": true,
+  "used_by": [
+    "IMAGE-001-P05",
+    "IMAGE-007-P04",
+    "IMAGE-008-P04",
+    "IMAGE-009-P05"
+  ],
+  "url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "CURREN Men&#39;s Business Watch Black Leather Strap with Auto Date Slim Lightweight Quartz Wristwatch | Daraz.com.bd",
+  "page_price": "৳ 4,508",
+  "report_candidate": "CURREN Men's Business Watch Black Leather Strap with Auto Date",
+  "report_colour": "Black dial, silver case, black leather strap",
+  "report_price": "৳1,871",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "2625921477",
+    "attributes": {
+      "Color": "black watch box"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.562,
+      "sku": "2625921477",
+      "attrs": {
+        "Color": "black watch box"
+      },
+      "sim": 0.562,
+      "runner_up": [
+        {
+          "sku": "2625921479",
+          "sim": 0.539,
+          "attrs": {
+            "Color": "blue watch box"
+          }
+        },
+        {
+          "sku": "2625921478",
+          "sim": 0.538,
+          "attrs": {
+            "Color": "gold  watch box"
+          }
+        }
+      ],
+      "distinct": 3,
+      "og_image": "https://img.drz.lazcdn.com/g/kf/Sb7b0373c877c453b9bf99de42e7f7cf2z.jpg_720x720q80.jpg"
+    }
+  },
+  "image_count": 7,
+  "hero_original": "original/01.png",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.png",
+      "format": "PNG",
+      "original_width": 1328,
+      "original_height": 1328,
+      "original_bytes": 1823748,
+      "source_url": "https://bd-live-21.slatic.net/kf/Sb7b0373c877c453b9bf99de42e7f7cf2z.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1328,
+      "gallery_height": 1328,
+      "gallery_bytes": 98050,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 42172,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1121,
+        1700
+      ],
+      "white_scale": 1.28,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 316723,
+      "source_url": "https://bd-live-21.slatic.net/kf/S86b0efaade7142e0af8cbf839d56f363N.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 68218,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 40110,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1323,
+        1600
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.webp",
+      "format": "WEBP",
+      "original_width": 1600,
+      "original_height": 1600,
+      "original_bytes": 551036,
+      "source_url": "https://bd-live-21.slatic.net/kf/S7272080239e647cf982003857059dafft.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1600,
+      "gallery_bytes": 374456,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 74676,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1180,
+        1700
+      ],
+      "white_scale": 1.345,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 182982,
+      "source_url": "https://bd-live-21.slatic.net/kf/S83ef85b084ff42b4a4b3e85a7b5aada6C.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 45390,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 29770,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        696,
+        1126
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 5,
+      "original": "original/05.webp",
+      "format": "WEBP",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 109992,
+      "source_url": "https://bd-live-21.slatic.net/kf/S1a0813b77a814dea8abcb5059ae3c6894.jpg",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 125454,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 81016,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1600,
+        1062
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 1600,
+      "original_height": 1600,
+      "original_bytes": 1116583,
+      "source_url": "https://bd-live-21.slatic.net/kf/S25b3abe5cc5b4303b8a1c4b8eb023ce3i.jpg",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 1600,
+      "gallery_height": 1600,
+      "gallery_bytes": 145382,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 39168,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1189,
+        1700
+      ],
+      "white_scale": 1.403,
+      "white_upscaled": true,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 7,
+      "original": "original/07.webp",
+      "format": "WEBP",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 95736,
+      "source_url": "https://bd-live-21.slatic.net/kf/S54b11d4e4a304522b2af2895aec92f729.jpg",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 72182,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 39624,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1323,
+        1600
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

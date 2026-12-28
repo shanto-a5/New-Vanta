@@ -1,0 +1,158 @@
+{
+  "asset_id": "IMAGE-010-P01",
+  "asset_dir": "IMAGE-010/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-010-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i1618402980.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Urban Studio Winter Round Neck Sweater for Men - Camel | Daraz.com.bd",
+  "page_price": "৳ 8,226",
+  "report_candidate": "Urban Studio Winter Round Neck Sweater for Men - Camel",
+  "report_colour": "Camel / tan",
+  "report_price": "৳3,824",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "12757344364",
+    "attributes": {
+      "Color Family": "Camel",
+      "Size": "2XL"
+    },
+    "match": {}
+  },
+  "image_count": 4,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1110,
+      "original_height": 1658,
+      "original_bytes": 300781,
+      "source_url": "https://laz-img-sg.alicdn.com/p/c2ba12b047bf898e9d1697f884a1fc92.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1071,
+      "gallery_height": 1600,
+      "gallery_bytes": 152934,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 536,
+      "thumb_height": 800,
+      "thumb_bytes": 22012,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        666,
+        1700
+      ],
+      "white_scale": 1.301,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1110,
+      "original_height": 1665,
+      "original_bytes": 432426,
+      "source_url": "https://laz-img-sg.alicdn.com/p/db403d0cc6c07e6c4734ca657aba35c8.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1067,
+      "gallery_height": 1600,
+      "gallery_bytes": 177158,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 533,
+      "thumb_height": 800,
+      "thumb_bytes": 25796,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1144,
+        1700
+      ],
+      "white_scale": 1.156,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1110,
+      "original_height": 1665,
+      "original_bytes": 479727,
+      "source_url": "https://laz-img-sg.alicdn.com/p/bb071e9375be334d7aae9f97be0b81ce.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1067,
+      "gallery_height": 1600,
+      "gallery_bytes": 200752,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 533,
+      "thumb_height": 800,
+      "thumb_bytes": 40908,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1270,
+        1700
+      ],
+      "white_scale": 1.144,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1110,
+      "original_height": 1665,
+      "original_bytes": 679688,
+      "source_url": "https://laz-img-sg.alicdn.com/p/f39257bb883d5100666248fd77fd1785.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1067,
+      "gallery_height": 1600,
+      "gallery_bytes": 372764,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 533,
+      "thumb_height": 800,
+      "thumb_bytes": 90360,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1133,
+        1700
+      ],
+      "white_scale": 1.021,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

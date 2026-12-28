@@ -1,0 +1,290 @@
+{
+  "asset_id": "IMAGE-012-P04",
+  "asset_dir": "IMAGE-012/products/P04",
+  "shared": false,
+  "used_by": [
+    "IMAGE-012-P04"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i407099713.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Stainless Steel Silver Necklace Chain Men | Daraz.com.bd",
+  "page_price": "৳ 230",
+  "report_candidate": "Stainless Steel Silver Necklace Chain Men",
+  "report_colour": "Silver",
+  "report_price": "৳170",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "2017710046",
+    "attributes": {
+      "Color Family": "Silver"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.999,
+      "sku": "2017710046",
+      "attrs": {
+        "Color Family": "Silver"
+      },
+      "sim": 0.999,
+      "runner_up": [],
+      "distinct": 1,
+      "og_image": "https://img.drz.lazcdn.com/static/bd/p/6a631bbc3c53299381cdd00a308317f9.jpg_720x720q80.jpg"
+    }
+  },
+  "image_count": 8,
+  "hero_original": "original/07.jpg",
+  "hero_white": "white/07.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 569,
+      "original_height": 569,
+      "original_bytes": 89172,
+      "source_url": "https://static-01.daraz.com.bd/p/6a631bbc3c53299381cdd00a308317f9.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 569,
+      "gallery_height": 569,
+      "gallery_bytes": 100850,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 569,
+      "thumb_height": 569,
+      "thumb_bytes": 92066,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        602,
+        794
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 679,
+      "original_height": 679,
+      "original_bytes": 114444,
+      "source_url": "https://static-01.daraz.com.bd/p/1849f87144777da150fbbf49389daa09.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 679,
+      "gallery_height": 679,
+      "gallery_bytes": 130884,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 679,
+      "thumb_height": 679,
+      "thumb_bytes": 115870,
+      "white_png": null,
+      "white_webp": null,
+      "white_canvas": null,
+      "white_subject_px": null,
+      "white_scale": null,
+      "white_upscaled": null,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 679,
+      "original_height": 679,
+      "original_bytes": 53481,
+      "source_url": "https://static-01.daraz.com.bd/p/4a93d003bbe5c64a98c597f09f77a9a7.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 679,
+      "gallery_height": 679,
+      "gallery_bytes": 55278,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 679,
+      "thumb_height": 679,
+      "thumb_bytes": 46352,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        890,
+        749
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.png",
+      "format": "PNG",
+      "original_width": 804,
+      "original_height": 811,
+      "original_bytes": 1075707,
+      "source_url": "https://static-01.daraz.com.bd/p/c1d5bfcf2ad1d0a7cf48192025659cd0.png",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 804,
+      "gallery_height": 811,
+      "gallery_bytes": 133342,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 793,
+      "thumb_height": 800,
+      "thumb_bytes": 102730,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1286,
+        1298
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 5,
+      "original": "original/05.jpg",
+      "format": "JPEG",
+      "original_width": 569,
+      "original_height": 569,
+      "original_bytes": 50331,
+      "source_url": "https://static-01.daraz.com.bd/p/cf58a046f3ab9a433fb03c63049e3690.jpg",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 569,
+      "gallery_height": 569,
+      "gallery_bytes": 48264,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 569,
+      "thumb_height": 569,
+      "thumb_bytes": 40994,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        910,
+        910
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 679,
+      "original_height": 679,
+      "original_bytes": 29359,
+      "source_url": "https://static-01.daraz.com.bd/p/62236aed29807010b21df8066e3ede51.jpg",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 679,
+      "gallery_height": 679,
+      "gallery_bytes": 20830,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 679,
+      "thumb_height": 679,
+      "thumb_bytes": 17338,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        994,
+        1086
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.jpg",
+      "format": "JPEG",
+      "original_width": 569,
+      "original_height": 569,
+      "original_bytes": 38936,
+      "source_url": "https://static-01.daraz.com.bd/p/3ddd9719fd038a118ef30aa6ac0a026c.jpg",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 569,
+      "gallery_height": 569,
+      "gallery_bytes": 36830,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 569,
+      "thumb_height": 569,
+      "thumb_bytes": 32472,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        866,
+        875
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 8,
+      "original": "original/08.jpg",
+      "format": "JPEG",
+      "original_width": 569,
+      "original_height": 569,
+      "original_bytes": 65640,
+      "source_url": "https://static-01.daraz.com.bd/p/3ae1f302103299ce2fec26a337a5dd4c.jpg",
+      "gallery_webp": "optimized/gallery/08.webp",
+      "gallery_width": 569,
+      "gallery_height": 569,
+      "gallery_bytes": 75838,
+      "thumb_webp": "optimized/thumbs/08.webp",
+      "thumb_width": 569,
+      "thumb_height": 569,
+      "thumb_bytes": 66616,
+      "white_png": "white/08.png",
+      "white_webp": "white/08.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        763,
+        910
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/08.png",
+      "cutout_webp": "cutout/08.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

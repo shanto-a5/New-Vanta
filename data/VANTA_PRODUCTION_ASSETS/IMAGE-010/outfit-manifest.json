@@ -1,0 +1,1144 @@
+{
+  "vanta_asset_manifest_version": "1.0",
+  "generated": "2026-12-27",
+  "reference_image_id": "IMAGE-010",
+  "reference_photo": "ten.jpg",
+  "reference_photo_note": "Original Pinterest-style reference used ONLY for styling/layering guidance; never used as a website asset.",
+  "source_report": "VANTA_PRODUCT_RESEARCH_VERIFIED_V3_HUMAN_UPDATED.html",
+  "model_image": {
+    "filename": "outfit-model/vanta-look-10.png",
+    "width": 1664,
+    "height": 2496,
+    "format": "PNG (RGB)",
+    "background": "#FFFFFF",
+    "aspect_ratio": "2:3",
+    "desktop_webp": "outfit-model/vanta-look-10-desktop.webp",
+    "mobile_webp": "outfit-model/vanta-look-10-mobile.webp",
+    "desktop_bytes": 73330,
+    "mobile_bytes": 28580,
+    "png_bytes": 1612157,
+    "generation_model": "hy-image-3.5-official (base-locked image edit, 2K, 2:3)",
+    "generation_reference_images": "image 1 = locked base (original person); images 2-5 = actual retailer product photos from this library (white catalogue hero images)",
+    "background_processing": "no matting / no cut-out: the generator near-white studio background was normalised to exact #FFFFFF with a smooth per-pixel gain field (<= 1.10, faded to 1.0 inside the subject), pixels within 3 levels of white were snapped to 255, and faint generator corner smudges / edge lines in the outer 6 px frame and 80 px corner boxes were cleared to 255; subject pixels untouched",
+    "qc_status": "PASSED",
+    "qc_notes": "PASSED — original person, pose and framing retained; camel cable-knit sweater over plain white shirt (collar, cuffs), LIGHT GREY wide-leg sweatpants (verified variant; reference photo shows black), cream gum-sole sneakers, silver double dog-tag necklace. The khaki cap (IMAGE-010-P05) is not worn — the original head and hair are kept. Soft contact shadow under the shoes only.",
+    "raw_generated_file": "D:/Temp/edit_v2/raw/look10_v2.png (working file, not part of deliverable)",
+    "edit_mode": "photo edit with the original person as locked base image — not a new model generation",
+    "base_image": "left-person crop of the original reference photo (full height, right-hand product panel excluded), padded to 2:3 on white",
+    "identity_preserved": true,
+    "pose_preserved": true,
+    "framing_preserved": true,
+    "qc_checks": {
+      "same original person": true,
+      "original hairstyle and facial appearance preserved": true,
+      "original pose identical": true,
+      "arms, hands, legs and body positions unchanged": true,
+      "only clothing / accessories replaced": true,
+      "replacement products match retailer sources": true,
+      "garment texture and product details sharp": true,
+      "edges clean and natural, no halo": true,
+      "background uniform #FFFFFF": true,
+      "no artificial shadow / smoothing / pasted-on look": true
+    },
+    "previous_version": "the earlier new-model generation was rejected by the client (did not preserve the original person) and archived outside the deliverable (D:/Temp/old_model_v1)"
+  },
+  "product_count": 6,
+  "non_purchasable_records": [],
+  "products": [
+    {
+      "product_id": "IMAGE-010-P01",
+      "product_name": "Camel cable-knit crew-neck sweater",
+      "category": "Sweater",
+      "reference_colour": "Camel / tan",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1618402980.html",
+      "report_candidate": "Urban Studio Winter Round Neck Sweater for Men - Camel",
+      "report_candidate_colour": "Camel / tan",
+      "report_price": "৳3,824",
+      "purchasable": true,
+      "asset_location": {
+        "type": "group",
+        "asset_id": "IMAGE-010-P01",
+        "asset_dir": "IMAGE-010/products/P01",
+        "asset_manifest": "IMAGE-010/products/P01/asset.json",
+        "shared_with": []
+      },
+      "selected_variant": {
+        "sku_id": "12757344364",
+        "attributes": {
+          "Color Family": "Camel",
+          "Size": "2XL"
+        },
+        "match": {}
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1110,
+            "original_height": 1658,
+            "original_bytes": 300781,
+            "source_url": "https://laz-img-sg.alicdn.com/p/c2ba12b047bf898e9d1697f884a1fc92.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1071,
+            "gallery_height": 1600,
+            "gallery_bytes": 152934,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 536,
+            "thumb_height": 800,
+            "thumb_bytes": 22012,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              666,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1110,
+            "original_height": 1665,
+            "original_bytes": 432426,
+            "source_url": "https://laz-img-sg.alicdn.com/p/db403d0cc6c07e6c4734ca657aba35c8.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1067,
+            "gallery_height": 1600,
+            "gallery_bytes": 177158,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 533,
+            "thumb_height": 800,
+            "thumb_bytes": 25796,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1144,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1110,
+            "original_height": 1665,
+            "original_bytes": 479727,
+            "source_url": "https://laz-img-sg.alicdn.com/p/bb071e9375be334d7aae9f97be0b81ce.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1067,
+            "gallery_height": 1600,
+            "gallery_bytes": 200752,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 533,
+            "thumb_height": 800,
+            "thumb_bytes": 40908,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1270,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1110,
+            "original_height": 1665,
+            "original_bytes": 679688,
+            "source_url": "https://laz-img-sg.alicdn.com/p/f39257bb883d5100666248fd77fd1785.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1067,
+            "gallery_height": 1600,
+            "gallery_bytes": 372764,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 533,
+            "thumb_height": 800,
+            "thumb_bytes": 90360,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1133,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-010-P02",
+      "product_name": "White long-sleeve shirt (layer)",
+      "category": "Shirt",
+      "reference_colour": "White",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "report_candidate": "Plain White Long Sleeve Formal Shirt for Men",
+      "report_candidate_colour": "White",
+      "report_price": "৳550",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-004-P02",
+        "asset_dir": "shared-products/IMAGE-004-P02",
+        "asset_manifest": "shared-products/IMAGE-004-P02/asset.json",
+        "shared_with": [
+          "IMAGE-004-P02",
+          "IMAGE-005-P02"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "1018902911",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 70248,
+            "source_url": "https://static-01.daraz.com.bd/p/37f33c21a735c51df69bc48b3d31c3b1.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 36422,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17606,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1546,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 115949,
+            "source_url": "https://static-01.daraz.com.bd/p/e9e4ff889a2868efd90d0bd437e86e64.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 37822,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17970,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1546,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 600,
+            "original_height": 600,
+            "original_bytes": 28617,
+            "source_url": "https://static-01.daraz.com.bd/p/687b009080042df4e5221f27daf9e6a4.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 600,
+            "gallery_height": 600,
+            "gallery_bytes": 15406,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 600,
+            "thumb_height": 600,
+            "thumb_bytes": 12730,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              872,
+              960
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 600,
+            "original_height": 600,
+            "original_bytes": 28799,
+            "source_url": "https://static-01.daraz.com.bd/p/6723e252470d3515bf2e59352b29d700.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 600,
+            "gallery_height": 600,
+            "gallery_bytes": 15134,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 600,
+            "thumb_height": 600,
+            "thumb_bytes": 12588,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              902,
+              960
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-010-P03",
+      "product_name": "Black wide-leg drawstring trousers",
+      "category": "Trousers",
+      "reference_colour": "Black",
+      "record_status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1609694996.html",
+      "report_candidate": "Men's Summer Sweatpants 6 Colors Wide Leg Sports Pants Comfortable Drawstring Elastic Waist",
+      "report_candidate_colour": "Grey shown; black selectable",
+      "report_price": "৳1,629",
+      "purchasable": true,
+      "asset_location": {
+        "type": "group",
+        "asset_id": "IMAGE-010-P03",
+        "asset_dir": "IMAGE-010/products/P03",
+        "asset_manifest": "IMAGE-010/products/P03/asset.json",
+        "shared_with": []
+      },
+      "selected_variant": {
+        "sku_id": "12713618502",
+        "attributes": {
+          "Color": "light gray",
+          "Size": "L"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.516,
+          "sku": "12713618502",
+          "attrs": {
+            "Color": "light gray",
+            "Size": "L"
+          },
+          "sim": 0.516,
+          "runner_up": [
+            {
+              "sku": "12713618520",
+              "sim": 0.692,
+              "attrs": {
+                "Color": "dark blue",
+                "Size": "XL"
+              }
+            },
+            {
+              "sku": "12713618519",
+              "sim": 0.692,
+              "attrs": {
+                "Color": "dark blue",
+                "Size": "S"
+              }
+            }
+          ],
+          "distinct": 6,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S88a6a1d1b7394a388b5e53395f75a138H.png_720x720q80.png"
+        }
+      },
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 3,
+        "images": [
+          {
+            "original": "original/01.png",
+            "format": "PNG",
+            "original_width": 1254,
+            "original_height": 1254,
+            "original_bytes": 1946395,
+            "source_url": "https://bd-live-21.slatic.net/kf/S88a6a1d1b7394a388b5e53395f75a138H.png",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1254,
+            "gallery_height": 1254,
+            "gallery_bytes": 79032,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 28774,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1032,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.png",
+            "format": "PNG",
+            "original_width": 1254,
+            "original_height": 1254,
+            "original_bytes": 1977758,
+            "source_url": "https://bd-live-21.slatic.net/kf/Sfdfe6504a40347e6b64a07eb5b1760acQ.png",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1254,
+            "gallery_height": 1254,
+            "gallery_bytes": 66022,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 23060,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              995,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/07.png",
+            "format": "PNG",
+            "original_width": 1254,
+            "original_height": 1254,
+            "original_bytes": 1931090,
+            "source_url": "https://bd-live-21.slatic.net/kf/S62547502cc114e9cb9f0f389bb8e944cL.png",
+            "gallery_webp": "optimized/gallery/07.webp",
+            "gallery_width": 1254,
+            "gallery_height": 1254,
+            "gallery_bytes": 71932,
+            "thumb_webp": "optimized/thumbs/07.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 24908,
+            "white_png": "white/07.png",
+            "white_webp": "white/07.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              925,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/07.png",
+            "cutout_webp": "cutout/07.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 2,
+          "source_url": "https://bd-live-21.slatic.net/kf/S54e51adfc4d74854b1398b572acbe6afR.png",
+          "width": 1254,
+          "height": 1254,
+          "reason": "other colour variant (brown)"
+        },
+        {
+          "index": 4,
+          "source_url": "https://bd-live-21.slatic.net/kf/S4c35f171cd494824828011996d159252F.jpg",
+          "width": 936,
+          "height": 1248,
+          "reason": "other colour variant (black)"
+        },
+        {
+          "index": 5,
+          "source_url": "https://bd-live-21.slatic.net/kf/S7673fa6a2f264d1b86c8ce6b8f0d08f6l.jpg",
+          "width": 1023,
+          "height": 1365,
+          "reason": "other colour variant (black)"
+        },
+        {
+          "index": 6,
+          "source_url": "https://bd-live-21.slatic.net/kf/S9ed0f8f95918409ea12d68f6a57a9abeA.jpg",
+          "width": 1340,
+          "height": 1785,
+          "reason": "other colour variant (black fabric close-up)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts",
+        "Gallery filtered to the light-grey colour variant shown in the report; reference photo shows black sweatpants."
+      ]
+    },
+    {
+      "product_id": "IMAGE-010-P04",
+      "product_name": "Cream sneakers with side stripes & gum sole",
+      "category": "Sneakers",
+      "reference_colour": "Cream / off-white (gum sole)",
+      "record_status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "report_candidate": "NORTH STAR RUN 76 MENS CANVAS F.TIME (Beige)",
+      "report_candidate_colour": "Beige/cream suede-look with two cream stripes, gum sole",
+      "report_price": "৳5,999",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-002-P03",
+        "asset_dir": "shared-products/IMAGE-002-P03",
+        "asset_manifest": "shared-products/IMAGE-002-P03/asset.json",
+        "shared_with": [
+          "IMAGE-002-P03"
+        ]
+      },
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "Beige"
+            ]
+          ],
+          [
+            "Promocode",
+            [
+              "#MPC#731"
+            ]
+          ]
+        ],
+        "variants": 5,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 5,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 63565,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/1_248ef81f-bec9-42c4-8dd7-9328b9422b31.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 37418,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 19590,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              678
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 90627,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/2_b0751c3c-8bf8-43f9-896d-10ff7f1683ff.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 53796,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 28188,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              1216
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 63123,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/3_2332b061-98d7-4f0c-8c49-2ed18b10a050.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 37558,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 19342,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              667
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 64484,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/4_5d030490-7090-4f79-b859-93e68ead8c93.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 39524,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 20156,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              597,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/05.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 42202,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/5_92b6d7ec-01bd-49f1-a2c6-86294b63aae6.jpg?v=1795339753",
+            "gallery_webp": "optimized/gallery/05.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 17814,
+            "thumb_webp": "optimized/thumbs/05.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 10914,
+            "white_png": "white/05.png",
+            "white_webp": "white/05.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              659,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/05.png",
+            "cutout_webp": "cutout/05.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete",
+      "limitations": []
+    },
+    {
+      "product_id": "IMAGE-010-P05",
+      "product_name": "Camel baseball cap",
+      "category": "Cap",
+      "reference_colour": "Camel / tan",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i562339856.html",
+      "report_candidate": "Fashion Dad Hat Snapback Cap Washed Cotton Adjustable Solid Color Baseball Cap",
+      "report_candidate_colour": "Washed cotton; tan/khaki shown among options",
+      "report_price": "৳774",
+      "purchasable": true,
+      "asset_location": {
+        "type": "group",
+        "asset_id": "IMAGE-010-P05",
+        "asset_dir": "IMAGE-010/products/P05",
+        "asset_manifest": "IMAGE-010/products/P05/asset.json",
+        "shared_with": []
+      },
+      "selected_variant": {
+        "sku_id": "2596163131",
+        "attributes": {
+          "Color": "khaki"
+        },
+        "match": {
+          "kw_score": 20,
+          "sim_of_best": 0.678,
+          "sku": "2596163131",
+          "attrs": {
+            "Color": "khaki"
+          },
+          "sim": 0.678,
+          "runner_up": [
+            {
+              "sku": "2596163129",
+              "sim": 0.707,
+              "attrs": {
+                "Color": "coffee"
+              }
+            },
+            {
+              "sku": "2596163132",
+              "sim": 0.706,
+              "attrs": {
+                "Color": "navy blue"
+              }
+            }
+          ],
+          "distinct": 5,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S989d41bb0d4a48769ae0561281324cb8E.jpg_720x720q80.jpg_.webp"
+        }
+      },
+      "hero_original": "original/02.jpg",
+      "hero_white": "white/02.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 59074,
+            "source_url": "https://bd-live-21.slatic.net/kf/S9ac54197aea5494b877d5c4c5aebc17eD.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 36338,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 21792,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1093,
+              944
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 75380,
+            "source_url": "https://bd-live-21.slatic.net/kf/Scb9949d5c9db46e285ecc7191b97670cN.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 42122,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 24282,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1478,
+              1363
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/05.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 147418,
+            "source_url": "https://bd-live-21.slatic.net/kf/Sd5cfb0e934c04ebd8ddff0e7c0cbe55dt.jpg",
+            "gallery_webp": "optimized/gallery/05.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 70454,
+            "thumb_webp": "optimized/thumbs/05.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 41744,
+            "white_png": "white/05.png",
+            "white_webp": "white/05.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1600,
+              1067
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/05.png",
+            "cutout_webp": "cutout/05.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/07.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 81468,
+            "source_url": "https://bd-live-21.slatic.net/kf/S255e46ba979b421e9aa3b184a7e772d6W.jpg",
+            "gallery_webp": "optimized/gallery/07.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 58470,
+            "thumb_webp": "optimized/thumbs/07.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 35848,
+            "white_png": "white/07.png",
+            "white_webp": "white/07.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1594,
+              917
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/07.png",
+            "cutout_webp": "cutout/07.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 1,
+          "source_url": "https://bd-live-21.slatic.net/kf/S989d41bb0d4a48769ae0561281324cb8E.jpg",
+          "width": 1000,
+          "height": 1000,
+          "reason": "multi-colour collage"
+        },
+        {
+          "index": 3,
+          "source_url": "https://bd-live-21.slatic.net/kf/Sdf3d292b852e4de8aa42ea50d15a49433.jpg",
+          "width": 1000,
+          "height": 1000,
+          "reason": "multi-colour collage"
+        },
+        {
+          "index": 6,
+          "source_url": "https://bd-live-21.slatic.net/kf/S07284c9490064f868a81d1123a45a743t.jpg",
+          "width": 1000,
+          "height": 1000,
+          "reason": "other colour variant (grey)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "Gallery filtered to the khaki colour variant; other colours and colour-collage images were excluded."
+      ]
+    },
+    {
+      "product_id": "IMAGE-010-P06",
+      "product_name": "Dog-tag pendant necklace",
+      "category": "Necklace",
+      "reference_colour": "Silver / gunmetal",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1573850566.html",
+      "report_candidate": "Men's Rectangular Double Dog Tag Necklace Stainless Steel Military ID Tag Pendant",
+      "report_candidate_colour": "Silver (also black/gold in listing)",
+      "report_price": "৳391",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-004-P05",
+        "asset_dir": "shared-products/IMAGE-004-P05",
+        "asset_manifest": "shared-products/IMAGE-004-P05/asset.json",
+        "shared_with": [
+          "IMAGE-004-P05"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "12637174277",
+        "attributes": {
+          "Metal Color": "Silver"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.016,
+          "sku": "12637174277",
+          "attrs": {
+            "Metal Color": "Silver"
+          },
+          "sim": 0.016,
+          "runner_up": [
+            {
+              "sku": "12637174279",
+              "sim": 0.081,
+              "attrs": {
+                "Metal Color": "Gold"
+              }
+            },
+            {
+              "sku": "12637174277",
+              "sim": 0.016,
+              "attrs": {
+                "Metal Color": "Silver"
+              }
+            }
+          ],
+          "distinct": 2,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/Sa78fb039a01d4f54b3585762d4d1318bL.jpg_720x720q80.jpg"
+        }
+      },
+      "hero_original": "original/07.png",
+      "hero_white": "white/07.png",
+      "gallery": {
+        "image_count": 2,
+        "images": [
+          {
+            "original": "original/06.png",
+            "format": "PNG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 1333878,
+            "source_url": "https://bd-live-21.slatic.net/kf/S8a690fa0b9ce4932869029c567cef07bZ.png",
+            "gallery_webp": "optimized/gallery/06.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 90118,
+            "thumb_webp": "optimized/thumbs/06.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 45886,
+            "white_png": "white/06.png",
+            "white_webp": "white/06.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1405,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/06.png",
+            "cutout_webp": "cutout/06.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/07.png",
+            "format": "PNG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 186994,
+            "source_url": "https://bd-live-21.slatic.net/kf/S25069adc5d454ff0ad59f28455ee90b9o.png",
+            "gallery_webp": "optimized/gallery/07.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 20598,
+            "thumb_webp": "optimized/thumbs/07.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 10808,
+            "white_png": "white/07.png",
+            "white_webp": "white/07.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1437,
+              930
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/07.png",
+            "cutout_webp": "cutout/07.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 1,
+          "source_url": "https://bd-live-21.slatic.net/kf/Sa78fb039a01d4f54b3585762d4d1318bL.jpg",
+          "width": 1200,
+          "height": 1200,
+          "reason": "multi-colour collage"
+        },
+        {
+          "index": 2,
+          "source_url": "https://bd-live-21.slatic.net/kf/S24634b893711422d84584018e8f5e542F.jpg",
+          "width": 1200,
+          "height": 1200,
+          "reason": "other colour variant (black on model)"
+        },
+        {
+          "index": 3,
+          "source_url": "https://bd-live-21.slatic.net/kf/Sccc19aa53b4142699f447c96e4bca513l.jpg",
+          "width": 1200,
+          "height": 1200,
+          "reason": "other colour variant (black)"
+        },
+        {
+          "index": 4,
+          "source_url": "https://bd-live-21.slatic.net/kf/S88df8c252a3c46d982991ecdf414b5350.jpg",
+          "width": 1200,
+          "height": 1200,
+          "reason": "other colour variant (gold)"
+        },
+        {
+          "index": 5,
+          "source_url": "https://bd-live-21.slatic.net/kf/S30ce5d35c9ab48f693e6cebcb9337797x.jpg",
+          "width": 1200,
+          "height": 1200,
+          "reason": "other colour variant (black)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "limited retailer gallery (2 usable images after variant/size-chart filtering)",
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts",
+        "Gallery filtered to the silver colour variant only (black and gold variants excluded)."
+      ]
+    }
+  ],
+  "outfit_asset_status": "complete"
+}

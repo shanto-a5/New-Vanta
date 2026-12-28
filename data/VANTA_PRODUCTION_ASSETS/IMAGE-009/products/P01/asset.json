@@ -1,0 +1,134 @@
+{
+  "asset_id": "IMAGE-009-P01",
+  "asset_dir": "IMAGE-009/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-009-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i563010798.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;s Premium White Half Zipper High Neck Jacquard Sweater | Daraz.com.bd",
+  "page_price": "৳ 2,000",
+  "report_candidate": "Classy Touch Men's Cream Ribbed Half-Zip Sweater",
+  "report_colour": "Cream / off-white",
+  "report_price": "৳2,000",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "2599616791",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 3,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 854,
+      "original_height": 1280,
+      "original_bytes": 63748,
+      "source_url": "https://static-01.daraz.com.bd/p/b8d835048caaec2ca3b2ceb78051b7b3.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 854,
+      "gallery_height": 1280,
+      "gallery_bytes": 41748,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 534,
+      "thumb_height": 800,
+      "thumb_bytes": 16786,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        577,
+        1700
+      ],
+      "white_scale": 1.373,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 854,
+      "original_height": 1280,
+      "original_bytes": 110910,
+      "source_url": "https://static-01.daraz.com.bd/p/cde26be91b4f4f8b4279f8fba0b4254c.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 854,
+      "gallery_height": 1280,
+      "gallery_bytes": 96302,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 534,
+      "thumb_height": 800,
+      "thumb_bytes": 32322,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1040,
+        1700
+      ],
+      "white_scale": 1.328,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 854,
+      "original_height": 1280,
+      "original_bytes": 76384,
+      "source_url": "https://static-01.daraz.com.bd/p/b4db2d91087ded9ec416ed947fedd520.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 854,
+      "gallery_height": 1280,
+      "gallery_bytes": 59606,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 534,
+      "thumb_height": 800,
+      "thumb_bytes": 21372,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        909,
+        1700
+      ],
+      "white_scale": 1.457,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 4,
+      "source_url": "https://static-01.daraz.com.bd/p/317a76878e0b1c9b642fc6d9bda2a1f9.png",
+      "width": 737,
+      "height": 713,
+      "reason": "size chart (not a product photograph)"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "asset_id": "IMAGE-003-P06",
+  "asset_dir": "IMAGE-003/products/P06",
+  "shared": false,
+  "used_by": [
+    "IMAGE-003-P06"
+  ],
+  "url": "https://www.daraz.com.bd/products/olevs-business-quartz-watch-for-men-luxury-diamond-dial-stainless-steel-watch-for-men-i530011472-s2546760898.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Olevs Business Quartz Watch for Men Luxury Diamond Dial Stainless Steel Watch for men | Daraz.com.bd",
+  "page_price": "৳ 1,250",
+  "report_candidate": "OLEVS Business Quartz Watch for Men – Luxury Diamond Dial Stainless Steel Watch",
+  "report_colour": "Black dial with gold-tone diamond-set markers; black stainless-steel bracelet",
+  "report_price": "৳1,250",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "2594240852",
+    "attributes": {
+      "Watch Strap Color": "Black"
+    },
+    "match": {
+      "kw_score": 1,
+      "sim_of_best": 0.999,
+      "sku": "2594240852",
+      "attrs": {
+        "Watch Strap Color": "Black"
+      },
+      "sim": 0.999,
+      "runner_up": [
+        {
+          "sku": "2546760898",
+          "sim": 0.617,
+          "attrs": {
+            "Watch Strap Color": "Blue"
+          }
+        },
+        {
+          "sku": "2546760899",
+          "sim": 0.104,
+          "attrs": {
+            "Watch Strap Color": "Green"
+          }
+        }
+      ],
+      "distinct": 1,
+      "og_image": "https://img.drz.lazcdn.com/static/bd/p/0b02ee1d015ebbdc2ebfb0909fa36f84.jpg_720x720q80.jpg"
+    }
+  },
+  "image_count": 1,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1440,
+      "original_height": 1418,
+      "original_bytes": 165106,
+      "source_url": "https://static-01.daraz.com.bd/p/0b02ee1d015ebbdc2ebfb0909fa36f84.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1440,
+      "gallery_height": 1418,
+      "gallery_bytes": 121570,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 788,
+      "thumb_bytes": 49872,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1526,
+        1700
+      ],
+      "white_scale": 1.199,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 2,
+      "source_url": "https://static-01.daraz.com.bd/p/5754044be266dc498011ed38a5a32664.jpg",
+      "width": 1436,
+      "height": 1435,
+      "reason": "other colour variant (green dial)"
+    },
+    {
+      "index": 3,
+      "source_url": "https://static-01.daraz.com.bd/p/4c2e3ce2b9d0e712fa5f0ed8dca33664.jpg",
+      "width": 1440,
+      "height": 1411,
+      "reason": "other colour variant (blue dial)"
+    },
+    {
+      "index": 4,
+      "source_url": "https://static-01.daraz.com.bd/p/b0aa650d535143b4489da397059fc9b8.jpg",
+      "width": 1440,
+      "height": 1410,
+      "reason": "other colour variant (white dial)"
+    }
+  ]
+}

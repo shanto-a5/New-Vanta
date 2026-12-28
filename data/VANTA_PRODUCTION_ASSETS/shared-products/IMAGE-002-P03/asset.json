@@ -1,0 +1,211 @@
+{
+  "asset_id": "IMAGE-002-P03",
+  "asset_dir": "shared-products/IMAGE-002-P03",
+  "shared": true,
+  "used_by": [
+    "IMAGE-002-P03",
+    "IMAGE-010-P04"
+  ],
+  "url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+  "retailer": "Bata Bangladesh (batabd.com)",
+  "page_title": "NORTH STAR RUN 76 MENS CANVAS F.TIME",
+  "page_price": 449900,
+  "report_candidate": "NORTH STAR RUN 76 MENS CANVAS F.TIME (Beige)",
+  "report_colour": "Beige/cream suede-look with cream stripes, gum sole",
+  "report_price": "৳5,999",
+  "source_type": "shopify",
+  "selected_variant": {
+    "options": [
+      [
+        "Size",
+        [
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      ],
+      [
+        "Color",
+        [
+          "Beige"
+        ]
+      ],
+      [
+        "Promocode",
+        [
+          "#MPC#731"
+        ]
+      ]
+    ],
+    "variants": 5,
+    "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+  },
+  "image_count": 5,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 63565,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/1_248ef81f-bec9-42c4-8dd7-9328b9422b31.jpg?v=1795339753",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 37418,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 19590,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1498,
+        678
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 90627,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/2_b0751c3c-8bf8-43f9-896d-10ff7f1683ff.jpg?v=1795339753",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 53796,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 28188,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1498,
+        1216
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 63123,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/3_2332b061-98d7-4f0c-8c49-2ed18b10a050.jpg?v=1795339753",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 37558,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 19342,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1498,
+        667
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 64484,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/4_5d030490-7090-4f79-b859-93e68ead8c93.jpg?v=1795339753",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 39524,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 20156,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        597,
+        1498
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "garment/product cutout"
+    },
+    {
+      "index": 5,
+      "original": "original/05.jpg",
+      "format": "JPEG",
+      "original_width": 1000,
+      "original_height": 1000,
+      "original_bytes": 42202,
+      "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/5_92b6d7ec-01bd-49f1-a2c6-86294b63aae6.jpg?v=1795339753",
+      "gallery_webp": "optimized/gallery/05.webp",
+      "gallery_width": 1000,
+      "gallery_height": 1000,
+      "gallery_bytes": 17814,
+      "thumb_webp": "optimized/thumbs/05.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 10914,
+      "white_png": "white/05.png",
+      "white_webp": "white/05.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        659,
+        1498
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/05.png",
+      "cutout_webp": "cutout/05.webp",
+      "cutout_kind": "garment/product cutout"
+    }
+  ],
+  "excluded_images": []
+}

@@ -43,5 +43,5 @@ next-env.d.ts
 # VANTA production asset library — read-only master (~311 MB), kept out of git.
 # Browser-bound WebP derivatives are generated into public/vanta by
 # scripts/sync-vanta-assets.mjs (also generated, not committed).
-/data/VANTA_PRODUCTION_ASSETS/
-/public/vanta/
+# /data/VANTA_PRODUCTION_ASSETS/
+# /public/vanta/

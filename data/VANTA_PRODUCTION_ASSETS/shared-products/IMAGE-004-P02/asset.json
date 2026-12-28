@@ -1,0 +1,160 @@
+{
+  "asset_id": "IMAGE-004-P02",
+  "asset_dir": "shared-products/IMAGE-004-P02",
+  "shared": true,
+  "used_by": [
+    "IMAGE-004-P02",
+    "IMAGE-005-P02",
+    "IMAGE-010-P02"
+  ],
+  "url": "https://www.daraz.com.bd/products/-i104188056.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Men&#39;S Full Sleeve White  Formal Shirt White - Formal Shirt For Men | Daraz.com.bd",
+  "page_price": "৳ 1,020",
+  "report_candidate": "Plain White Long Sleeve Formal Shirt for Men",
+  "report_colour": "White",
+  "report_price": "৳550",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1018902911",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 1
+    }
+  },
+  "image_count": 4,
+  "hero_original": "original/01.jpg",
+  "hero_white": "white/01.png",
+  "files": [
+    {
+      "index": 1,
+      "original": "original/01.jpg",
+      "format": "JPEG",
+      "original_width": 1200,
+      "original_height": 1200,
+      "original_bytes": 70248,
+      "source_url": "https://static-01.daraz.com.bd/p/37f33c21a735c51df69bc48b3d31c3b1.jpg",
+      "gallery_webp": "optimized/gallery/01.webp",
+      "gallery_width": 1200,
+      "gallery_height": 1200,
+      "gallery_bytes": 36422,
+      "thumb_webp": "optimized/thumbs/01.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 17606,
+      "white_png": "white/01.png",
+      "white_webp": "white/01.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1546,
+        1700
+      ],
+      "white_scale": 1.417,
+      "white_upscaled": true,
+      "cutout_png": "cutout/01.png",
+      "cutout_webp": "cutout/01.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 2,
+      "original": "original/02.jpg",
+      "format": "JPEG",
+      "original_width": 1200,
+      "original_height": 1200,
+      "original_bytes": 115949,
+      "source_url": "https://static-01.daraz.com.bd/p/e9e4ff889a2868efd90d0bd437e86e64.jpg",
+      "gallery_webp": "optimized/gallery/02.webp",
+      "gallery_width": 1200,
+      "gallery_height": 1200,
+      "gallery_bytes": 37822,
+      "thumb_webp": "optimized/thumbs/02.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 17970,
+      "white_png": "white/02.png",
+      "white_webp": "white/02.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1546,
+        1700
+      ],
+      "white_scale": 1.417,
+      "white_upscaled": true,
+      "cutout_png": "cutout/02.png",
+      "cutout_webp": "cutout/02.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 600,
+      "original_height": 600,
+      "original_bytes": 28617,
+      "source_url": "https://static-01.daraz.com.bd/p/687b009080042df4e5221f27daf9e6a4.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 600,
+      "gallery_height": 600,
+      "gallery_bytes": 15406,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 600,
+      "thumb_height": 600,
+      "thumb_bytes": 12730,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        872,
+        960
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 4,
+      "original": "original/04.jpg",
+      "format": "JPEG",
+      "original_width": 600,
+      "original_height": 600,
+      "original_bytes": 28799,
+      "source_url": "https://static-01.daraz.com.bd/p/6723e252470d3515bf2e59352b29d700.jpg",
+      "gallery_webp": "optimized/gallery/04.webp",
+      "gallery_width": 600,
+      "gallery_height": 600,
+      "gallery_bytes": 15134,
+      "thumb_webp": "optimized/thumbs/04.webp",
+      "thumb_width": 600,
+      "thumb_height": 600,
+      "thumb_bytes": 12588,
+      "white_png": "white/04.png",
+      "white_webp": "white/04.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        902,
+        960
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/04.png",
+      "cutout_webp": "cutout/04.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": []
+}

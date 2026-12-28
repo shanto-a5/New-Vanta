@@ -1,0 +1,2194 @@
+{
+  "vanta_asset_manifest_version": "1.0",
+  "generated": "2026-12-28",
+  "project": "VANTA Production Asset Library",
+  "source_report": "VANTA_PRODUCT_RESEARCH_VERIFIED_V3_HUMAN_UPDATED.html",
+  "root": "VANTA_PRODUCTION_ASSETS/",
+  "outfit_batches": [
+    "IMAGE-001",
+    "IMAGE-002",
+    "IMAGE-003",
+    "IMAGE-004",
+    "IMAGE-005",
+    "IMAGE-006",
+    "IMAGE-007",
+    "IMAGE-008",
+    "IMAGE-009",
+    "IMAGE-010",
+    "IMAGE-012"
+  ],
+  "skipped_groups": [
+    {
+      "reference_image_id": "IMAGE-011",
+      "reason": "Duplicate of IMAGE-001 — skipped by instruction; no assets generated."
+    }
+  ],
+  "totals": {
+    "outfit_batches_processed": 11,
+    "unique_products": 29,
+    "purchasable_product_records": 54,
+    "non_purchasable_records": 1,
+    "shared_products": 12,
+    "product_images_kept": 117,
+    "white_background_catalogue_images": 116,
+    "transparent_cutouts": 117,
+    "model_images_generated": 11,
+    "original_files_bytes": 47889101
+  },
+  "folder_conventions": {
+    "original/": "highest-resolution retailer files exactly as downloaded (never altered)",
+    "optimized/gallery/": "WebP, longest side up to 1600 px, quality 82 (website product gallery)",
+    "optimized/thumbs/": "WebP, longest side up to 800 px, quality 78 (cards / thumbnails)",
+    "white/": "pure #FFFFFF 2000x2000 catalogue images, product centred, entire product visible (PNG + 1200 px WebP)",
+    "cutout/": "transparent PNG + WebP cutouts (U2Net matting); garment-only where the retailer photo is product-only, subject cutout where the retailer photo shows a model",
+    "outfit-model/": "AI-generated VANTA house model wearing the actual purchasable products: vanta-look-NN.png (1664x2496, pure #FFFFFF) + desktop/mobile WebP",
+    "shared-products/<ASSET-ID>/": "single copy of an asset used by more than one outfit; the other groups hold asset-ref.json pointing here",
+    "asset.json": "full per-asset metadata (source URL, variant, per-file dimensions/bytes, exclusions)",
+    "outfit-manifest.json": "per-group manifest (products, URLs, variants, files, model image, QC, limitations)"
+  },
+  "shared_products": {
+    "IMAGE-001-P01": {
+      "asset_dir": "shared-products/IMAGE-001-P01",
+      "used_by": [
+        "IMAGE-001-P01",
+        "IMAGE-002-P01"
+      ],
+      "product_url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-001-P01/asset.json"
+    },
+    "IMAGE-001-P03": {
+      "asset_dir": "shared-products/IMAGE-001-P03",
+      "used_by": [
+        "IMAGE-001-P03",
+        "IMAGE-003-P03"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1587550370.html",
+      "image_count": 6,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-001-P03/asset.json"
+    },
+    "IMAGE-001-P04": {
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "used_by": [
+        "IMAGE-001-P04",
+        "IMAGE-003-P04",
+        "IMAGE-004-P04",
+        "IMAGE-005-P04",
+        "IMAGE-006-P04",
+        "IMAGE-007-P03",
+        "IMAGE-008-P03",
+        "IMAGE-009-P04"
+      ],
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-001-P04/asset.json"
+    },
+    "IMAGE-001-P05": {
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "used_by": [
+        "IMAGE-001-P05",
+        "IMAGE-007-P04",
+        "IMAGE-008-P04",
+        "IMAGE-009-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-001-P05/asset.json"
+    },
+    "IMAGE-002-P02": {
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "used_by": [
+        "IMAGE-002-P02",
+        "IMAGE-005-P03",
+        "IMAGE-006-P03",
+        "IMAGE-008-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "image_count": 4,
+      "hero_white": "white/03.png",
+      "asset_manifest": "shared-products/IMAGE-002-P02/asset.json"
+    },
+    "IMAGE-002-P03": {
+      "asset_dir": "shared-products/IMAGE-002-P03",
+      "used_by": [
+        "IMAGE-002-P03",
+        "IMAGE-010-P04"
+      ],
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-002-P03/asset.json"
+    },
+    "IMAGE-003-P02": {
+      "asset_dir": "shared-products/IMAGE-003-P02",
+      "used_by": [
+        "IMAGE-003-P02",
+        "IMAGE-006-P02",
+        "IMAGE-009-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i343963978.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-003-P02/asset.json"
+    },
+    "IMAGE-003-P05": {
+      "asset_dir": "shared-products/IMAGE-003-P05",
+      "used_by": [
+        "IMAGE-003-P05",
+        "IMAGE-008-P05",
+        "IMAGE-009-P06"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-003-P05/asset.json"
+    },
+    "IMAGE-004-P02": {
+      "asset_dir": "shared-products/IMAGE-004-P02",
+      "used_by": [
+        "IMAGE-004-P02",
+        "IMAGE-005-P02",
+        "IMAGE-010-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-004-P02/asset.json"
+    },
+    "IMAGE-004-P03": {
+      "asset_dir": "shared-products/IMAGE-004-P03",
+      "used_by": [
+        "IMAGE-004-P03",
+        "IMAGE-007-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1600250011.html",
+      "image_count": 2,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-004-P03/asset.json"
+    },
+    "IMAGE-004-P05": {
+      "asset_dir": "shared-products/IMAGE-004-P05",
+      "used_by": [
+        "IMAGE-004-P05",
+        "IMAGE-010-P06"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1573850566.html",
+      "image_count": 2,
+      "hero_white": "white/07.png",
+      "asset_manifest": "shared-products/IMAGE-004-P05/asset.json"
+    },
+    "IMAGE-005-P06": {
+      "asset_dir": "shared-products/IMAGE-005-P06",
+      "used_by": [
+        "IMAGE-005-P06",
+        "IMAGE-006-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "asset_manifest": "shared-products/IMAGE-005-P06/asset.json"
+    }
+  },
+  "assets_index": {
+    "IMAGE-001-P01": {
+      "asset_dir": "shared-products/IMAGE-001-P01",
+      "shared": true,
+      "used_by": [
+        "IMAGE-001-P01",
+        "IMAGE-002-P01"
+      ],
+      "product_url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+      "retailer": "Zair BD (zairbd.com)",
+      "page_title": "ZAIR'S Korean Oversized Sweatshirt - Off-White",
+      "report_price": "৳1,150",
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "M",
+              "L",
+              "XL"
+            ]
+          ]
+        ],
+        "variants": 3,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "image_count": 4,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 1,
+      "asset_manifest": "shared-products/IMAGE-001-P01/asset.json"
+    },
+    "IMAGE-001-P03": {
+      "asset_dir": "shared-products/IMAGE-001-P03",
+      "shared": true,
+      "used_by": [
+        "IMAGE-001-P03",
+        "IMAGE-003-P03"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1587550370.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "1pc Vintage Style Men&#39;s Black Washed Distressed Loose Wide Leg Relaxed Straight Jeans, Perfect  for Husband, Boyfriend | Daraz.com.bd",
+      "report_price": "৳3,232",
+      "selected_variant": {
+        "sku_id": "12694502248",
+        "attributes": {
+          "Color": "black",
+          "Size": "XXL"
+        },
+        "match": {
+          "kw_score": 8,
+          "sim_of_best": 0.527,
+          "sku": "12694502248",
+          "attrs": {
+            "Color": "black",
+            "Size": "XXL"
+          },
+          "sim": 0.527,
+          "runner_up": [
+            {
+              "sku": "12694502251",
+              "sim": 0.527,
+              "attrs": {
+                "Color": "black",
+                "Size": "S"
+              }
+            },
+            {
+              "sku": "12694502250",
+              "sim": 0.527,
+              "attrs": {
+                "Color": "black",
+                "Size": "XL"
+              }
+            }
+          ],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S66582f2761a549fb86831c6c0f3a188bH.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 6,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 1,
+      "asset_manifest": "shared-products/IMAGE-001-P03/asset.json"
+    },
+    "IMAGE-001-P04": {
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "used_by": [
+        "IMAGE-001-P04",
+        "IMAGE-003-P04",
+        "IMAGE-004-P04",
+        "IMAGE-005-P04",
+        "IMAGE-006-P04",
+        "IMAGE-007-P03",
+        "IMAGE-008-P03",
+        "IMAGE-009-P04"
+      ],
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "page_title": "BATA (MEN) SURGE MENS CASUAL",
+      "report_price": "৳2,999",
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "White"
+            ]
+          ],
+          [
+            "Promocode",
+            [
+              "#MPC#731"
+            ]
+          ]
+        ],
+        "variants": 6,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "image_count": 5,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "shared-products/IMAGE-001-P04/asset.json"
+    },
+    "IMAGE-001-P05": {
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "shared": true,
+      "used_by": [
+        "IMAGE-001-P05",
+        "IMAGE-007-P04",
+        "IMAGE-008-P04",
+        "IMAGE-009-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "CURREN Men&#39;s Business Watch Black Leather Strap with Auto Date Slim Lightweight Quartz Wristwatch | Daraz.com.bd",
+      "report_price": "৳1,871",
+      "selected_variant": {
+        "sku_id": "2625921477",
+        "attributes": {
+          "Color": "black watch box"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.562,
+          "sku": "2625921477",
+          "attrs": {
+            "Color": "black watch box"
+          },
+          "sim": 0.562,
+          "runner_up": [
+            {
+              "sku": "2625921479",
+              "sim": 0.539,
+              "attrs": {
+                "Color": "blue watch box"
+              }
+            },
+            {
+              "sku": "2625921478",
+              "sim": 0.538,
+              "attrs": {
+                "Color": "gold  watch box"
+              }
+            }
+          ],
+          "distinct": 3,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/Sb7b0373c877c453b9bf99de42e7f7cf2z.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 7,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "shared-products/IMAGE-001-P05/asset.json"
+    },
+    "IMAGE-002-P02": {
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "shared": true,
+      "used_by": [
+        "IMAGE-002-P02",
+        "IMAGE-005-P03",
+        "IMAGE-006-P03",
+        "IMAGE-008-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Light Blue Unisex Wide Leg Baggy Jeans | Premium Denim | Loose Fit | Daraz.com.bd",
+      "report_price": "৳979",
+      "selected_variant": {
+        "sku_id": "12688040834",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/03.jpg",
+      "hero_white": "white/03.png",
+      "excluded_images": 1,
+      "asset_manifest": "shared-products/IMAGE-002-P02/asset.json"
+    },
+    "IMAGE-002-P03": {
+      "asset_dir": "shared-products/IMAGE-002-P03",
+      "shared": true,
+      "used_by": [
+        "IMAGE-002-P03",
+        "IMAGE-010-P04"
+      ],
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "page_title": "NORTH STAR RUN 76 MENS CANVAS F.TIME",
+      "report_price": "৳5,999",
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "Beige"
+            ]
+          ],
+          [
+            "Promocode",
+            [
+              "#MPC#731"
+            ]
+          ]
+        ],
+        "variants": 5,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "image_count": 5,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "shared-products/IMAGE-002-P03/asset.json"
+    },
+    "IMAGE-003-P01": {
+      "asset_dir": "IMAGE-003/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-003-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i100003447.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Royal Blue Cotton Long Sleeves Casual Shirt For Men | Daraz.com.bd",
+      "report_price": "৳950",
+      "selected_variant": {
+        "sku_id": "1013832145",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 2
+        }
+      },
+      "image_count": 2,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-003/products/P01/asset.json"
+    },
+    "IMAGE-003-P02": {
+      "asset_dir": "shared-products/IMAGE-003-P02",
+      "shared": true,
+      "used_by": [
+        "IMAGE-003-P02",
+        "IMAGE-006-P02",
+        "IMAGE-009-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i343963978.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Round Neck Plain White T-shirts For men, solid color t-shirt | Daraz.com.bd",
+      "report_price": "৳109",
+      "selected_variant": {
+        "sku_id": "1677689996",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 1,
+      "asset_manifest": "shared-products/IMAGE-003-P02/asset.json"
+    },
+    "IMAGE-003-P05": {
+      "asset_dir": "shared-products/IMAGE-003-P05",
+      "shared": true,
+      "used_by": [
+        "IMAGE-003-P05",
+        "IMAGE-008-P05",
+        "IMAGE-009-P06"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "New Black Best Quality Highly Durable Sunglass For Men 0044 | Daraz.com.bd",
+      "report_price": "৳750",
+      "selected_variant": {
+        "sku_id": "1479989142",
+        "attributes": {
+          "Color Family": "Black",
+          "Sunglasses Frame Color": "Black"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.267,
+          "sku": "1479989142",
+          "attrs": {
+            "Color Family": "Black",
+            "Sunglasses Frame Color": "Black"
+          },
+          "sim": 0.267,
+          "runner_up": [],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/724c65ecdbcde77c5dbd146afb16f87b.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 7,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "shared-products/IMAGE-003-P05/asset.json"
+    },
+    "IMAGE-003-P06": {
+      "asset_dir": "IMAGE-003/products/P06",
+      "shared": false,
+      "used_by": [
+        "IMAGE-003-P06"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/olevs-business-quartz-watch-for-men-luxury-diamond-dial-stainless-steel-watch-for-men-i530011472-s2546760898.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Olevs Business Quartz Watch for Men Luxury Diamond Dial Stainless Steel Watch for men | Daraz.com.bd",
+      "report_price": "৳1,250",
+      "selected_variant": {
+        "sku_id": "2594240852",
+        "attributes": {
+          "Watch Strap Color": "Black"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.999,
+          "sku": "2594240852",
+          "attrs": {
+            "Watch Strap Color": "Black"
+          },
+          "sim": 0.999,
+          "runner_up": [
+            {
+              "sku": "2546760898",
+              "sim": 0.617,
+              "attrs": {
+                "Watch Strap Color": "Blue"
+              }
+            },
+            {
+              "sku": "2546760899",
+              "sim": 0.104,
+              "attrs": {
+                "Watch Strap Color": "Green"
+              }
+            }
+          ],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/0b02ee1d015ebbdc2ebfb0909fa36f84.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 1,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 3,
+      "asset_manifest": "IMAGE-003/products/P06/asset.json"
+    },
+    "IMAGE-004-P01": {
+      "asset_dir": "IMAGE-004/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-004-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1614854545.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Premium  Polo Sweatshirt with Black Collar &amp; Cuff | Full Sleeve Winter Sweatshirt | Daraz.com.bd",
+      "report_price": "৳350",
+      "selected_variant": {
+        "sku_id": "12732636166",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 2,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-004/products/P01/asset.json"
+    },
+    "IMAGE-004-P02": {
+      "asset_dir": "shared-products/IMAGE-004-P02",
+      "shared": true,
+      "used_by": [
+        "IMAGE-004-P02",
+        "IMAGE-005-P02",
+        "IMAGE-010-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;S Full Sleeve White  Formal Shirt White - Formal Shirt For Men | Daraz.com.bd",
+      "report_price": "৳550",
+      "selected_variant": {
+        "sku_id": "1018902911",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "shared-products/IMAGE-004-P02/asset.json"
+    },
+    "IMAGE-004-P03": {
+      "asset_dir": "shared-products/IMAGE-004-P03",
+      "shared": true,
+      "used_by": [
+        "IMAGE-004-P03",
+        "IMAGE-007-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1600250011.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Korean Pleated Loose Trousers - Wide Leg Formal Pants - High Waist Baggy Suit Pant for Men - Black, White, Gray, Khaki | Daraz.com.bd",
+      "report_price": "৳1,190",
+      "selected_variant": {
+        "sku_id": "12708045999",
+        "attributes": {
+          "Color Family": "White",
+          "Size": "28"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 1.0,
+          "sku": "12708045999",
+          "attrs": {
+            "Color Family": "White",
+            "Size": "28"
+          },
+          "sim": 1.0,
+          "runner_up": [
+            {
+              "sku": "12708077002",
+              "sim": 1.0,
+              "attrs": {
+                "Color Family": "White",
+                "Size": "31"
+              }
+            },
+            {
+              "sku": "12708077001",
+              "sim": 1.0,
+              "attrs": {
+                "Color Family": "White",
+                "Size": "30"
+              }
+            }
+          ],
+          "distinct": 4,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S1087d0f505004fc298aab3731c0efc9fg.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 2,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 3,
+      "asset_manifest": "shared-products/IMAGE-004-P03/asset.json"
+    },
+    "IMAGE-004-P05": {
+      "asset_dir": "shared-products/IMAGE-004-P05",
+      "shared": true,
+      "used_by": [
+        "IMAGE-004-P05",
+        "IMAGE-010-P06"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1573850566.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Rectangular Double Dog Tag Necklace Stainless Steel Military ID Tag Pendant Titanium Steel Army Male Jewelry | Daraz.com.bd",
+      "report_price": "৳391",
+      "selected_variant": {
+        "sku_id": "12637174277",
+        "attributes": {
+          "Metal Color": "Silver"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.016,
+          "sku": "12637174277",
+          "attrs": {
+            "Metal Color": "Silver"
+          },
+          "sim": 0.016,
+          "runner_up": [
+            {
+              "sku": "12637174279",
+              "sim": 0.081,
+              "attrs": {
+                "Metal Color": "Gold"
+              }
+            },
+            {
+              "sku": "12637174277",
+              "sim": 0.016,
+              "attrs": {
+                "Metal Color": "Silver"
+              }
+            }
+          ],
+          "distinct": 2,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/Sa78fb039a01d4f54b3585762d4d1318bL.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 2,
+      "hero_original": "original/07.png",
+      "hero_white": "white/07.png",
+      "excluded_images": 5,
+      "asset_manifest": "shared-products/IMAGE-004-P05/asset.json"
+    },
+    "IMAGE-005-P01": {
+      "asset_dir": "IMAGE-005/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-005-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i564696977.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Ralph Lauren Cable-Knit Cotton Round Neck Sweater – Maroon | Daraz.com.bd",
+      "report_price": "৳1,190",
+      "selected_variant": {
+        "sku_id": "2606228669",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/02.jpg",
+      "hero_white": "white/02.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-005/products/P01/asset.json"
+    },
+    "IMAGE-005-P05": {
+      "asset_dir": "IMAGE-005/products/P05",
+      "shared": false,
+      "used_by": [
+        "IMAGE-005-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i337355620-s1645200617.html?spm=a2a0e.8553159.0.0.1c6f35eaLVNC4d&search=store&mp=3",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Fashion Jewelry Finger Rings For Men | Daraz.com.bd",
+      "report_price": "৳178",
+      "selected_variant": {
+        "sku_id": "1645200615",
+        "attributes": {
+          "Color Family": "Silver",
+          "Ring Size": "18"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.999,
+          "sku": "1645200615",
+          "attrs": {
+            "Color Family": "Silver",
+            "Ring Size": "18"
+          },
+          "sim": 0.999,
+          "runner_up": [
+            {
+              "sku": "1645200617",
+              "sim": 0.999,
+              "attrs": {
+                "Color Family": "Silver",
+                "Ring Size": "20"
+              }
+            },
+            {
+              "sku": "1645200616",
+              "sim": 0.999,
+              "attrs": {
+                "Color Family": "Silver",
+                "Ring Size": "17"
+              }
+            }
+          ],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/63fa7ce7fc7a82c4b6a3fda334e421c0.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 5,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-005/products/P05/asset.json"
+    },
+    "IMAGE-005-P06": {
+      "asset_dir": "shared-products/IMAGE-005-P06",
+      "shared": true,
+      "used_by": [
+        "IMAGE-005-P06",
+        "IMAGE-006-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "YAZOLE 512 Top Luxury Brand Watch For Man Fashion Sports Men Quartz Watches Trend Wristwatch Gift For Male jam tangan lelaki | Daraz.com.bd",
+      "report_price": "৳1,505",
+      "selected_variant": {
+        "sku_id": "1907965018",
+        "attributes": {
+          "Watch Strap Color": "Black Dial Brown Strap"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 1.0,
+          "sku": "1907965018",
+          "attrs": {
+            "Watch Strap Color": "Black Dial Brown Strap"
+          },
+          "sim": 1.0,
+          "runner_up": [
+            {
+              "sku": "1907965022",
+              "sim": 0.981,
+              "attrs": {
+                "Watch Strap Color": "Black Dial Black Strap"
+              }
+            },
+            {
+              "sku": "1907965020",
+              "sim": 0.957,
+              "attrs": {
+                "Watch Strap Color": "Black Dial Brown Strap Black Case"
+              }
+            }
+          ],
+          "distinct": 5,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/05127eec5bbdb59341feb91a29e797bd.jpg_720x720q80.jpg_.webp"
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 5,
+      "asset_manifest": "shared-products/IMAGE-005-P06/asset.json"
+    },
+    "IMAGE-006-P01": {
+      "asset_dir": "IMAGE-006/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-006-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/fashion-casual-denim-jackets-men-hip-hop-streetwear-winter-cotton-classic-jeans-coats-male-brand-clothes-mens-jacket-ropa-hombre-i331272838.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Fashion Casual Denim Jackets Men Hip-hop Streetwear Winter Cotton Classic Jeans Coats Male Brand Clothes Mens Jacket Ropa Hombre | Daraz.com.bd",
+      "report_price": "৳7,633",
+      "selected_variant": {
+        "sku_id": "1614420027",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 2
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/06.jpg",
+      "hero_white": "white/06.png",
+      "excluded_images": 4,
+      "asset_manifest": "IMAGE-006/products/P01/asset.json"
+    },
+    "IMAGE-007-P01": {
+      "asset_dir": "IMAGE-007/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-007-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1613619245.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Teal Blue &amp; White Checkered Printed Full Sleeve Casual Shirt | Daraz.com.bd",
+      "report_price": "৳746",
+      "selected_variant": {
+        "sku_id": "12731453976",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-007/products/P01/asset.json"
+    },
+    "IMAGE-008-P01": {
+      "asset_dir": "IMAGE-008/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-008-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i563012599.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Premium Black Half Zipper High Neck Jacquard Sweater | Daraz.com.bd",
+      "report_price": "৳2,000",
+      "selected_variant": {
+        "sku_id": "2599616454",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/02.jpg",
+      "hero_white": "white/02.png",
+      "excluded_images": 1,
+      "asset_manifest": "IMAGE-008/products/P01/asset.json"
+    },
+    "IMAGE-009-P01": {
+      "asset_dir": "IMAGE-009/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-009-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i563010798.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Premium White Half Zipper High Neck Jacquard Sweater | Daraz.com.bd",
+      "report_price": "৳2,000",
+      "selected_variant": {
+        "sku_id": "2599616791",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 1,
+      "asset_manifest": "IMAGE-009/products/P01/asset.json"
+    },
+    "IMAGE-009-P03": {
+      "asset_dir": "IMAGE-009/products/P03",
+      "shared": false,
+      "used_by": [
+        "IMAGE-009-P03"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1618002353.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Trendy Solid Black Gabardine Cargo Pant for Men - 4 Pocket Baggy Casual Pant | Daraz.com.bd",
+      "report_price": "৳990",
+      "selected_variant": {
+        "sku_id": "12754872726",
+        "attributes": {
+          "Color Family": "Black",
+          "Size": "34"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 1.0,
+          "sku": "12754872726",
+          "attrs": {
+            "Color Family": "Black",
+            "Size": "34"
+          },
+          "sim": 1.0,
+          "runner_up": [],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S93ba0e8b20c7424c9b51b89aa0334168r.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-009/products/P03/asset.json"
+    },
+    "IMAGE-010-P01": {
+      "asset_dir": "IMAGE-010/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-010-P01"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1618402980.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Urban Studio Winter Round Neck Sweater for Men - Camel | Daraz.com.bd",
+      "report_price": "৳3,824",
+      "selected_variant": {
+        "sku_id": "12757344364",
+        "attributes": {
+          "Color Family": "Camel",
+          "Size": "2XL"
+        },
+        "match": {}
+      },
+      "image_count": 4,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-010/products/P01/asset.json"
+    },
+    "IMAGE-010-P03": {
+      "asset_dir": "IMAGE-010/products/P03",
+      "shared": false,
+      "used_by": [
+        "IMAGE-010-P03"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1609694996.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Men&#39;s Summer Sweatpants 6 Colors Wide Leg Sports Pants Comfortable Drawstring Elastic Waist Casual Gym Joggers Daily Streetwear | Daraz.com.bd",
+      "report_price": "৳1,629",
+      "selected_variant": {
+        "sku_id": "12713618502",
+        "attributes": {
+          "Color": "light gray",
+          "Size": "L"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.516,
+          "sku": "12713618502",
+          "attrs": {
+            "Color": "light gray",
+            "Size": "L"
+          },
+          "sim": 0.516,
+          "runner_up": [
+            {
+              "sku": "12713618520",
+              "sim": 0.692,
+              "attrs": {
+                "Color": "dark blue",
+                "Size": "XL"
+              }
+            },
+            {
+              "sku": "12713618519",
+              "sim": 0.692,
+              "attrs": {
+                "Color": "dark blue",
+                "Size": "S"
+              }
+            }
+          ],
+          "distinct": 6,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S88a6a1d1b7394a388b5e53395f75a138H.png_720x720q80.png"
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/01.png",
+      "hero_white": "white/01.png",
+      "excluded_images": 4,
+      "asset_manifest": "IMAGE-010/products/P03/asset.json"
+    },
+    "IMAGE-010-P05": {
+      "asset_dir": "IMAGE-010/products/P05",
+      "shared": false,
+      "used_by": [
+        "IMAGE-010-P05"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i562339856.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Fashion Dad Hat Snapback Cap Washed Cotton Adjustable Solid Color Baseball Cap Women Men Unisex Couple Cap | Daraz.com.bd",
+      "report_price": "৳774",
+      "selected_variant": {
+        "sku_id": "2596163131",
+        "attributes": {
+          "Color": "khaki"
+        },
+        "match": {
+          "kw_score": 20,
+          "sim_of_best": 0.678,
+          "sku": "2596163131",
+          "attrs": {
+            "Color": "khaki"
+          },
+          "sim": 0.678,
+          "runner_up": [
+            {
+              "sku": "2596163129",
+              "sim": 0.707,
+              "attrs": {
+                "Color": "coffee"
+              }
+            },
+            {
+              "sku": "2596163132",
+              "sim": 0.706,
+              "attrs": {
+                "Color": "navy blue"
+              }
+            }
+          ],
+          "distinct": 5,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/S989d41bb0d4a48769ae0561281324cb8E.jpg_720x720q80.jpg_.webp"
+        }
+      },
+      "image_count": 4,
+      "hero_original": "original/02.jpg",
+      "hero_white": "white/02.png",
+      "excluded_images": 3,
+      "asset_manifest": "IMAGE-010/products/P05/asset.json"
+    },
+    "IMAGE-012-P01": {
+      "asset_dir": "IMAGE-012/products/P01",
+      "shared": false,
+      "used_by": [
+        "IMAGE-012-P01"
+      ],
+      "product_url": "https://oneummahbd.shop/products/mens-raglan-full-sleeve-t-shirt-unique-by-nature-whisper-white",
+      "retailer": "OneUmmah BD (oneummahbd.shop)",
+      "page_title": "MENS RAGLAN FULL SLEEVE T-SHIRT - UNIQUE BY NATURE",
+      "report_price": "৳950",
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "L",
+              "XL",
+              "XXL"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "Light Coffee & Whisper White"
+            ]
+          ]
+        ],
+        "variants": 3,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "image_count": 7,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-012/products/P01/asset.json"
+    },
+    "IMAGE-012-P02": {
+      "asset_dir": "IMAGE-012/products/P02",
+      "shared": false,
+      "used_by": [
+        "IMAGE-012-P02"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i1579590275.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Cotton Wide Leg Pants for Men Loose Fit Straight Casual Trousers Summer Beach White Lightweight Breathable | Daraz.com.bd",
+      "report_price": "৳1,513",
+      "selected_variant": {
+        "sku_id": "12665045784",
+        "attributes": {
+          "Color": "Picture color-8",
+          "Size": "XXL"
+        },
+        "match": {
+          "kw_score": 999,
+          "sim_of_best": 0.996,
+          "sku": "12665045784",
+          "attrs": {
+            "Color": "Picture color-8",
+            "Size": "XXL"
+          },
+          "sim": 0.996,
+          "runner_up": [
+            {
+              "sku": "12665045798",
+              "sim": 0.996,
+              "attrs": {
+                "Color": "Picture color-8",
+                "Size": "L"
+              }
+            },
+            {
+              "sku": "12665045787",
+              "sim": 0.996,
+              "attrs": {
+                "Color": "Picture color-8",
+                "Size": "XXXL"
+              }
+            }
+          ],
+          "distinct": 8,
+          "og_image": "https://img.drz.lazcdn.com/g/kf/Sd303f710517d408a8b27b1701e4dd7c7r.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 3,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 4,
+      "asset_manifest": "IMAGE-012/products/P02/asset.json"
+    },
+    "IMAGE-012-P03": {
+      "asset_dir": "IMAGE-012/products/P03",
+      "shared": false,
+      "used_by": [
+        "IMAGE-012-P03"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/sneakers-for-men-white-plain-lace-up-trendy-model-classic-shoes-shoes-for-men-i336015325-s1635397933.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Sneakers for men white plain lace up trendy model classic shoes. - Shoes For Men | Daraz.com.bd",
+      "report_price": "৳699",
+      "selected_variant": {
+        "sku_id": "1635397933",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 3
+        }
+      },
+      "image_count": 5,
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "excluded_images": 3,
+      "asset_manifest": "IMAGE-012/products/P03/asset.json"
+    },
+    "IMAGE-012-P04": {
+      "asset_dir": "IMAGE-012/products/P04",
+      "shared": false,
+      "used_by": [
+        "IMAGE-012-P04"
+      ],
+      "product_url": "https://www.daraz.com.bd/products/-i407099713.html",
+      "retailer": "Daraz Bangladesh",
+      "page_title": "Stainless Steel Silver Necklace Chain Men | Daraz.com.bd",
+      "report_price": "৳170",
+      "selected_variant": {
+        "sku_id": "2017710046",
+        "attributes": {
+          "Color Family": "Silver"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.999,
+          "sku": "2017710046",
+          "attrs": {
+            "Color Family": "Silver"
+          },
+          "sim": 0.999,
+          "runner_up": [],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/6a631bbc3c53299381cdd00a308317f9.jpg_720x720q80.jpg"
+        }
+      },
+      "image_count": 8,
+      "hero_original": "original/07.jpg",
+      "hero_white": "white/07.png",
+      "excluded_images": 0,
+      "asset_manifest": "IMAGE-012/products/P04/asset.json"
+    }
+  },
+  "products_index": [
+    {
+      "product_id": "IMAGE-001-P01",
+      "group": "IMAGE-001",
+      "asset_id": "IMAGE-001-P01",
+      "asset_dir": "shared-products/IMAGE-001-P01",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Zair BD (zairbd.com)",
+      "product_url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-001-P03",
+      "group": "IMAGE-001",
+      "asset_id": "IMAGE-001-P03",
+      "asset_dir": "shared-products/IMAGE-001-P03",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1587550370.html",
+      "image_count": 6,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-001-P04",
+      "group": "IMAGE-001",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-001-P05",
+      "group": "IMAGE-001",
+      "asset_id": "IMAGE-001-P05",
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-002-P01",
+      "group": "IMAGE-002",
+      "asset_id": "IMAGE-001-P01",
+      "asset_dir": "shared-products/IMAGE-001-P01",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Zair BD (zairbd.com)",
+      "product_url": "https://zairbd.com/collections/korean-sweatshirts/products/zairs-korean-sweatshirt-white?variant=47713015660633",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-002-P02",
+      "group": "IMAGE-002",
+      "asset_id": "IMAGE-002-P02",
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "image_count": 4,
+      "hero_white": "white/03.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-002-P03",
+      "group": "IMAGE-002",
+      "asset_id": "IMAGE-002-P03",
+      "asset_dir": "shared-products/IMAGE-002-P03",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-003-P01",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-003-P01",
+      "asset_dir": "IMAGE-003/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i100003447.html",
+      "image_count": 2,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-003-P02",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-003-P02",
+      "asset_dir": "shared-products/IMAGE-003-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i343963978.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-003-P03",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-001-P03",
+      "asset_dir": "shared-products/IMAGE-001-P03",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1587550370.html",
+      "image_count": 6,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-003-P04",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-003-P05",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-003-P05",
+      "asset_dir": "shared-products/IMAGE-003-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-003-P06",
+      "group": "IMAGE-003",
+      "asset_id": "IMAGE-003-P06",
+      "asset_dir": "IMAGE-003/products/P06",
+      "shared": false,
+      "status": "ALTERNATIVE",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/olevs-business-quartz-watch-for-men-luxury-diamond-dial-stainless-steel-watch-for-men-i530011472-s2546760898.html",
+      "image_count": 1,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-004-P01",
+      "group": "IMAGE-004",
+      "asset_id": "IMAGE-004-P01",
+      "asset_dir": "IMAGE-004/products/P01",
+      "shared": false,
+      "status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1614854545.html",
+      "image_count": 2,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-004-P02",
+      "group": "IMAGE-004",
+      "asset_id": "IMAGE-004-P02",
+      "asset_dir": "shared-products/IMAGE-004-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-004-P03",
+      "group": "IMAGE-004",
+      "asset_id": "IMAGE-004-P03",
+      "asset_dir": "shared-products/IMAGE-004-P03",
+      "shared": true,
+      "status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1600250011.html",
+      "image_count": 2,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-004-P04",
+      "group": "IMAGE-004",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-004-P05",
+      "group": "IMAGE-004",
+      "asset_id": "IMAGE-004-P05",
+      "asset_dir": "shared-products/IMAGE-004-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1573850566.html",
+      "image_count": 2,
+      "hero_white": "white/07.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-005-P01",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-005-P01",
+      "asset_dir": "IMAGE-005/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i564696977.html",
+      "image_count": 4,
+      "hero_white": "white/02.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-005-P02",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-004-P02",
+      "asset_dir": "shared-products/IMAGE-004-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-005-P03",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-002-P02",
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "image_count": 4,
+      "hero_white": "white/03.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-005-P04",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-005-P05",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-005-P05",
+      "asset_dir": "IMAGE-005/products/P05",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i337355620-s1645200617.html?spm=a2a0e.8553159.0.0.1c6f35eaLVNC4d&search=store&mp=3",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-005-P06",
+      "group": "IMAGE-005",
+      "asset_id": "IMAGE-005-P06",
+      "asset_dir": "shared-products/IMAGE-005-P06",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-006-P01",
+      "group": "IMAGE-006",
+      "asset_id": "IMAGE-006-P01",
+      "asset_dir": "IMAGE-006/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/fashion-casual-denim-jackets-men-hip-hop-streetwear-winter-cotton-classic-jeans-coats-male-brand-clothes-mens-jacket-ropa-hombre-i331272838.html",
+      "image_count": 3,
+      "hero_white": "white/06.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-006-P02",
+      "group": "IMAGE-006",
+      "asset_id": "IMAGE-003-P02",
+      "asset_dir": "shared-products/IMAGE-003-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i343963978.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-006-P03",
+      "group": "IMAGE-006",
+      "asset_id": "IMAGE-002-P02",
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "image_count": 4,
+      "hero_white": "white/03.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-006-P04",
+      "group": "IMAGE-006",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-006-P05",
+      "group": "IMAGE-006",
+      "asset_id": "IMAGE-005-P06",
+      "asset_dir": "shared-products/IMAGE-005-P06",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-007-P01",
+      "group": "IMAGE-007",
+      "asset_id": "IMAGE-007-P01",
+      "asset_dir": "IMAGE-007/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1613619245.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-007-P02",
+      "group": "IMAGE-007",
+      "asset_id": "IMAGE-004-P03",
+      "asset_dir": "shared-products/IMAGE-004-P03",
+      "shared": true,
+      "status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1600250011.html",
+      "image_count": 2,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-007-P03",
+      "group": "IMAGE-007",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-007-P04",
+      "group": "IMAGE-007",
+      "asset_id": "IMAGE-001-P05",
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-008-P01",
+      "group": "IMAGE-008",
+      "asset_id": "IMAGE-008-P01",
+      "asset_dir": "IMAGE-008/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i563012599.html",
+      "image_count": 3,
+      "hero_white": "white/02.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-008-P02",
+      "group": "IMAGE-008",
+      "asset_id": "IMAGE-002-P02",
+      "asset_dir": "shared-products/IMAGE-002-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "image_count": 4,
+      "hero_white": "white/03.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-008-P03",
+      "group": "IMAGE-008",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-008-P04",
+      "group": "IMAGE-008",
+      "asset_id": "IMAGE-001-P05",
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-008-P05",
+      "group": "IMAGE-008",
+      "asset_id": "IMAGE-003-P05",
+      "asset_dir": "shared-products/IMAGE-003-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-009-P01",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-009-P01",
+      "asset_dir": "IMAGE-009/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i563010798.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-009-P02",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-003-P02",
+      "asset_dir": "shared-products/IMAGE-003-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i343963978.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-009-P03",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-009-P03",
+      "asset_dir": "IMAGE-009/products/P03",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1618002353.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-009-P04",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-001-P04",
+      "asset_dir": "shared-products/IMAGE-001-P04",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-009-P05",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-001-P05",
+      "asset_dir": "shared-products/IMAGE-001-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/curren-i571053322.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-009-P06",
+      "group": "IMAGE-009",
+      "asset_id": "IMAGE-003-P05",
+      "asset_dir": "shared-products/IMAGE-003-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/new-black-best-quality-highly-durable-sunglass-for-men-0044-i320308008.html",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-010-P01",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-010-P01",
+      "asset_dir": "IMAGE-010/products/P01",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1618402980.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-010-P02",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-004-P02",
+      "asset_dir": "shared-products/IMAGE-004-P02",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "image_count": 4,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-010-P03",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-010-P03",
+      "asset_dir": "IMAGE-010/products/P03",
+      "shared": false,
+      "status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1609694996.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-010-P04",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-002-P03",
+      "asset_dir": "shared-products/IMAGE-002-P03",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/north-star-run-76-mens-canvas-f-time",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete"
+    },
+    {
+      "product_id": "IMAGE-010-P05",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-010-P05",
+      "asset_dir": "IMAGE-010/products/P05",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i562339856.html",
+      "image_count": 4,
+      "hero_white": "white/02.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-010-P06",
+      "group": "IMAGE-010",
+      "asset_id": "IMAGE-004-P05",
+      "asset_dir": "shared-products/IMAGE-004-P05",
+      "shared": true,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1573850566.html",
+      "image_count": 2,
+      "hero_white": "white/07.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-012-P01",
+      "group": "IMAGE-012",
+      "asset_id": "IMAGE-012-P01",
+      "asset_dir": "IMAGE-012/products/P01",
+      "shared": false,
+      "status": "ALTERNATIVE",
+      "retailer": "OneUmmah BD (oneummahbd.shop)",
+      "product_url": "https://oneummahbd.shop/products/mens-raglan-full-sleeve-t-shirt-unique-by-nature-whisper-white",
+      "image_count": 7,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-012-P02",
+      "group": "IMAGE-012",
+      "asset_id": "IMAGE-012-P02",
+      "asset_dir": "IMAGE-012/products/P02",
+      "shared": false,
+      "status": "PARTIAL",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1579590275.html",
+      "image_count": 3,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-012-P03",
+      "group": "IMAGE-012",
+      "asset_id": "IMAGE-012-P03",
+      "asset_dir": "IMAGE-012/products/P03",
+      "shared": false,
+      "status": "ALTERNATIVE",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/sneakers-for-men-white-plain-lace-up-trendy-model-classic-shoes-shoes-for-men-i336015325-s1635397933.html",
+      "image_count": 5,
+      "hero_white": "white/01.png",
+      "completion": "complete_with_limitations"
+    },
+    {
+      "product_id": "IMAGE-012-P04",
+      "group": "IMAGE-012",
+      "asset_id": "IMAGE-012-P04",
+      "asset_dir": "IMAGE-012/products/P04",
+      "shared": false,
+      "status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i407099713.html",
+      "image_count": 8,
+      "hero_white": "white/07.png",
+      "completion": "complete_with_limitations"
+    }
+  ],
+  "outfit_group_summaries": [
+    {
+      "reference_image_id": "IMAGE-001",
+      "reference_photo": "one.jpg",
+      "manifest": "IMAGE-001/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-01.png",
+      "model_qc_status": "PASSED",
+      "products": 4,
+      "non_purchasable_records": [
+        "IMAGE-001-P02"
+      ],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-002",
+      "reference_photo": "two.jpg",
+      "manifest": "IMAGE-002/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-02.png",
+      "model_qc_status": "PASSED",
+      "products": 3,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-003",
+      "reference_photo": "three.jpg",
+      "manifest": "IMAGE-003/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-03.png",
+      "model_qc_status": "PASSED",
+      "products": 6,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-004",
+      "reference_photo": "four.jpg",
+      "manifest": "IMAGE-004/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-04.png",
+      "model_qc_status": "PASSED",
+      "products": 5,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-005",
+      "reference_photo": "five.jpg",
+      "manifest": "IMAGE-005/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-05.png",
+      "model_qc_status": "PASSED",
+      "products": 6,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-006",
+      "reference_photo": "six.jpg",
+      "manifest": "IMAGE-006/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-06.png",
+      "model_qc_status": "PASSED",
+      "products": 5,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-007",
+      "reference_photo": "seven.jpg",
+      "manifest": "IMAGE-007/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-07.png",
+      "model_qc_status": "PASSED WITH NOTE",
+      "products": 4,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-008",
+      "reference_photo": "eight.jpg",
+      "manifest": "IMAGE-008/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-08.png",
+      "model_qc_status": "PASSED",
+      "products": 5,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-009",
+      "reference_photo": "nine.jpg",
+      "manifest": "IMAGE-009/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-09.png",
+      "model_qc_status": "PASSED",
+      "products": 6,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-010",
+      "reference_photo": "ten.jpg",
+      "manifest": "IMAGE-010/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-10.png",
+      "model_qc_status": "PASSED",
+      "products": 6,
+      "non_purchasable_records": [],
+      "status": "complete"
+    },
+    {
+      "reference_image_id": "IMAGE-012",
+      "reference_photo": "twelve.jpg",
+      "manifest": "IMAGE-012/outfit-manifest.json",
+      "model_image": "outfit-model/vanta-look-12.png",
+      "model_qc_status": "PASSED WITH NOTE",
+      "products": 4,
+      "non_purchasable_records": [],
+      "status": "complete"
+    }
+  ],
+  "model_images": [
+    {
+      "group": "IMAGE-001",
+      "file": "IMAGE-001/outfit-model/vanta-look-01.png",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-002",
+      "file": "IMAGE-002/outfit-model/vanta-look-02.png",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-003",
+      "file": "IMAGE-003/outfit-model/vanta-look-03.png",
+      "revision": "R2",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-004",
+      "file": "IMAGE-004/outfit-model/vanta-look-04.png",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-005",
+      "file": "IMAGE-005/outfit-model/vanta-look-05.png",
+      "revision": "R4",
+      "qc": "PASSED WITH NOTE",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-006",
+      "file": "IMAGE-006/outfit-model/vanta-look-06.png",
+      "revision": "R2",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-007",
+      "file": "IMAGE-007/outfit-model/vanta-look-07.png",
+      "revision": "R3",
+      "qc": "PASSED WITH NOTE",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-008",
+      "file": "IMAGE-008/outfit-model/vanta-look-08.png",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-009",
+      "file": "IMAGE-009/outfit-model/vanta-look-09.png",
+      "qc": "PASSED WITH NOTE",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-010",
+      "file": "IMAGE-010/outfit-model/vanta-look-10.png",
+      "qc": "PASSED",
+      "edit_mode": "base-locked edit of the original person"
+    },
+    {
+      "group": "IMAGE-012",
+      "file": "IMAGE-012/outfit-model/vanta-look-12.png",
+      "qc": "PASSED WITH NOTE",
+      "edit_mode": "base-locked edit of the original person"
+    }
+  ],
+  "discarded_generations": [
+    {
+      "group": "ALL",
+      "reason": "First complete model set (newly generated synthetic model, hy-image-3.5-official, 2K) — rejected by the client on 2026-12-27 because it did not preserve the original person/pose; archived outside the deliverable (D:/Temp/old_model_v1). Replaced by base-locked edits of the original person."
+    },
+    {
+      "group": "IMAGE-001",
+      "reason": "Earlier still: first attempt (gpt-image-2.6-sunburst-f) returned a Christmas-themed multi-panel collage — discarded."
+    },
+    {
+      "group": "IMAGE-012",
+      "reason": "Look-12 base-locked edit: attempt v2 rejected (chest print good but sneaker lettering garbled); attempt v2b rejected (chest print tiny/garbled, sole text reversed); attempt v2c selected (print clean, sneaker lettering approximate)."
+    }
+  ],
+  "model_generation_protocol": {
+    "objective": "Keep the original person, pose and framing from the reference photo; replace only the clothing and accessories with the verified retailer products.",
+    "base_image": "left-person crop of the original reference photo (right-hand product panel excluded), padded to 2:3 on white",
+    "tool": "ImageGen edit mode, hy-image-3.5-official, 2K, 2:3; references = locked base + up to 4 retailer product photos (library white catalogue heroes)",
+    "background": "no matting/cut-out; smooth gain normalisation of the generator near-white background to #FFFFFF; subtle natural contact shadow under shoes allowed",
+    "rejected_versions": "the earlier set of newly generated synthetic models (11 images) was rejected by the client and archived to D:/Temp/old_model_v1; look-12 attempts v2 and v2b rejected (garbled print / reversed sole lettering), v2c selected",
+    "not_worn_accessories": "sunglasses in IMAGE-003/008/009 and the cap in IMAGE-010 are not worn in the edited photos (the original person does not wear them and the face is covered by the phone / the hair is kept); IMAGE-005-P05 ring is hidden in the pocket"
+  }
+}

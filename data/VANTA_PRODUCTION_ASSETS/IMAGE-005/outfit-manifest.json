@@ -1,0 +1,1177 @@
+{
+  "vanta_asset_manifest_version": "1.0",
+  "generated": "2026-12-28",
+  "reference_image_id": "IMAGE-005",
+  "reference_photo": "five.jpg",
+  "reference_photo_note": "Original Pinterest-style reference used ONLY for styling/layering guidance; never used as a website asset.",
+  "source_report": "VANTA_PRODUCT_RESEARCH_VERIFIED_V3_HUMAN_UPDATED.html",
+  "model_image": {
+    "filename": "outfit-model/vanta-look-05.png",
+    "width": 1664,
+    "height": 2496,
+    "format": "PNG (RGB)",
+    "background": "#FFFFFF",
+    "aspect_ratio": "2:3",
+    "desktop_webp": "outfit-model/vanta-look-05-desktop.webp",
+    "mobile_webp": "outfit-model/vanta-look-05-mobile.webp",
+    "desktop_bytes": 153684,
+    "mobile_bytes": 44618,
+    "png_bytes": 2365886,
+    "generation_model": "hy-image-3.5-official (base-locked image edit, 2K, 2:3)",
+    "generation_reference_images": "image 1 = locked base (original person); images 2-5 = actual retailer product photos from this library (white catalogue hero images)",
+    "background_processing": "no matting / no cut-out: the generator near-white studio background was normalised to exact #FFFFFF with a smooth per-pixel gain field (<= 1.10, faded to 1.0 inside the subject), pixels within 3 levels of white were snapped to 255, and faint generator corner smudges / edge lines in the outer 6 px frame and 80 px corner boxes were cleared to 255; subject pixels untouched",
+    "qc_status": "PASSED WITH NOTE",
+    "qc_notes": "PASSED WITH NOTE (R4 corrected) — original person, raised-arm pose (hand in hair, head lowered) and framing retained; maroon cable-knit crew-neck sweater over plain white shirt (collar, cuffs, hem), light blue wide-leg jeans, white low-top sneakers. YAZOLE 512 watch (black dial, silver case, brown leather strap, dial outward) on the model's LEFT wrist — the hand tucked in the trouser pocket (viewer's right); the raised wrist is bare. The silver ring (IMAGE-005-P05) is not visible because that hand is in the pocket. The face is not visible in the reference (head lowered) and is reconstructed for the same pose.",
+    "revision": "R4",
+    "revision_supersedes": "vanta-look-05.png (pre-correction, watch on raised wrist) and vanta-look-05-r2.png (R2; same corrected styling, superseded by R4)",
+    "raw_generated_file": "D:/Temp/edit_v2/raw/look05_v2.png (working file, not part of deliverable)",
+    "edit_mode": "photo edit with the original person as locked base image — not a new model generation",
+    "base_image": "left-person crop of the original reference photo (full height, right-hand product panel excluded), padded to 2:3 on white",
+    "identity_preserved": true,
+    "pose_preserved": true,
+    "framing_preserved": true,
+    "qc_checks": {
+      "same original person": true,
+      "original hairstyle and facial appearance preserved": true,
+      "original pose identical": true,
+      "arms, hands, legs and body positions unchanged": true,
+      "only clothing / accessories replaced": true,
+      "replacement products match retailer sources": true,
+      "garment texture and product details sharp": true,
+      "edges clean and natural, no halo": true,
+      "background uniform #FFFFFF": true,
+      "no artificial shadow / smoothing / pasted-on look": true
+    },
+    "previous_version": "the earlier new-model generation was rejected by the client (did not preserve the original person) and archived outside the deliverable (D:/Temp/old_model_v1)"
+  },
+  "product_count": 6,
+  "non_purchasable_records": [],
+  "products": [
+    {
+      "product_id": "IMAGE-005-P01",
+      "product_name": "Burgundy ribbed-knit crew-neck sweater",
+      "category": "Sweater",
+      "reference_colour": "Burgundy / maroon",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i564696977.html",
+      "report_candidate": "Ralph Lauren Cable-Knit Cotton Round Neck Sweater – Maroon",
+      "report_candidate_colour": "Maroon / burgundy",
+      "report_price": "৳1,190",
+      "purchasable": true,
+      "asset_location": {
+        "type": "group",
+        "asset_id": "IMAGE-005-P01",
+        "asset_dir": "IMAGE-005/products/P01",
+        "asset_manifest": "IMAGE-005/products/P01/asset.json",
+        "shared_with": []
+      },
+      "selected_variant": {
+        "sku_id": "2606228669",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "hero_original": "original/02.jpg",
+      "hero_white": "white/02.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1219,
+            "original_height": 1304,
+            "original_bytes": 389487,
+            "source_url": "https://static-01.daraz.com.bd/p/6246eb99a7e325048c8552338123f9ad.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1219,
+            "gallery_height": 1304,
+            "gallery_bytes": 232628,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 748,
+            "thumb_height": 800,
+            "thumb_bytes": 67548,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1429,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1122,
+            "original_height": 1280,
+            "original_bytes": 179779,
+            "source_url": "https://static-01.daraz.com.bd/p/e57f56ec5496f31d67b999e997295fc5.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1122,
+            "gallery_height": 1280,
+            "gallery_bytes": 160958,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 701,
+            "thumb_height": 800,
+            "thumb_bytes": 66140,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1397,
+              1672
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1280,
+            "original_height": 1115,
+            "original_bytes": 155416,
+            "source_url": "https://static-01.daraz.com.bd/p/3b59e256a28240de4bb81801d7bc74cd.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1115,
+            "gallery_bytes": 130682,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 697,
+            "thumb_bytes": 53496,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1700,
+              1619
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1145,
+            "original_height": 1489,
+            "original_bytes": 472132,
+            "source_url": "https://static-01.daraz.com.bd/p/fa98c9a24a3418b602ca4296db5f4ccf.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1145,
+            "gallery_height": 1489,
+            "gallery_bytes": 304138,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 615,
+            "thumb_height": 800,
+            "thumb_bytes": 68942,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1307,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-005-P02",
+      "product_name": "White long-sleeve shirt (layer)",
+      "category": "Shirt",
+      "reference_colour": "White",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i104188056.html",
+      "report_candidate": "Plain White Long Sleeve Formal Shirt for Men",
+      "report_candidate_colour": "White",
+      "report_price": "৳550",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-004-P02",
+        "asset_dir": "shared-products/IMAGE-004-P02",
+        "asset_manifest": "shared-products/IMAGE-004-P02/asset.json",
+        "shared_with": [
+          "IMAGE-004-P02",
+          "IMAGE-010-P02"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "1018902911",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 70248,
+            "source_url": "https://static-01.daraz.com.bd/p/37f33c21a735c51df69bc48b3d31c3b1.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 36422,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17606,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1546,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1200,
+            "original_height": 1200,
+            "original_bytes": 115949,
+            "source_url": "https://static-01.daraz.com.bd/p/e9e4ff889a2868efd90d0bd437e86e64.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1200,
+            "gallery_height": 1200,
+            "gallery_bytes": 37822,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17970,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1546,
+              1700
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 600,
+            "original_height": 600,
+            "original_bytes": 28617,
+            "source_url": "https://static-01.daraz.com.bd/p/687b009080042df4e5221f27daf9e6a4.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 600,
+            "gallery_height": 600,
+            "gallery_bytes": 15406,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 600,
+            "thumb_height": 600,
+            "thumb_bytes": 12730,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              872,
+              960
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 600,
+            "original_height": 600,
+            "original_bytes": 28799,
+            "source_url": "https://static-01.daraz.com.bd/p/6723e252470d3515bf2e59352b29d700.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 600,
+            "gallery_height": 600,
+            "gallery_bytes": 15134,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 600,
+            "thumb_height": 600,
+            "thumb_bytes": 12588,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              902,
+              960
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-005-P03",
+      "product_name": "Light blue washed wide-leg jeans",
+      "category": "Jeans",
+      "reference_colour": "Light blue (light wash)",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i1585391694.html",
+      "report_candidate": "Light Blue Unisex Wide Leg Baggy Jeans | Premium Denim | Loose Fit",
+      "report_candidate_colour": "Light blue wash",
+      "report_price": "৳979",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-002-P02",
+        "asset_dir": "shared-products/IMAGE-002-P02",
+        "asset_manifest": "shared-products/IMAGE-002-P02/asset.json",
+        "shared_with": [
+          "IMAGE-002-P02",
+          "IMAGE-006-P03",
+          "IMAGE-008-P02"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "12688040834",
+        "attributes": {},
+        "match": {
+          "note": "no sku list or no og:image; kept default",
+          "distinct": 1
+        }
+      },
+      "hero_original": "original/03.jpg",
+      "hero_white": "white/03.png",
+      "gallery": {
+        "image_count": 4,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 242679,
+            "source_url": "https://static-01.daraz.com.bd/p/8700bb2bd07d5f339c3bd7c28fdda34a.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 60918,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 17572,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              702,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 243547,
+            "source_url": "https://static-01.daraz.com.bd/p/297753aa430a491f0befc3fc11973a56.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 59212,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 17046,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              737,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 232144,
+            "source_url": "https://static-01.daraz.com.bd/p/55d9d0859b86182d74850f45c30a2332.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 45400,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 13986,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              700,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 3276,
+            "original_height": 4096,
+            "original_bytes": 373172,
+            "source_url": "https://static-01.daraz.com.bd/p/ae09a970a7f7ea61a056fe8927444c80.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1280,
+            "gallery_height": 1600,
+            "gallery_bytes": 193526,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 640,
+            "thumb_height": 800,
+            "thumb_bytes": 41418,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1360,
+              1700
+            ],
+            "white_upscaled": false,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 5,
+          "source_url": "https://static-01.daraz.com.bd/p/689a5633b2e6453b805049b1d35ec7a1.jpg",
+          "width": 3726,
+          "height": 1790,
+          "reason": "size chart (not a product photograph)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-005-P04",
+      "product_name": "White casual low-top sneakers",
+      "category": "Sneakers",
+      "reference_colour": "White",
+      "record_status": "VERIFIED",
+      "retailer": "Bata Bangladesh (batabd.com)",
+      "product_url": "https://www.batabd.com/products/bata-men-surge-mens-casual",
+      "report_candidate": "Bata (Men) SURGE Mens Casual",
+      "report_candidate_colour": "White with black heel tab",
+      "report_price": "৳2,999",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-001-P04",
+        "asset_dir": "shared-products/IMAGE-001-P04",
+        "asset_manifest": "shared-products/IMAGE-001-P04/asset.json",
+        "shared_with": [
+          "IMAGE-001-P04",
+          "IMAGE-003-P04",
+          "IMAGE-004-P04",
+          "IMAGE-006-P04",
+          "IMAGE-007-P03",
+          "IMAGE-008-P03",
+          "IMAGE-009-P04"
+        ]
+      },
+      "selected_variant": {
+        "options": [
+          [
+            "Size",
+            [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          [
+            "Color",
+            [
+              "White"
+            ]
+          ],
+          [
+            "Promocode",
+            [
+              "#MPC#731"
+            ]
+          ]
+        ],
+        "variants": 6,
+        "note": "single-colour Shopify product; all gallery images belong to the listed colour"
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 5,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 32806,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_1.jpg?v=1771590796",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 15822,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 9308,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              702
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 56573,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_2.jpg?v=1771590795",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 28424,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 16042,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1488,
+              1227
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 29057,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_3.jpg?v=1771590795",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 13024,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 7800,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1498,
+              674
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 46732,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_4.jpg?v=1771590795",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 22632,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 13366,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              598,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/05.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 54768,
+            "source_url": "https://cdn.shopify.com/s/files/1/2287/9679/files/8601149_5.jpg?v=1771590795",
+            "gallery_webp": "optimized/gallery/05.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 30638,
+            "thumb_webp": "optimized/thumbs/05.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 19830,
+            "white_png": "white/05.png",
+            "white_webp": "white/05.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              619,
+              1498
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/05.png",
+            "cutout_webp": "cutout/05.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete",
+      "limitations": []
+    },
+    {
+      "product_id": "IMAGE-005-P05",
+      "product_name": "Plain silver band ring",
+      "category": "Ring",
+      "reference_colour": "Silver",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/-i337355620-s1645200617.html?spm=a2a0e.8553159.0.0.1c6f35eaLVNC4d&search=store&mp=3",
+      "report_candidate": "Fashion Jewelry Finger Rings For Men (silver band ring)",
+      "report_candidate_colour": "Silver-tone band with brushed centre groove",
+      "report_price": "৳178",
+      "purchasable": true,
+      "asset_location": {
+        "type": "group",
+        "asset_id": "IMAGE-005-P05",
+        "asset_dir": "IMAGE-005/products/P05",
+        "asset_manifest": "IMAGE-005/products/P05/asset.json",
+        "shared_with": []
+      },
+      "selected_variant": {
+        "sku_id": "1645200615",
+        "attributes": {
+          "Color Family": "Silver",
+          "Ring Size": "18"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 0.999,
+          "sku": "1645200615",
+          "attrs": {
+            "Color Family": "Silver",
+            "Ring Size": "18"
+          },
+          "sim": 0.999,
+          "runner_up": [
+            {
+              "sku": "1645200617",
+              "sim": 0.999,
+              "attrs": {
+                "Color Family": "Silver",
+                "Ring Size": "20"
+              }
+            },
+            {
+              "sku": "1645200616",
+              "sim": 0.999,
+              "attrs": {
+                "Color Family": "Silver",
+                "Ring Size": "17"
+              }
+            }
+          ],
+          "distinct": 1,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/63fa7ce7fc7a82c4b6a3fda334e421c0.jpg_720x720q80.jpg"
+        }
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 5,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 1024,
+            "original_height": 1024,
+            "original_bytes": 105134,
+            "source_url": "https://static-01.daraz.com.bd/p/63fa7ce7fc7a82c4b6a3fda334e421c0.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 1024,
+            "gallery_height": 1024,
+            "gallery_bytes": 25758,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 15748,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1000,
+              1562
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/02.jpg",
+            "format": "JPEG",
+            "original_width": 1024,
+            "original_height": 1024,
+            "original_bytes": 174945,
+            "source_url": "https://static-01.daraz.com.bd/p/9b88305ece77e40f07ba964d86beab52.jpg",
+            "gallery_webp": "optimized/gallery/02.webp",
+            "gallery_width": 1024,
+            "gallery_height": 1024,
+            "gallery_bytes": 31902,
+            "thumb_webp": "optimized/thumbs/02.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17994,
+            "white_png": "white/02.png",
+            "white_webp": "white/02.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              507,
+              507
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/02.png",
+            "cutout_webp": "cutout/02.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/03.jpg",
+            "format": "JPEG",
+            "original_width": 1024,
+            "original_height": 1024,
+            "original_bytes": 154054,
+            "source_url": "https://static-01.daraz.com.bd/p/e0926c1f30c473fb5428b5d25fd99641.jpg",
+            "gallery_webp": "optimized/gallery/03.webp",
+            "gallery_width": 1024,
+            "gallery_height": 1024,
+            "gallery_bytes": 32240,
+            "thumb_webp": "optimized/thumbs/03.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 17870,
+            "white_png": "white/03.png",
+            "white_webp": "white/03.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1277,
+              1390
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/03.png",
+            "cutout_webp": "cutout/03.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 1024,
+            "original_height": 1024,
+            "original_bytes": 174343,
+            "source_url": "https://static-01.daraz.com.bd/p/f252cf2c0f163dd6da24c1be0ae77bb6.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 1024,
+            "gallery_height": 1024,
+            "gallery_bytes": 35812,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 21148,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1341,
+              1254
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/05.jpg",
+            "format": "JPEG",
+            "original_width": 1024,
+            "original_height": 1024,
+            "original_bytes": 235439,
+            "source_url": "https://static-01.daraz.com.bd/p/249f30f48b11de52d10bf58e38d48224.jpg",
+            "gallery_webp": "optimized/gallery/05.webp",
+            "gallery_width": 1024,
+            "gallery_height": 1024,
+            "gallery_bytes": 42486,
+            "thumb_webp": "optimized/thumbs/05.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 25510,
+            "white_png": "white/05.png",
+            "white_webp": "white/05.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1571,
+              1266
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/05.png",
+            "cutout_webp": "cutout/05.webp",
+            "cutout_kind": "garment/product cutout"
+          }
+        ]
+      },
+      "excluded_images": [],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts"
+      ]
+    },
+    {
+      "product_id": "IMAGE-005-P06",
+      "product_name": "Minimal white-dial watch with black leather strap",
+      "category": "Watch",
+      "reference_colour": "White / silver dial, black strap",
+      "record_status": "VERIFIED",
+      "retailer": "Daraz Bangladesh",
+      "product_url": "https://www.daraz.com.bd/products/yazole-512-top-luxury-brand-watch-for-man-fashion-sports-men-quartz-watches-trend-wristwatch-gift-for-male-jam-tangan-lelaki-i380457922.html",
+      "report_candidate": "YAZOLE 512 Top Luxury Brand Watch For Man Fashion Sports Men Quartz Watches",
+      "report_candidate_colour": "Black dial, silver-tone case, brown leather strap",
+      "report_price": "৳1,505",
+      "purchasable": true,
+      "asset_location": {
+        "type": "shared",
+        "asset_id": "IMAGE-005-P06",
+        "asset_dir": "shared-products/IMAGE-005-P06",
+        "asset_manifest": "shared-products/IMAGE-005-P06/asset.json",
+        "shared_with": [
+          "IMAGE-006-P05"
+        ]
+      },
+      "selected_variant": {
+        "sku_id": "1907965018",
+        "attributes": {
+          "Watch Strap Color": "Black Dial Brown Strap"
+        },
+        "match": {
+          "kw_score": 1,
+          "sim_of_best": 1.0,
+          "sku": "1907965018",
+          "attrs": {
+            "Watch Strap Color": "Black Dial Brown Strap"
+          },
+          "sim": 1.0,
+          "runner_up": [
+            {
+              "sku": "1907965022",
+              "sim": 0.981,
+              "attrs": {
+                "Watch Strap Color": "Black Dial Black Strap"
+              }
+            },
+            {
+              "sku": "1907965020",
+              "sim": 0.957,
+              "attrs": {
+                "Watch Strap Color": "Black Dial Brown Strap Black Case"
+              }
+            }
+          ],
+          "distinct": 5,
+          "og_image": "https://img.drz.lazcdn.com/static/bd/p/05127eec5bbdb59341feb91a29e797bd.jpg_720x720q80.jpg_.webp"
+        }
+      },
+      "hero_original": "original/01.jpg",
+      "hero_white": "white/01.png",
+      "gallery": {
+        "image_count": 3,
+        "images": [
+          {
+            "original": "original/01.jpg",
+            "format": "JPEG",
+            "original_width": 800,
+            "original_height": 800,
+            "original_bytes": 80232,
+            "source_url": "https://static-01.daraz.com.bd/p/05127eec5bbdb59341feb91a29e797bd.jpg",
+            "gallery_webp": "optimized/gallery/01.webp",
+            "gallery_width": 800,
+            "gallery_height": 800,
+            "gallery_bytes": 61150,
+            "thumb_webp": "optimized/thumbs/01.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 53320,
+            "white_png": "white/01.png",
+            "white_webp": "white/01.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              830,
+              1280
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/01.png",
+            "cutout_webp": "cutout/01.webp",
+            "cutout_kind": "garment/product cutout"
+          },
+          {
+            "original": "original/04.jpg",
+            "format": "JPEG",
+            "original_width": 893,
+            "original_height": 893,
+            "original_bytes": 192638,
+            "source_url": "https://static-01.daraz.com.bd/p/20907090c313d815af520de1d3efa86e.jpg",
+            "gallery_webp": "optimized/gallery/04.webp",
+            "gallery_width": 893,
+            "gallery_height": 893,
+            "gallery_bytes": 101172,
+            "thumb_webp": "optimized/thumbs/04.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 67202,
+            "white_png": "white/04.png",
+            "white_webp": "white/04.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1080,
+              1418
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/04.png",
+            "cutout_webp": "cutout/04.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          },
+          {
+            "original": "original/08.jpg",
+            "format": "JPEG",
+            "original_width": 1000,
+            "original_height": 1000,
+            "original_bytes": 216015,
+            "source_url": "https://static-01.daraz.com.bd/p/c443578db84d51deb6ffa0884a92c01f.jpg",
+            "gallery_webp": "optimized/gallery/08.webp",
+            "gallery_width": 1000,
+            "gallery_height": 1000,
+            "gallery_bytes": 111712,
+            "thumb_webp": "optimized/thumbs/08.webp",
+            "thumb_width": 800,
+            "thumb_height": 800,
+            "thumb_bytes": 60984,
+            "white_png": "white/08.png",
+            "white_webp": "white/08.webp",
+            "white_canvas": [
+              2000,
+              2000
+            ],
+            "white_subject_px": [
+              1080,
+              1600
+            ],
+            "white_upscaled": true,
+            "cutout_png": "cutout/08.png",
+            "cutout_webp": "cutout/08.webp",
+            "cutout_kind": "subject cutout (photo shows model/scene)"
+          }
+        ]
+      },
+      "excluded_images": [
+        {
+          "index": 2,
+          "source_url": "https://static-01.daraz.com.bd/p/aad7597125ab0302977b9e1a09bec005.jpg",
+          "width": 800,
+          "height": 800,
+          "reason": "other colour variant (black strap)"
+        },
+        {
+          "index": 3,
+          "source_url": "https://static-01.daraz.com.bd/p/cbf9727ffc9f524b6212ac09dc1b47f1.jpg",
+          "width": 1000,
+          "height": 1000,
+          "reason": "other colour variant (black strap/black case)"
+        },
+        {
+          "index": 5,
+          "source_url": "https://static-01.daraz.com.bd/p/38eb93b1f5aac718f9af955fd9ee07f9.jpg",
+          "width": 857,
+          "height": 857,
+          "reason": "other colour variant (white dial)"
+        },
+        {
+          "index": 6,
+          "source_url": "https://static-01.daraz.com.bd/p/5a48c9e8ebe30f1fbaf65a7b6747d9a9.jpg",
+          "width": 897,
+          "height": 897,
+          "reason": "other colour variant (white dial)"
+        },
+        {
+          "index": 7,
+          "source_url": "https://static-01.daraz.com.bd/p/a964d85bc05dedc2245a34132a5de773.jpg",
+          "width": 1000,
+          "height": 1000,
+          "reason": "other colour variant (black strap)"
+        }
+      ],
+      "asset_completion_status": "complete_with_limitations",
+      "limitations": [
+        "retailer photos include model-worn shots; their white-background versions are subject cutouts (model wearing the product), not garment-only cutouts",
+        "Human-supplied alternative: YAZOLE 512 black dial, silver-tone case, brown leather strap (reference wears a white-dial/black-strap watch). Gallery filtered to the Brown Strap colour variant."
+      ]
+    }
+  ],
+  "outfit_asset_status": "complete"
+}

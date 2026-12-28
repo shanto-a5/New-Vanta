@@ -1,0 +1,156 @@
+{
+  "asset_id": "IMAGE-006-P01",
+  "asset_dir": "IMAGE-006/products/P01",
+  "shared": false,
+  "used_by": [
+    "IMAGE-006-P01"
+  ],
+  "url": "https://www.daraz.com.bd/products/fashion-casual-denim-jackets-men-hip-hop-streetwear-winter-cotton-classic-jeans-coats-male-brand-clothes-mens-jacket-ropa-hombre-i331272838.html",
+  "retailer": "Daraz Bangladesh",
+  "page_title": "Fashion Casual Denim Jackets Men Hip-hop Streetwear Winter Cotton Classic Jeans Coats Male Brand Clothes Mens Jacket Ropa Hombre | Daraz.com.bd",
+  "page_price": "৳ 7,633",
+  "report_candidate": "Fashion Casual Denim Jackets Men Hip-hop Streetwear Winter Cotton Classic Jeans Coats Male Brand Clothes Mens Jacket",
+  "report_colour": "Brown (listing also shows black and khaki options)",
+  "report_price": "৳7,633",
+  "source_type": "daraz",
+  "selected_variant": {
+    "sku_id": "1614420027",
+    "attributes": {},
+    "match": {
+      "note": "no sku list or no og:image; kept default",
+      "distinct": 2
+    }
+  },
+  "image_count": 3,
+  "hero_original": "original/06.jpg",
+  "hero_white": "white/06.png",
+  "files": [
+    {
+      "index": 3,
+      "original": "original/03.jpg",
+      "format": "JPEG",
+      "original_width": 800,
+      "original_height": 800,
+      "original_bytes": 49684,
+      "source_url": "https://static-01.daraz.com.bd/p/096d4a53f481c963feb3841928fb0660.jpg",
+      "gallery_webp": "optimized/gallery/03.webp",
+      "gallery_width": 800,
+      "gallery_height": 800,
+      "gallery_bytes": 25854,
+      "thumb_webp": "optimized/thumbs/03.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 22088,
+      "white_png": "white/03.png",
+      "white_webp": "white/03.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        792,
+        1280
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/03.png",
+      "cutout_webp": "cutout/03.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 6,
+      "original": "original/06.jpg",
+      "format": "JPEG",
+      "original_width": 800,
+      "original_height": 800,
+      "original_bytes": 181190,
+      "source_url": "https://static-01.daraz.com.bd/p/e0a3cf6919fae79be4b050ad2a8fea4d.jpg",
+      "gallery_webp": "optimized/gallery/06.webp",
+      "gallery_width": 800,
+      "gallery_height": 800,
+      "gallery_bytes": 143920,
+      "thumb_webp": "optimized/thumbs/06.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 124116,
+      "white_png": "white/06.png",
+      "white_webp": "white/06.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1014,
+        1280
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/06.png",
+      "cutout_webp": "cutout/06.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    },
+    {
+      "index": 7,
+      "original": "original/07.jpg",
+      "format": "JPEG",
+      "original_width": 800,
+      "original_height": 800,
+      "original_bytes": 211558,
+      "source_url": "https://static-01.daraz.com.bd/p/e4f27381b711cbb295951de8ed9d05f8.jpg",
+      "gallery_webp": "optimized/gallery/07.webp",
+      "gallery_width": 800,
+      "gallery_height": 800,
+      "gallery_bytes": 185216,
+      "thumb_webp": "optimized/thumbs/07.webp",
+      "thumb_width": 800,
+      "thumb_height": 800,
+      "thumb_bytes": 164150,
+      "white_png": "white/07.png",
+      "white_webp": "white/07.webp",
+      "white_canvas": [
+        2000,
+        2000
+      ],
+      "white_subject_px": [
+        1139,
+        1280
+      ],
+      "white_scale": 1.6,
+      "white_upscaled": true,
+      "cutout_png": "cutout/07.png",
+      "cutout_webp": "cutout/07.webp",
+      "cutout_kind": "subject cutout (photo shows model/scene)"
+    }
+  ],
+  "excluded_images": [
+    {
+      "index": 1,
+      "source_url": "https://static-01.daraz.com.bd/p/fc31a1b8b7cd597aee308dcdd1907bec.jpg",
+      "width": 800,
+      "height": 800,
+      "reason": "multi-colour collage"
+    },
+    {
+      "index": 2,
+      "source_url": "https://static-01.daraz.com.bd/p/c452249f72659ccdbb83d0e8066514b4.jpg",
+      "width": 800,
+      "height": 800,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 5,
+      "source_url": "https://static-01.daraz.com.bd/p/665bb6afee5805fb7e9f799665a69b4d.jpg",
+      "width": 800,
+      "height": 800,
+      "reason": "other colour variant (black)"
+    },
+    {
+      "index": 4,
+      "source_url": "https://static-01.daraz.com.bd/p/311799d9f2e7fca1d3ab3e4c551981e5.jpg",
+      "width": 800,
+      "height": 800,
+      "reason": "promotional detail collage with text overlay (not a clean product photograph)",
+      "excluded_after_download": true
+    }
+  ]
+}
