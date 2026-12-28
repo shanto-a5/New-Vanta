@@ -1,6 +1,8 @@
 # VANTA — PRODUCTION ASSET LIBRARY INTEGRATION BRIEF
 
-**Audience:** the coding agent working in `C:\Users\Kader\Desktop\vanta-new` (Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · GSAP).
+**Revision:** 2026-12-27 — **outfit-model images replaced** with base-locked edits of the original reference person (see §1 and §2). Re-sync `public/vanta/` after pulling this update.
+
+**Audience:** the coding agent working in `C:\Users\Kader\Desktop\New-Vanta` (formerly `vanta-new`; Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · GSAP).
 **Subject:** integrate the finished VANTA production asset library that is already in the repo at `data/VANTA_PRODUCTION_ASSETS/`.
 **Read first:** `AGENTS.md` in the repo root and the installed Next.js docs under `node_modules/next/dist/docs/` (this Next.js version has breaking changes).
 
@@ -34,9 +36,9 @@ data/VANTA_PRODUCTION_ASSETS/
 ├── IMAGE-001/
 │   ├── products/P01 … P05/             ← either a full asset (see below) or asset-ref.json / asset-status.json
 │   ├── outfit-model/
-│   │   ├── vanta-look-01.png           ← 1664×2496 RGB, pure #FFFFFF background (master, ~1.5–2.2 MB)
-│   │   ├── vanta-look-01-desktop.webp  ← ≤1400 px wide, 52–131 KB  → use this in the UI
-│   │   └── vanta-look-01-mobile.webp   ← ≤800 px wide, 21–39 KB    → use this on mobile
+│   │   ├── vanta-look-01.png           ← 1664×2496 RGB, pure #FFFFFF background (master, ~1.0–2.1 MB)
+│   │   ├── vanta-look-01-desktop.webp  ← 1400×2100, 33–125 KB  → use this in the UI
+│   │   └── vanta-look-01-mobile.webp   ← 800×1200, 15–41 KB    → use this on mobile
 │   └── outfit-manifest.json
 ├── IMAGE-002/ … IMAGE-010/ , IMAGE-012/   (same structure)
 ```
@@ -81,7 +83,7 @@ There are **11 looks**, **29 unique products**, **54 product records** (a record
 
 | UI need | File to use | Notes |
 |---|---|---|
-| Runway model | `outfit-model/vanta-look-NN-desktop.webp` / `-mobile.webp` | 2:3 portrait, **pure white background, no alpha**. Design the stage white / near-white so the image blends; do not place it on a dark or busy background (a white rectangle would show). `mix-blend-mode: multiply` works on light backgrounds if needed. |
+| Runway model | `outfit-model/vanta-look-NN-desktop.webp` / `-mobile.webp` | 2:3 portrait, **pure white background, no alpha**, full body head-to-shoes. **These are photo edits of the original reference person** (same person, pose, phone-in-hand mirror-selfie framing; only the clothing/accessories were replaced by the verified products) — not newly generated models. Design the stage white / near-white so the image blends; do not place it on a dark or busy background (a white rectangle would show). `mix-blend-mode: multiply` works on light backgrounds if needed. |
 | Look "flat-lay" / look card | Compose from the look's product `white/NN.webp` images in React (grid of the look's products) **or** use the hero white image of the look's main garment | The library has **no look-level flat-lay**; do not use the Pinterest photo. |
 | "IN THIS LOOK" product thumbnails | `optimized/thumbs/NN.webp` or `white/<hero>.webp` | `object-contain` on white. |
 | Product detail gallery | `optimized/gallery/NN.webp` (all files) | Large, zoom-friendly. |
@@ -117,7 +119,11 @@ There are **11 looks**, **29 unique products**, **54 product records** (a record
   "model_image": {
     "filename": "outfit-model/vanta-look-01.png", "width": 1664, "height": 2496,
     "background": "#FFFFFF", "desktop_webp": "outfit-model/vanta-look-01-desktop.webp",
-    "mobile_webp": "outfit-model/vanta-look-01-mobile.webp", "qc_status": "PASSED", "qc_notes": "…"
+    "mobile_webp": "outfit-model/vanta-look-01-mobile.webp",
+    "edit_mode": "photo edit with the original person as locked base image — not a new model generation",
+    "generation_model": "hy-image-3.5-official (base-locked image edit, 2K, 2:3)",
+    "identity_preserved": true, "pose_preserved": true, "framing_preserved": true,
+    "qc_status": "PASSED", "qc_notes": "…", "qc_checks": { "same original person": true, … }
   },
   "product_count": 4,
   "non_purchasable_records": ["IMAGE-001-P02"],
@@ -182,14 +188,14 @@ There are **11 looks**, **29 unique products**, **54 product records** (a record
 Write `scripts/sync-vanta-assets.mjs` that reads `MASTER_ASSET_MANIFEST.json` and copies, preserving relative paths, into `public/vanta/`:
 - `*/optimized/gallery/*.webp`, `*/optimized/thumbs/*.webp`, `*/white/*.webp`, `*/cutout/*.webp`, `*/outfit-model/*.webp` (desktop + mobile only),
 - **not** `original/`, **not** `*.png`, **not** manifests.
-The served payload is ≈ **22.5 MB** (gallery 11.3 MB + thumbs 4.3 MB + white WebP 5.6 MB + model WebP 1.3 MB). UI paths become `/vanta/<asset_dir>/white/01.webp` etc.
-Keep `data/VANTA_PRODUCTION_ASSETS/` as the master library. It is ~311 MB / 930 files — add it to `.gitignore` (or Git LFS) so the repo does not carry it; the sync script is the bridge.
+The served payload is ≈ **22.2 MB** (gallery 11.3 MB + thumbs 4.3 MB + white WebP 5.6 MB + model WebP ≈ 1.0 MB). UI paths become `/vanta/<asset_dir>/white/01.webp` etc.
+Keep `data/VANTA_PRODUCTION_ASSETS/` as the master library. It is ~308 MB / 930 files — add it to `.gitignore` (or Git LFS) so the repo does not carry it; the sync script is the bridge.
 
 **Option B — route handler.** `app/vanta-assets/[...path]/route.ts` streaming files from `data/VANTA_PRODUCTION_ASSETS` with correct `Content-Type` and `Cache-Control: public, max-age=31536000, immutable`, then use that URL as `src`. Only if you specifically do not want a copy in `public/`.
 
 **next/image notes**
 - Local paths only; add `sizes` that match the real layout; `priority` only on the first active model.
-- **Never send the model PNG to the browser** (1.5–2.2 MB) — use the `-desktop.webp` / `-mobile.webp` variants (e.g. `<picture>` with a `max-width: 768px` source, or `next/image` + `sizes`).
+- **Never send the model PNG to the browser** (1.0–2.1 MB) — use the `-desktop.webp` / `-mobile.webp` variants (e.g. `<picture>` with a `max-width: 768px` source, or `next/image` + `sizes`).
 - Model images are 1664×2496 (2:3). The current `Model.tsx` uses `object-cover object-top` in a 430 px container — with a 2:3 image this can crop the shoes or sides; use `object-contain object-bottom` (or a 2:3 container) so the **full body including footwear is always visible**.
 - `white/` images are 2000×2000 with the product centred inside a ~1700 px box → use `object-contain` on a white surface; never `object-cover`.
 - `cutout/` images have alpha → `object-contain`, and only place them on backgrounds you have visually checked.
@@ -223,7 +229,8 @@ Keep `data/VANTA_PRODUCTION_ASSETS/` as the master library. It is ~311 MB / 930 
   - `ALTERNATIVE` (3 products): `IMAGE-003-P06` OLEVS watch, `IMAGE-012-P01` OneUmmah raglan tee, `IMAGE-012-P03` white/black sneakers — human-supplied alternatives that differ in colour/detail from the Pinterest reference. Show a small "Alternative" tag; never present them as an exact match.
   - `PARTIAL` (4 products): `IMAGE-004-P01` maroon polo sweatshirt, `IMAGE-004-P03` pleated trousers (also used as `IMAGE-007-P02`), `IMAGE-010-P03` sweatpants, `IMAGE-012-P02` wide-leg pants — close but not exact. Show a subtle "Similar" tag.
   - Everything else: `VERIFIED`.
-- **Known intentional colour differences — do not "fix":** look-07 wears the **white** trousers variant (Pinterest shows black); look-10 wears **light-grey** sweatpants (Pinterest shows black); look-05/06 watches have a brown leather strap; look-03 watch is black/gold; look-11 (IMAGE-012) tee is cream with brown sleeves, not teal.
+- **Known intentional colour differences — do not "fix":** look-02 wears the **off-white** Zair pullover (Pinterest shows grey); look-04 and look-07 wear the **white** trousers variant (Pinterest shows beige / black); look-10 wears **light-grey** sweatpants (Pinterest shows black); look-05/06 watches have a brown leather strap; look-03 watch is black/gold; look-11 (IMAGE-012) tee is cream with light-coffee brown sleeves, not teal/green, and the sneakers are white with black stripes. In every case the edited model photo follows the verified product.
+- **Model photos are base-locked edits of the original reference person** (mirror-selfie pose, phone in hand, original background removed to pure #FFFFFF). Some catalogued accessories are **not worn** in the edited photos: sunglasses in looks 03, 08, 09 (the original person does not wear them and the face is covered by the phone), the khaki cap in look 10 (original hair kept), the ring in look 05 (hand in pocket; its watch was placed on the raised arm's wrist). The thin silver pendant chain in look 09 and the chain in look 06 are part of the original photo, not look products. Do not caption these accessories as worn on the model; per-look details are in `outfit-manifest.json → model_image.qc_notes`.
 - **Sizes:** only four products have known size lists (from the retailer pages): Zair sweatshirt `M, L, XL`; OneUmmah raglan `L, XL, XXL`; Bata SURGE `5, 6, 7, 8, 9, 10`; North Star Run 76 `6, 7, 8, 9, 10`. For every other product `sizes` = `null` (Daraz listings are single-size SKUs) → no size chips, or a single "One size / select at retailer" state.
 - **Excluded images** (`asset.json → excluded_images`) are other colour variants, size charts or collages — never render them, never download them again.
 - `IMAGE-001-P02` is **not a product** (part of the P01 sweatshirt design) — never show it as a separate item.
@@ -233,7 +240,7 @@ Keep `data/VANTA_PRODUCTION_ASSETS/` as the master library. It is ~311 MB / 930 
 
 ## 7. Order of work & acceptance checks
 
-1. Read `AGENTS.md` + relevant installed Next.js docs. Confirm you are in `C:\Users\Kader\Desktop\vanta-new`.
+1. Read `AGENTS.md` + relevant installed Next.js docs. Confirm you are in `C:\Users\Kader\Desktop\New-Vanta`.
 2. Add `scripts/build-vanta-catalog.mjs` + generated data; run it; commit the generated files.
 3. Add `scripts/sync-vanta-assets.mjs` (Option A) or the route handler (Option B); run it; verify `public/vanta/` size (~22 MB) and that `original/` and `*.png` are **not** copied.
 4. Rewire `models/`, `lib/products.ts`, `data/products.ts`, `data/runway.ts`, `Runway.tsx`, `Model.tsx`, `ProductPanel.tsx`, `Rail.tsx`, `RailItem.tsx`, `ProductCard.tsx`.
