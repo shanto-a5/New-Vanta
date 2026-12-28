@@ -51,14 +51,12 @@ function main() {
   }
   const master = readJson(path.join(LIBRARY, "MASTER_ASSET_MANIFEST.json"));
 
-  // Wipe the generated mirror so removed files never linger.
-  fs.rmSync(TARGET, { recursive: true, force: true });
-  fs.mkdirSync(TARGET, { recursive: true });
+  // ------------------------------------------------------------ plan
+  // Resolve and verify EVERY source file before touching public/vanta, so a
+  // stale manifest can never leave the mirror wiped and half-copied.
+  const plan = [];
+  const problems = [];
 
-  let copied = 0;
-  let bytes = 0;
-
-  // -------------------------------------------------- product derivatives
   for (const [assetId, info] of Object.entries(master.assets_index)) {
     const asset = readJson(path.join(LIBRARY, info.asset_manifest));
     const assetDir = asset.asset_dir;
@@ -68,23 +66,46 @@ function main() {
         if (!rel) continue;
         if (!rel.endsWith(".webp")) throw new Error(`Refusing to copy non-WebP ${assetId}: ${rel}`);
         const relPath = path.join(assetDir, rel);
-        bytes += copyFile(path.join(LIBRARY, relPath), relPath);
-        copied += 1;
+        const sourceAbs = path.join(LIBRARY, relPath);
+        if (!fs.existsSync(sourceAbs)) problems.push(`  [${assetId}] missing ${relPath}`);
+        plan.push({ sourceAbs, relPath });
       }
     }
   }
 
-  // ------------------------------------------------------ model images
   for (const group of master.outfit_batches) {
     const outfit = readJson(path.join(LIBRARY, group, "outfit-manifest.json"));
     const model = outfit.model_image;
     for (const rel of [model.desktop_webp, model.mobile_webp]) {
-      if (!rel) continue;
+      if (!rel) {
+        problems.push(`  [${group}] outfit-manifest.json model_image is missing desktop_webp/mobile_webp`);
+        continue;
+      }
       if (!rel.endsWith(".webp")) throw new Error(`Refusing to copy non-WebP model image ${group}: ${rel}`);
       const relPath = path.join(group, rel);
-      bytes += copyFile(path.join(LIBRARY, relPath), relPath);
-      copied += 1;
+      const sourceAbs = path.join(LIBRARY, relPath);
+      if (!fs.existsSync(sourceAbs)) problems.push(`  [${group}] missing model image ${relPath}`);
+      plan.push({ sourceAbs, relPath });
     }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      `Sync aborted BEFORE modifying public/vanta — ${problems.length} source file(s) missing:\n` +
+        `${problems.join("\n")}\n` +
+        "Fix the manifests / library first (see HUMAN_ACTION_REQUIRED.md). public/vanta was left untouched."
+    );
+  }
+
+  // Wipe the generated mirror so removed files never linger.
+  fs.rmSync(TARGET, { recursive: true, force: true });
+  fs.mkdirSync(TARGET, { recursive: true });
+
+  let copied = 0;
+  let bytes = 0;
+  for (const { sourceAbs, relPath } of plan) {
+    bytes += copyFile(sourceAbs, relPath);
+    copied += 1;
   }
 
   // ------------------------------------------------------------ verify

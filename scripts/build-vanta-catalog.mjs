@@ -138,6 +138,20 @@ function main() {
       throw new Error(`Outfit manifest mismatch in ${group}: ${outfit.reference_image_id}`);
     }
     const model = outfit.model_image;
+    // Fail loudly if a manifest points at a model file that is not in the library,
+    // instead of silently emitting a URL that the browser will 404 (or that serves
+    // a stale file left in public/vanta).
+    for (const key of ["filename", "desktop_webp", "mobile_webp"]) {
+      const rel = model?.[key];
+      if (!rel) {
+        throw new Error(`Outfit manifest ${group} is missing model_image.${key}`);
+      }
+      if (!fs.existsSync(path.join(groupDir, rel))) {
+        throw new Error(
+          `Model image missing for ${group}: ${rel} (referenced by ${group}/outfit-manifest.json model_image.${key})`
+        );
+      }
+    }
     lookMeta.set(lookId, { lookNumber, group, outfit, model });
     lookRecords.set(lookId, outfit.products);
     lookProductIds.set(

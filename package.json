@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "assets:catalog": "node scripts/build-vanta-catalog.mjs",
+    "assets:sync": "node scripts/sync-vanta-assets.mjs",
+    "assets:rebuild": "node scripts/build-vanta-catalog.mjs && node scripts/sync-vanta-assets.mjs"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
